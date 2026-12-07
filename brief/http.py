@@ -5,10 +5,13 @@ identifies itself politely, and returns None (instead of crashing) when somethin
 is missing, so the brief can report a gap instead of breaking.
 """
 
+import time
+
 import requests
 
-HEADERS = {"User-Agent": "microbial-protein-brief/0.1 (educational tool)"}
-TIMEOUT_SECONDS = 30
+HEADERS = {"User-Agent": "microbial-protein-brief/1.0 (free educational tool)"}
+TIMEOUT_SECONDS = 15
+RETRY_STATUSES = {429, 500, 502, 503, 504}  # "too busy" or "temporarily broken": worth one retry
 
 
 class SourceError(Exception):
@@ -17,15 +20,26 @@ class SourceError(Exception):
 
 def get_json(url: str, params: dict | None = None):
     """Fetch a URL and return its JSON, or None if the thing simply doesn't exist (404)."""
-    try:
-        response = requests.get(url, params=params, headers=HEADERS, timeout=TIMEOUT_SECONDS)
-    except requests.RequestException as error:
-        raise SourceError(f"Could not reach {url}: {error}") from error
+    for attempt in (1, 2):
+        try:
+            response = requests.get(url, params=params, headers=HEADERS, timeout=TIMEOUT_SECONDS)
+        except requests.RequestException as error:
+            if attempt == 2:
+                raise SourceError("the website did not answer in time") from error
+            time.sleep(2)
+            continue
+        if response.status_code in RETRY_STATUSES and attempt == 1:
+            time.sleep(2)  # be polite: wait a moment before asking again
+            continue
+        break
 
     if response.status_code == 404:
         return None
     if response.status_code == 204 or not response.content:
         return None
     if response.status_code != 200:
-        raise SourceError(f"{url} answered with status {response.status_code}")
-    return response.json()
+        raise SourceError(f"the website answered with error {response.status_code}")
+    try:
+        return response.json()
+    except ValueError as error:
+        raise SourceError("the website sent back something we could not read") from error

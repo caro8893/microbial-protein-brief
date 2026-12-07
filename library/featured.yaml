@@ -1,0 +1,136 @@
+# Featured Microbial Protein Library
+# ---------------------------------
+# A curated set of proteins, chosen for teaching. This is NOT a list of "most searched"
+# proteins (no such public list exists). Each entry says WHY it was chosen:
+#   - WHO-BPPL-2024: the organism/resistance appears on the WHO Bacterial Priority Pathogens List 2024
+#   - WHO-FPPL-2022: the organism appears on the WHO Fungal Priority Pathogens List 2022
+#   - CARD: the protein or gene family is catalogued in CARD as an antibiotic-resistance determinant
+#   - Foundational: a protein every microbiology / biotech learner meets (curator choice)
+#
+# Every accession below was confirmed against UniProt on 2026-12-07 (name, gene, organism).
+# The "why" lines are curator notes (written by people, checked by Caro), not database facts.
+
+selection_sources:
+  WHO-BPPL-2024: https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health
+  WHO-FPPL-2022: https://www.who.int/news/item/25-10-2022-who-releases-first-ever-list-of-health-threatening-fungi
+  CARD: https://card.mcmaster.ca
+
+categories:
+  - name: "Beta-lactam resistance: carbapenemases and beta-lactamases"
+    proteins:
+      - {accession: Q9F663, label: "KPC-2 carbapenemase", organism: "Klebsiella pneumoniae", basis: [WHO-BPPL-2024, CARD],
+         why: "Breaks down carbapenems, last-line antibiotics. WHO lists carbapenem-resistant Enterobacterales as critical priority."}
+      - {accession: C7C422, label: "NDM-1 metallo-beta-lactamase", organism: "Klebsiella pneumoniae", basis: [WHO-BPPL-2024, CARD],
+         why: "A zinc-using carbapenemase that spread worldwide on plasmids."}
+      - {accession: Q6XEC0, label: "OXA-48 beta-lactamase", organism: "Klebsiella pneumoniae", basis: [WHO-BPPL-2024, CARD],
+         why: "A carbapenemase that can be hard to detect in routine lab tests."}
+      - {accession: Q9L4P2, label: "OXA-23 beta-lactamase", organism: "Acinetobacter baumannii", basis: [WHO-BPPL-2024, CARD],
+         why: "A major cause of carbapenem resistance in A. baumannii, a WHO critical-priority pathogen."}
+      - {accession: Q9K2N0, label: "VIM-2 metallo-beta-lactamase", organism: "Pseudomonas aeruginosa", basis: [WHO-BPPL-2024, CARD],
+         why: "A carbapenemase in P. aeruginosa; WHO lists carbapenem-resistant P. aeruginosa as high priority."}
+      - {accession: P52699, label: "IMP-1 metallo-beta-lactamase", organism: "Serratia marcescens", basis: [CARD],
+         why: "One of the first plasmid-borne metallo-beta-lactamases described."}
+      - {accession: Q9L5C7, label: "CTX-M-14 beta-lactamase", organism: "Escherichia coli", basis: [WHO-BPPL-2024, CARD],
+         why: "An extended-spectrum beta-lactamase (ESBL); WHO lists third-generation cephalosporin-resistant Enterobacterales as critical priority."}
+      - {accession: P62593, label: "TEM-1 beta-lactamase", organism: "Escherichia coli", basis: [CARD],
+         why: "The classic beta-lactamase behind ampicillin resistance; many later variants descend from it."}
+      - {accession: P0AD64, label: "SHV-1 beta-lactamase", organism: "Klebsiella pneumoniae", basis: [CARD],
+         why: "A common Klebsiella beta-lactamase and ancestor of many ESBL variants."}
+      - {accession: P00811, label: "AmpC cephalosporinase", organism: "Escherichia coli K-12", basis: [CARD],
+         why: "A chromosomal beta-lactamase that breaks down cephalosporins when overproduced."}
+
+  - name: "Beta-lactam resistance: altered drug targets"
+    proteins:
+      - {accession: P07944, label: "PBP2a (mecA), reviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
+         why: "The protein that makes MRSA resistant. Our first worked example, with hand-checked big-picture notes."}
+      - {accession: Q93IC2, label: "PBP2a (mecA), unreviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
+         why: "The same protein in an unreviewed entry: compare it with P07944 to see how expert review changes an entry."}
+      - {accession: P08149, label: "PenA (PBP2)", organism: "Neisseria gonorrhoeae", basis: [WHO-BPPL-2024],
+         why: "Changes in this penicillin target are linked to reduced cephalosporin susceptibility; WHO lists resistant N. gonorrhoeae as high priority."}
+      - {accession: P14677, label: "PBP2x", organism: "Streptococcus pneumoniae", basis: [WHO-BPPL-2024],
+         why: "A penicillin target in S. pneumoniae, a WHO medium-priority pathogen."}
+
+  - name: "Glycopeptide, polymyxin and other resistance genes"
+    proteins:
+      - {accession: P25051, label: "VanA ligase", organism: "Enterococcus faecium", basis: [WHO-BPPL-2024, CARD],
+         why: "Rebuilds the cell-wall target so vancomycin cannot bind; WHO lists vancomycin-resistant E. faecium as high priority."}
+      - {accession: Q06893, label: "VanB ligase", organism: "Enterococcus faecalis", basis: [CARD],
+         why: "Another vancomycin resistance ligase. Name trap: 'vanB' also names unrelated vanillate enzymes in other bacteria."}
+      - {accession: A0A0R6L508, label: "MCR-1", organism: "Escherichia coli", basis: [CARD],
+         why: "The first plasmid-borne colistin resistance gene, found in 2015."}
+      - {accession: P21598, label: "Tet(M)", organism: "Enterococcus faecalis", basis: [CARD],
+         why: "Protects the ribosome from tetracycline; carried on the mobile element Tn916."}
+      - {accession: P20173, label: "Erm(B) methyltransferase", organism: "Enterococcus faecalis", basis: [CARD],
+         why: "Modifies ribosomal RNA so macrolides like erythromycin cannot bind."}
+      - {accession: A5HBL2, label: "Cfr methyltransferase", organism: "Staphylococcus aureus", basis: [CARD],
+         why: "One rRNA change that blocks several antibiotic classes at once, including linezolid."}
+      - {accession: P0C002, label: "Sul1 dihydropteroate synthase", organism: "Escherichia coli", basis: [CARD],
+         why: "A drug-insensitive enzyme that gives sulfonamide resistance; common on integrons."}
+
+  - name: "Efflux pumps, porins and fluoroquinolone targets"
+    proteins:
+      - {accession: P31224, label: "AcrB efflux pump", organism: "Escherichia coli K-12", basis: [CARD],
+         why: "The engine of a pump that pushes many different antibiotics out of the cell."}
+      - {accession: P52002, label: "MexB efflux pump", organism: "Pseudomonas aeruginosa PAO1", basis: [WHO-BPPL-2024, CARD],
+         why: "A major multidrug pump in P. aeruginosa."}
+      - {accession: P32722, label: "OprD porin", organism: "Pseudomonas aeruginosa PAO1", basis: [WHO-BPPL-2024],
+         why: "A door in the outer membrane; losing it is one way P. aeruginosa resists carbapenems."}
+      - {accession: P0A0J7, label: "NorA efflux pump", organism: "Staphylococcus aureus", basis: [CARD],
+         why: "Pumps fluoroquinolones out of S. aureus."}
+      - {accession: P0AES4, label: "DNA gyrase subunit A", organism: "Escherichia coli K-12", basis: [WHO-BPPL-2024, CARD],
+         why: "The main fluoroquinolone target; WHO lists fluoroquinolone-resistant Salmonella and Shigella as high priority."}
+      - {accession: P0AES6, label: "DNA gyrase subunit B", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "The partner subunit of gyrase, which untangles DNA supercoils."}
+      - {accession: P0AFI2, label: "Topoisomerase IV subunit A (ParC)", organism: "Escherichia coli K-12", basis: [CARD],
+         why: "A second fluoroquinolone target, often mutated alongside gyrase."}
+
+  - name: "Tuberculosis drug targets"
+    proteins:
+      - {accession: P9WGY9, label: "RNA polymerase beta (RpoB)", organism: "Mycobacterium tuberculosis H37Rv", basis: [WHO-BPPL-2024, CARD],
+         why: "Rifampicin's target. WHO lists rifampicin-resistant M. tuberculosis as critical priority."}
+      - {accession: P9WIE5, label: "KatG catalase-peroxidase", organism: "Mycobacterium tuberculosis H37Rv", basis: [WHO-BPPL-2024, CARD],
+         why: "Activates the TB drug isoniazid; mutations here are a common cause of isoniazid resistance."}
+      - {accession: P9WGR1, label: "InhA enoyl-ACP reductase", organism: "Mycobacterium tuberculosis H37Rv", basis: [WHO-BPPL-2024, CARD],
+         why: "The enzyme activated isoniazid blocks, in the pathway that builds the mycobacterial cell wall."}
+      - {accession: I6XD65, label: "PncA pyrazinamidase", organism: "Mycobacterium tuberculosis H37Rv", basis: [WHO-BPPL-2024, CARD],
+         why: "Activates the TB drug pyrazinamide."}
+      - {accession: P9WNL7, label: "EmbB arabinosyltransferase", organism: "Mycobacterium tuberculosis H37Rv", basis: [WHO-BPPL-2024, CARD],
+         why: "Target of ethambutol, another first-line TB drug."}
+
+  - name: "Fungal drug target"
+    proteins:
+      - {accession: P10613, label: "ERG11 lanosterol 14-alpha demethylase", organism: "Candida albicans", basis: [WHO-FPPL-2022],
+         why: "The target of azole antifungals. WHO places C. albicans in the critical group of its fungal priority list."}
+
+  - name: "Foundational microbiology and biotech proteins"
+    proteins:
+      - {accession: P00722, label: "Beta-galactosidase (LacZ)", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Star of the lac operon and of blue-white screening in cloning."}
+      - {accession: P0A7G6, label: "RecA", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Repairs DNA and switches on the SOS response."}
+      - {accession: P0A9A6, label: "FtsZ", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Forms the ring that pinches a bacterium in two during division."}
+      - {accession: P0A6Y8, label: "DnaK chaperone", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Helps other proteins fold; the bacterial member of the Hsp70 family."}
+      - {accession: P0CE47, label: "Elongation factor Tu", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Brings amino acids to the ribosome during protein synthesis; one of the most abundant bacterial proteins."}
+      - {accession: P0A8V2, label: "RNA polymerase beta (RpoB)", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "Copies DNA into RNA. Compare it with the TB version above."}
+      - {accession: P0A749, label: "MurA", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "First committed step of cell-wall building; the target of fosfomycin."}
+      - {accession: P02931, label: "OmpF porin", organism: "Escherichia coli K-12", basis: [Foundational],
+         why: "An outer-membrane channel that many antibiotics use to enter the cell."}
+      - {accession: P06179, label: "Flagellin (FliC)", organism: "Salmonella Typhimurium LT2", basis: [Foundational],
+         why: "Builds the flagellum that lets bacteria swim, and is recognised by our immune system."}
+      - {accession: Q99ZW2, label: "Cas9", organism: "Streptococcus pyogenes", basis: [Foundational],
+         why: "A bacterial immune protein that became the CRISPR gene-editing tool."}
+      - {accession: P19821, label: "Taq DNA polymerase", organism: "Thermus aquaticus", basis: [Foundational],
+         why: "The heat-stable enzyme that made PCR practical."}
+      - {accession: P00459, label: "Nitrogenase iron protein (NifH)", organism: "Azotobacter vinelandii", basis: [Foundational],
+         why: "Part of the enzyme that turns nitrogen gas into ammonia."}
+      - {accession: P02945, label: "Bacteriorhodopsin", organism: "Halobacterium salinarum", basis: [Foundational],
+         why: "A light-driven proton pump from an archaeon; a classic of membrane biology."}
+      - {accession: P02976, label: "Protein A", organism: "Staphylococcus aureus", basis: [Foundational],
+         why: "Binds antibodies; used in labs to purify them."}
+      - {accession: P22629, label: "Streptavidin", organism: "Streptomyces avidinii", basis: [Foundational],
+         why: "Binds biotin extremely tightly; a workhorse tool in molecular biology."}

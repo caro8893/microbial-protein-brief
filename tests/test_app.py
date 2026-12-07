@@ -1,55 +1,61 @@
-"""Runs the web page without internet or a Claude key, using pretend data.
+"""Runs the web page without internet, using pretend data.
 
-Streamlit's AppTest "clicks" through the page like a reader would, so we can check the
-page works before putting it online.
+Streamlit's AppTest "clicks" through the page like a reader would.
 """
 
+import streamlit as st
 from streamlit.testing.v1 import AppTest
 
-import brief.checker
 import brief.collect
-import brief.writer
 from brief.sources import uniprot
+from tests.test_report import example_sheet
 from tests.test_sources import UNREVIEWED_ENTRY
 
 
 def fake_factsheet(accession, progress=lambda m: None):
-    from brief import big_picture
-    from brief.facts import FactSheet
-
-    sheet = FactSheet(accession)
-    uniprot.collect(sheet, UNREVIEWED_ENTRY)
-    big_picture.collect(sheet, accession, "mecA")
+    sheet = example_sheet()
     sheet.extras["plddt"] = [95.0] * 20 + [40.0] * 10 + [92.0] * 70
     sheet.extras["domains"] = [{"ipr": "IPR001460", "name": "Transpeptidase", "type": "domain", "start": 40, "end": 95}]
     return sheet
 
 
-def fake_draft(sheet, client=None):
-    first = sheet.by_section("organism")[0]
-    return [{"section": "organism", "sentences": [
-        {"text": "MRSA is a staph germ that resists common antibiotics.", "fact_ids": [first.id]},
-        {"text": "It was discovered on the moon.", "fact_ids": [first.id]},
-    ]}]
-
-
-def fake_ask(system, prompt, schema, effort="medium", client=None):
-    return {"verdicts": [{"number": 1, "verdict": "supported", "reason": "ok"},
-                         {"number": 2, "verdict": "unsupported", "reason": "Not in the source."}]}
-
-
-def test_full_page_with_pretend_data(monkeypatch):
-    monkeypatch.setattr(uniprot, "find_candidates",
-                        lambda q, limit=10: [uniprot.summarise(UNREVIEWED_ENTRY)])
+def setup(monkeypatch):
+    st.cache_data.clear()      # start every test with an empty memory
+    st.cache_resource.clear()
+    monkeypatch.setattr(uniprot, "find_candidates", lambda q, limit=10: [uniprot.summarise(UNREVIEWED_ENTRY)])
     monkeypatch.setattr(brief.collect, "build_factsheet", fake_factsheet)
-    monkeypatch.setattr(brief.writer, "write_draft", fake_draft)
-    monkeypatch.setattr(brief.checker, "ask_for_json", fake_ask)
+    return AppTest.from_file("../app.py", default_timeout=30).run()
 
-    at = AppTest.from_file("../app.py", default_timeout=30).run()
+
+def page_text(at) -> str:
+    return " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
+
+
+def test_search_builds_a_report_without_any_ai(monkeypatch):
+    at = setup(monkeypatch)
     at.text_input[0].input("Q93IC2").run()
-    assert not at.exception
     at.button[0].click().run()
     assert not at.exception, at.exception
-    page = " ".join(m.value for m in at.markdown)
-    assert "MRSA is a staph germ" in page
-    assert "moon" in page and "~~" in page  # the false sentence appears only as struck out in the report
+    text = page_text(at)
+    assert "Hand-checked source" in text
+    assert "Gap (STRING)" in text
+    assert "retrieved" in text
+
+
+def test_session_limit_stops_new_lookups(monkeypatch):
+    at = setup(monkeypatch)
+    at.session_state["lookups"] = 999
+    at.text_input[0].input("Q93IC2").run()
+    at.button[0].click().run()
+    assert not at.exception
+    assert any("limit" in w.value for w in at.warning)
+
+
+def test_library_and_methods_pages_open(monkeypatch):
+    at = setup(monkeypatch)
+    at.sidebar.radio[0].set_value("📚 Featured library").run()
+    assert not at.exception, at.exception
+    assert "not** a list of the most searched" in page_text(at) or "most searched" in page_text(at)
+    at.sidebar.radio[0].set_value("🔬 Methods & data sources").run()
+    assert not at.exception, at.exception
+    assert "Limitations" in page_text(at)

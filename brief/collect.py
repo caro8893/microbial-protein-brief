@@ -24,19 +24,24 @@ def build_factsheet(accession: str, progress=lambda message: None) -> FactSheet:
     uniprot.collect(sheet, entry)
     info = sheet.extras["uniprot"]
 
-    steps = [
-        ("Checking hand-checked big-picture notes...", "big_picture",
+    steps = [  # (what we tell the reader, which section, database name, the work itself)
+        ("Checking hand-checked big-picture notes...", "organism", "Hand-checked notes",
          lambda: big_picture.collect(sheet, accession, info["gene"])),
-        ("Reading InterPro (domains)...", "domains", lambda: interpro.collect(sheet, accession)),
-        ("Reading PDB (measured structures)...", "structure", lambda: pdb.collect(sheet, info["pdb_ids"])),
-        ("Reading AlphaFold (predicted structure)...", "prediction", lambda: alphafold.collect(sheet, accession)),
-        ("Reading STRING (partners)...", "partners",
+        ("Reading InterPro (domains)...", "domains", "InterPro", lambda: interpro.collect(sheet, accession)),
+        ("Reading PDB (measured structures)...", "structure", "RCSB PDB", lambda: pdb.collect(sheet, info["pdb_ids"])),
+        ("Reading AlphaFold (predicted structure)...", "prediction", "AlphaFold DB",
+         lambda: alphafold.collect(sheet, accession)),
+        ("Reading STRING (partners)...", "partners", "STRING",
          lambda: string_db.collect(sheet, accession, info["taxon_id"], info["string_ids"])),
     ]
-    for message, section, step in steps:
+    for message, section, source, step in steps:
         progress(message)
         try:
             step()
         except SourceError as error:
-            sheet.add_gap(section, message.split()[1], f"The database could not be reached right now ({error}).")
+            sheet.add_gap(section, source, f"This database could not be reached right now ({error}). "
+                          "Try again later; the rest of the report is unaffected.")
+        except Exception as error:  # a surprise in the data: never crash the whole report
+            sheet.add_gap(section, source, "This database sent data in a form our tool does not "
+                          f"understand yet ({type(error).__name__}), so this part was skipped.")
     return sheet

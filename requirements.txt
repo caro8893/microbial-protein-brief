@@ -1,6 +1,5 @@
 # The extra Python tools this project needs. Streamlit Cloud installs these automatically.
 streamlit>=1.68,<2       # turns app.py into a web page
-anthropic>=2.17,<3       # talks to Claude
 requests>=2.32,<3        # downloads data from the science databases
 PyYAML>=6.0,<7           # reads the hand-checked big-picture notes (.yaml files)
 pytest>=8                # runs the automatic checks in tests/

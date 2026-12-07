@@ -3,6 +3,7 @@
 # Every line must have a source a reader can click.
 
 protein: PBP2a (mecA)
+checked_on: 2026-12-06   # the date Caro checked these against the sources
 accessions: [Q93IC2, P07944, A0A0H2WXF8, A0A0H2XHY4, A0A0J9X1X5]
 
 organism:

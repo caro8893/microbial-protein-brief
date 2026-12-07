@@ -1,0 +1,44 @@
+"""The Featured Microbial Protein Library.
+
+A curated list (library/featured.yaml) of proteins chosen for teaching, with ready-made
+reports saved as files in library/snapshots/. Saved reports load instantly and do not
+touch the databases at all. If a protein has no saved report yet, the app simply fetches
+it live, like any other search.
+
+The snapshots are made by scripts/build_library.py (run on GitHub, see the README).
+Every saved fact keeps its own retrieval date, so readers always see how fresh it is.
+"""
+
+import json
+from pathlib import Path
+
+import yaml
+
+from .facts import FactSheet
+
+FOLDER = Path(__file__).resolve().parent.parent / "library"
+SNAPSHOTS = FOLDER / "snapshots"
+
+
+def load_catalogue() -> dict:
+    return yaml.safe_load((FOLDER / "featured.yaml").read_text())
+
+
+def all_entries() -> list[dict]:
+    """Every featured protein, each with its category name added."""
+    catalogue = load_catalogue()
+    return [{**p, "category": c["name"]} for c in catalogue["categories"] for p in c["proteins"]]
+
+
+def load_snapshot(accession: str) -> FactSheet | None:
+    path = SNAPSHOTS / f"{accession}.json"
+    if not path.exists():
+        return None
+    return FactSheet.from_dict(json.loads(path.read_text()))
+
+
+def save_snapshot(sheet: FactSheet) -> Path:
+    SNAPSHOTS.mkdir(parents=True, exist_ok=True)
+    path = SNAPSHOTS / f"{sheet.accession}.json"
+    path.write_text(json.dumps(sheet.to_dict(), indent=1, ensure_ascii=False))
+    return path
