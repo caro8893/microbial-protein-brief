@@ -117,3 +117,40 @@ def test_big_picture_for_meca_is_hand_checked_and_sourced():
     assert big_picture.collect(sheet, "Q93IC2", "mecA")
     assert {f.section for f in sheet.facts} == {"organism", "society", "detect"}
     assert all(f.trust == Trust.HAND_CHECKED and f.source_url.startswith("https://") for f in sheet.facts)
+
+
+# ---- writer + checker (no real AI calls: we pretend to be Claude) ----
+
+def test_checker_removes_uncited_and_unsupported(monkeypatch):
+    from brief import checker
+    from brief.facts import Fact, FactSheet, Trust
+
+    sheet = FactSheet("Q93IC2")
+    sheet.add(Fact("function", "PBP2a builds cell wall.", "UniProt", "u", Trust.COMPUTER_INFERRED))
+    draft = [{"section": "function", "sentences": [
+        {"text": "It builds the cell wall.", "fact_ids": ["F1"]},
+        {"text": "It was found in 1961.", "fact_ids": []},
+        {"text": "It cures cancer.", "fact_ids": ["F1"]},
+        {"text": "It is fake.", "fact_ids": ["F99"]},
+    ]}]
+
+    def fake_ask(system, prompt, schema, effort="medium", client=None):
+        return {"verdicts": [
+            {"number": 1, "verdict": "supported", "reason": "ok"},
+            {"number": 2, "verdict": "unsupported", "reason": "not in facts"},
+        ]}
+
+    monkeypatch.setattr(checker, "ask_for_json", fake_ask)
+    result = checker.check_draft(draft, sheet)
+    assert [s.text for s in result.kept] == ["It builds the cell wall."]
+    assert len(result.removed) == 3
+
+
+def test_writer_prompt_lists_facts_by_section():
+    from brief.facts import Fact, FactSheet, Trust
+    from brief.writer import facts_as_text
+
+    sheet = FactSheet("Q93IC2")
+    sheet.add(Fact("society", "WHO lists MRSA as high priority.", "WHO", "w", Trust.HAND_CHECKED))
+    text = facts_as_text(sheet)
+    assert "[F1] (Hand-checked source) WHO lists MRSA" in text
