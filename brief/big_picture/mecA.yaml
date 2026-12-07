@@ -1,0 +1,33 @@
+# Big-picture notes for PBP2a (mecA) in Staphylococcus aureus.
+# Hand-checked by Caro in the Phase 0 workbook (December 2026).
+# Every line must have a source a reader can click.
+
+protein: PBP2a (mecA)
+accessions: [Q93IC2, P07944, A0A0H2WXF8, A0A0H2XHY4, A0A0J9X1X5]
+
+organism:
+  - text: "Staphylococcus aureus (staph) lives on the skin and in the nose of about one in three people, usually without harm."
+    source_name: CDC
+    source_url: https://www.cdc.gov/mrsa/about/
+  - text: "Staph can cause skin infections, bloodstream infections, pneumonia, heart-valve infections and bone infections."
+    source_name: CDC
+    source_url: https://www.cdc.gov/staphylococcus-aureus/about
+  - text: "MRSA is a type of staph that is resistant to several antibiotics, and anyone can carry it."
+    source_name: CDC
+    source_url: https://www.cdc.gov/mrsa/about/
+
+society:
+  - text: "The WHO lists methicillin-resistant Staphylococcus aureus as a high-priority drug-resistant bacterium on its 2024 Bacterial Priority Pathogens List."
+    source_name: WHO
+    source_url: https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health
+  - text: "MRSA spreads in hospitals and in the community; people at higher risk include athletes, students, military personnel, hospital patients, people with surgery or implanted devices, and people who inject drugs."
+    source_name: CDC
+    source_url: https://www.cdc.gov/mrsa/about/
+
+detect:
+  - text: "The mecA gene encodes a replacement penicillin-binding protein that lets Staphylococcus build its cell wall in the presence of beta-lactam antibiotics; it spreads by horizontal gene transfer and is commonly associated with MRSA."
+    source_name: CARD (mecA)
+    source_url: https://card.mcmaster.ca/ontology/36911
+  - text: "You cannot tell whether an infection is MRSA by looking at it; a lab must test a sample."
+    source_name: CDC
+    source_url: https://www.cdc.gov/mrsa/about/
