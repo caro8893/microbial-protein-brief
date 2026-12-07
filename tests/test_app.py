@@ -7,6 +7,7 @@ import streamlit as st
 from streamlit.testing.v1 import AppTest
 
 import brief.collect
+import brief.library
 from brief.sources import uniprot
 from tests.test_report import example_sheet
 from tests.test_sources import UNREVIEWED_ENTRY
@@ -19,7 +20,9 @@ def fake_factsheet(accession, progress=lambda m: None):
     return sheet
 
 
-def setup(monkeypatch):
+def setup(monkeypatch, use_snapshots=False):
+    if not use_snapshots:  # pretend the protein is not in the saved library, so it is fetched "live"
+        monkeypatch.setattr(brief.library, "load_snapshot", lambda accession: None)
     st.cache_data.clear()      # start every test with an empty memory
     st.cache_resource.clear()
     monkeypatch.setattr(uniprot, "find_candidates", lambda q, limit=10: [uniprot.summarise(UNREVIEWED_ENTRY)])
@@ -59,3 +62,13 @@ def test_library_and_methods_pages_open(monkeypatch):
     at.sidebar.radio[0].set_value("🔬 Methods & data sources").run()
     assert not at.exception, at.exception
     assert "Limitations" in page_text(at)
+
+
+def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):
+    at = setup(monkeypatch, use_snapshots=True)
+    at.session_state["lookups"] = 999
+    at.sidebar.radio[0].set_value("📚 Featured library").run()
+    at.button(key="open_Q9F663").click().run()
+    assert not at.exception, at.exception
+    assert "Why featured" in page_text(at) or any("Why featured" in i.value for i in at.info)
+    assert not any("limit" in w.value for w in at.warning)

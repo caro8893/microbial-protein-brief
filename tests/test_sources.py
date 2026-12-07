@@ -105,7 +105,7 @@ def test_pdb_parse_hides_crystal_additives():
 
 
 def test_string_reports_gap_instead_of_guessing(monkeypatch):
-    monkeypatch.setattr(string_db, "get_json", lambda url, params=None: [])
+    monkeypatch.setattr(string_db, "get_json", lambda url, params=None, **kwargs: [])
     sheet = FactSheet("Q93IC2")
     string_db.collect(sheet, "Q93IC2", 1280, [])
     assert not sheet.facts
@@ -117,3 +117,18 @@ def test_big_picture_for_meca_is_hand_checked_and_sourced():
     assert big_picture.collect(sheet, "Q93IC2", "mecA")
     assert {f.section for f in sheet.facts} == {"organism", "society", "detect"}
     assert all(f.trust == Trust.HAND_CHECKED and f.source_url.startswith("https://") for f in sheet.facts)
+
+
+def test_interpro_uses_family_when_no_domains(monkeypatch):
+    family_only = {"results": [{"metadata": {"accession": "IPR004764", "name": "Multidrug efflux transporter AcrB", "type": "family"},
+                                "proteins": [{"entry_protein_locations": [{"fragments": [{"start": 1, "end": 1049}]}]}]}]}
+    monkeypatch.setattr(interpro, "get_json", lambda url, params=None, **kwargs: family_only)
+    sheet = FactSheet("P31224")
+    interpro.collect(sheet, "P31224", with_descriptions=False)
+    assert "family" in sheet.by_section("domains")[0].text
+    assert "classifies it by family" in sheet.gaps[0].reason
+
+
+def test_alphafold_does_not_say_domain_twice():
+    where = alphafold.describe_location(10, 20, [{"name": "Dimerisation domain", "start": 1, "end": 50}], [])
+    assert "domain domain" not in where

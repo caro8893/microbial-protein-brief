@@ -67,12 +67,31 @@ def fetch_description(ipr: str) -> str | None:
 
 def collect(sheet: FactSheet, accession: str, with_descriptions: bool = True) -> None:
     data = get_json(f"{API}/entry/interpro/protein/uniprot/{accession}/", params={"page_size": 50})
-    domains = [d for d in parse_domains(data) if d["type"] == "domain"]
+    entries = parse_domains(data)
+    domains = [d for d in entries if d["type"] == "domain"]
+    families = [d for d in entries if d["type"] == "family"]
     source = f"InterPro {accession}"
     url = protein_page(accession)
 
+    # Families: which group of related proteins this one belongs to (covers the whole protein).
+    if families:
+        sheet.add(Fact("domains",
+                       "InterPro places this protein in the family: "
+                       + "; ".join(f"{f['name']} ({f['ipr']})" for f in families) + ".",
+                       source, url, Trust.COMPUTER_INFERRED,
+                       hint="Look for the 'Family' row on the InterPro protein page."))
+
     if not domains:
-        sheet.add_gap("domains", source, "InterPro lists no domains for this protein.")
+        if families and with_descriptions:
+            description = fetch_description(families[0]["ipr"])
+            if description:
+                sheet.add(Fact("domains", f"{families[0]['name']} ({families[0]['ipr']}): {description}",
+                               f"InterPro {families[0]['ipr']}", entry_page(families[0]["ipr"]),
+                               Trust.EXPERT_REVIEWED,
+                               hint="The 'Description' section explains what this family does."))
+        sheet.add_gap("domains", source,
+                      "InterPro does not split this protein into separate domains"
+                      + (" (it classifies it by family instead, above)." if families else ", and lists no family for it."))
         return
 
     sheet.add(Fact("domains",

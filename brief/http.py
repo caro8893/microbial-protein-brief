@@ -18,8 +18,12 @@ class SourceError(Exception):
     """A database could not be reached (down, slow, or blocked)."""
 
 
-def get_json(url: str, params: dict | None = None):
-    """Fetch a URL and return its JSON, or None if the thing simply doesn't exist (404)."""
+def get_json(url: str, params: dict | None = None, not_found: tuple = (404,)):
+    """Fetch a URL and return its JSON, or None if the thing simply doesn't exist.
+
+    `not_found` lists the answers that mean "we have nothing for that" (usually 404).
+    Some databases answer 400 instead, for example STRING for a species it does not cover.
+    """
     for attempt in (1, 2):
         try:
             response = requests.get(url, params=params, headers=HEADERS, timeout=TIMEOUT_SECONDS)
@@ -33,7 +37,7 @@ def get_json(url: str, params: dict | None = None):
             continue
         break
 
-    if response.status_code == 404:
+    if response.status_code in not_found:
         return None
     if response.status_code == 204 or not response.content:
         return None

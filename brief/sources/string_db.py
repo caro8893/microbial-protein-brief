@@ -40,7 +40,8 @@ def collect(sheet: FactSheet, accession: str, taxon_id: int | None, string_ids: 
 
     if not string_id and taxon_id:
         found = get_json(f"{API}/get_string_ids",
-                         params={"identifiers": accession, "species": taxon_id, "limit": 1, "caller_identity": CALLER})
+                         params={"identifiers": accession, "species": taxon_id, "limit": 1, "caller_identity": CALLER},
+                         not_found=(400, 404))  # STRING answers 400 for species it doesn't cover
         if found:
             string_id = found[0].get("stringId")
 

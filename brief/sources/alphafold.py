@@ -66,7 +66,8 @@ def describe_location(start: int, end: int, domains: list[dict], membrane: list[
             return "overlapping the membrane anchor (expected: AlphaFold predicts the protein without its membrane)"
     inside = [d["name"] for d in domains if d["start"] <= start and end <= d["end"]]
     if inside:
-        return f"inside the {inside[0]} domain"
+        name = inside[0]
+        return f"inside the {name}" if name.lower().endswith("domain") else f"inside the {name} domain"
     between = [d for d in domains if d["end"] < start]
     after = [d for d in domains if d["start"] > end]
     if between and after:
