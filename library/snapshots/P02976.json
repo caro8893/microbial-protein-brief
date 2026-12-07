@@ -43,7 +43,7 @@
   },
   {
    "section": "location",
-   "text": "It is found in the secreted, cell wall, secreted.",
+   "text": "It is secreted (sent outside the cell) and found in the cell wall.",
    "source_name": "UniProt P02976",
    "source_url": "https://www.uniprot.org/uniprotkb/P02976/entry",
    "trust": "EXPERT_REVIEWED",

@@ -72,6 +72,32 @@ def locations(entry: dict) -> list[str]:
     return places
 
 
+def location_sentence(places: list[str]) -> str:
+    """Turn UniProt location terms into one readable sentence, without repeats.
+
+    UniProt sometimes combines terms, e.g. "Secreted, cell wall" (sent out of the cell
+    and attached to the cell wall). We split those, drop repeats, and treat "Secreted"
+    as an action rather than a place, so we never write "found in the secreted".
+    """
+    secreted = False
+    spots: list[str] = []
+    for value in places:
+        for part in value.split(","):
+            part = part.strip().lower()
+            if not part:
+                continue
+            if part == "secreted":
+                secreted = True
+            elif part not in spots:
+                spots.append(part)
+    where = " and ".join(f"the {spot}" for spot in spots)
+    if secreted and spots:
+        return f"It is secreted (sent outside the cell) and found in {where}."
+    if secreted:
+        return "It is secreted: made inside the cell and sent outside it."
+    return f"It is found in {where}."
+
+
 def transmembrane_regions(entry: dict) -> list[tuple[int, int]]:
     regions = []
     for feature in entry.get("features", []):
@@ -162,7 +188,7 @@ def collect(sheet: FactSheet, entry: dict) -> None:
 
     places = locations(entry)
     if places:
-        sheet.add(Fact("location", f"It is found in the {', '.join(places).lower()}.", source, url, trust,
+        sheet.add(Fact("location", location_sentence(places), source, url, trust,
                        hint="See 'Subcellular location'."))
     for start, end in transmembrane_regions(entry):
         sheet.add(Fact("location",

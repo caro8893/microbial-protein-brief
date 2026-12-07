@@ -132,3 +132,11 @@ def test_interpro_uses_family_when_no_domains(monkeypatch):
 def test_alphafold_does_not_say_domain_twice():
     where = alphafold.describe_location(10, 20, [{"name": "Dimerisation domain", "start": 1, "end": 50}], [])
     assert "domain domain" not in where
+
+
+def test_location_sentence_is_tidy_and_never_repeats():
+    assert uniprot.location_sentence(["Secreted", "Secreted, cell wall", "Secreted"]) == \
+        "It is secreted (sent outside the cell) and found in the cell wall."
+    assert uniprot.location_sentence(["Secreted"]) == "It is secreted: made inside the cell and sent outside it."
+    assert uniprot.location_sentence(["Cytoplasm", "Cell inner membrane", "Cytoplasm"]) == \
+        "It is found in the cytoplasm and the cell inner membrane."
