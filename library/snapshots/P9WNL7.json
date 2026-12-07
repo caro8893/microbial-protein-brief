@@ -253,7 +253,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 244-270 are predicted with low confidence, inside the Arabinofuranosyltransferase, central domain domain.",
+   "text": "Amino acids 244-270 are predicted with low confidence, inside the Arabinofuranosyltransferase, central domain.",
    "source_name": "AlphaFold DB P9WNL7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WNL7",
    "trust": "AI_PREDICTED",

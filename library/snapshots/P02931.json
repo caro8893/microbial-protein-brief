@@ -253,12 +253,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Gram-negative bacterial outer membrane porin (IPR050298); Porin, gammaproteobacterial (IPR001897); Porin, Gram-negative type (IPR001702).",
+   "source_name": "InterPro P02931",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P02931/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F26",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 1 domain(s) in this protein: Porin domain, Gram-negative type (amino acids 31-362).",
    "source_name": "InterPro P02931",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P02931/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F26",
+   "id": "F27",
    "retrieved": "2026-12-07"
   },
   {
@@ -268,7 +278,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR033900/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F27",
+   "id": "F28",
    "retrieved": "2026-12-07"
   },
   {
@@ -278,7 +288,7 @@
    "source_url": "https://www.rcsb.org/structure/1BT9",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F28",
+   "id": "F29",
    "retrieved": "2026-12-07"
   },
   {
@@ -288,7 +298,7 @@
    "source_url": "https://www.rcsb.org/structure/1GFM",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F29",
+   "id": "F30",
    "retrieved": "2026-12-07"
   },
   {
@@ -298,7 +308,7 @@
    "source_url": "https://www.rcsb.org/structure/1GFN",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F30",
+   "id": "F31",
    "retrieved": "2026-12-07"
   },
   {
@@ -308,7 +318,7 @@
    "source_url": "https://www.rcsb.org/structure/1GFO",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F31",
+   "id": "F32",
    "retrieved": "2026-12-07"
   },
   {
@@ -318,7 +328,7 @@
    "source_url": "https://www.rcsb.org/structure/1GFP",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F32",
+   "id": "F33",
    "retrieved": "2026-12-07"
   },
   {
@@ -328,7 +338,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F33",
+   "id": "F34",
    "retrieved": "2026-12-07"
   },
   {
@@ -338,7 +348,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02931",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F34",
+   "id": "F35",
    "retrieved": "2026-12-07"
   },
   {
@@ -348,7 +358,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02931",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F35",
+   "id": "F36",
    "retrieved": "2026-12-07"
   },
   {
@@ -358,7 +368,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02931",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F36",
+   "id": "F37",
    "retrieved": "2026-12-07"
   },
   {
@@ -368,7 +378,7 @@
    "source_url": "https://string-db.org/network/511145.b0929",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F37",
+   "id": "F38",
    "retrieved": "2026-12-07"
   },
   {
@@ -378,7 +388,7 @@
    "source_url": "https://string-db.org/network/511145.b0929",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F38",
+   "id": "F39",
    "retrieved": "2026-12-07"
   },
   {
@@ -388,7 +398,7 @@
    "source_url": "https://string-db.org/network/511145.b0929",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F39",
+   "id": "F40",
    "retrieved": "2026-12-07"
   },
   {
@@ -398,7 +408,7 @@
    "source_url": "https://string-db.org/network/511145.b0929",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F40",
+   "id": "F41",
    "retrieved": "2026-12-07"
   },
   {
@@ -408,7 +418,7 @@
    "source_url": "https://string-db.org/network/511145.b0929",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F41",
+   "id": "F42",
    "retrieved": "2026-12-07"
   }
  ],

@@ -43,12 +43,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: UDP-N-acetylglucosamine 1-carboxyvinyltransferase (IPR005750).",
+   "source_name": "InterPro P0A749",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A749/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F5",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 1 domain(s) in this protein: Enolpyruvate transferase domain (amino acids 6-406).",
    "source_name": "InterPro P0A749",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A749/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F5",
+   "id": "F6",
    "retrieved": "2026-12-07"
   },
   {
@@ -58,7 +68,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001986/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.rcsb.org/structure/1A2N",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.rcsb.org/structure/1UAE",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.rcsb.org/structure/2Z2C",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://www.rcsb.org/structure/3ISS",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://www.rcsb.org/structure/3KQJ",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P0A749/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A749",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A749",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://string-db.org/network/511145.b3189",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://string-db.org/network/511145.b3189",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://string-db.org/network/511145.b3189",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://string-db.org/network/511145.b3189",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://string-db.org/network/511145.b3189",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   }
  ],

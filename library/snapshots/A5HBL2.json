@@ -53,12 +53,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Ribosomal RNA large subunit methyltransferase, Cfr (IPR022881); Methylthiotransferase (IPR005839); Methyltransferase (Class A) (IPR040072); Ribosomal RNA large subunit methyltransferase RlmN/Cfr (IPR004383).",
+   "source_name": "InterPro A5HBL2",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A5HBL2/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F6",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 1 domain(s) in this protein: Radical SAM (amino acids 3-347).",
    "source_name": "InterPro A5HBL2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A5HBL2/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR007197/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.rcsb.org/structure/9P0P",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   }
  ],

@@ -113,12 +113,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Class D beta-lactamase/transpeptidase (IPR050515).",
+   "source_name": "InterPro Q93IC2",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q93IC2/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F12",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 3 domain(s) in this protein: Penicillin-binding protein 3-like, N-terminal domain (amino acids 34-140); Penicillin-binding protein, dimerisation domain (amino acids 148-326); Penicillin-binding protein, transpeptidase (amino acids 345-657).",
    "source_name": "InterPro Q93IC2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q93IC2/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR007887/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR005311/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.rcsb.org/structure/1MWR",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://www.rcsb.org/structure/1MWS",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://www.rcsb.org/structure/1MWT",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://www.rcsb.org/structure/1MWU",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +208,7 @@
    "source_url": "https://www.rcsb.org/structure/1VQQ",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F20",
+   "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
@@ -208,7 +218,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F21",
+   "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
@@ -218,7 +228,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F22",
+   "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
@@ -228,7 +238,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F23",
+   "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
@@ -238,7 +248,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F24",
+   "id": "F25",
    "retrieved": "2026-12-07"
   }
  ],

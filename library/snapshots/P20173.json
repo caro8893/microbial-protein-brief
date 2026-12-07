@@ -33,12 +33,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Ribosomal RNA adenine methyltransferase KsgA/Erm (IPR001737).",
+   "source_name": "InterPro P20173",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P20173/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F4",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 1 domain(s) in this protein: Ribosomal RNA adenine methylase transferase, N-terminal (amino acids 17-179).",
    "source_name": "InterPro P20173",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P20173/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F4",
+   "id": "F5",
    "retrieved": "2026-12-07"
   },
   {
@@ -48,7 +58,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020598/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F5",
+   "id": "F6",
    "retrieved": "2026-12-07"
   },
   {
@@ -58,7 +68,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P20173",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P20173",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P20173",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   }
  ],

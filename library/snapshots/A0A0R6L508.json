@@ -103,12 +103,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Phosphatidylethanolamine transferase Mcr-1 (IPR058128); Phosphoethanolamine transferase (IPR040423).",
+   "source_name": "InterPro A0A0R6L508",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A0A0R6L508/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F11",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 3 domain(s) in this protein: Phosphoethanolamine transferase, N-terminal (amino acids 61-207); Phosphoethanolamine transferase, C-terminal domain (amino acids 236-529); Sulfatase domain (amino acids 239-528).",
    "source_name": "InterPro A0A0R6L508",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A0A0R6L508/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012549/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR058130/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000917/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.rcsb.org/structure/5GOV",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.rcsb.org/structure/5GRR",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://www.rcsb.org/structure/5K4P",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://www.rcsb.org/structure/5LRM",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://www.rcsb.org/structure/5LRN",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +208,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F20",
+   "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
@@ -208,7 +218,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A0A0R6L508",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F21",
+   "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
@@ -218,7 +228,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A0A0R6L508",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F22",
+   "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
@@ -228,7 +238,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/A0A0R6L508",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F23",
+   "id": "F24",
    "retrieved": "2026-12-07"
   }
  ],

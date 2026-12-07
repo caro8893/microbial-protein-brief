@@ -163,12 +163,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Major Facilitator Superfamily Efflux Transporters (IPR050189); Major facilitator superfamily (IPR011701); Tetracycline resistance protein TetA/multidrug resistance protein MdtG-like (IPR001958).",
+   "source_name": "InterPro P0A0J7",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A0J7/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F17",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 1 domain(s) in this protein: Major facilitator superfamily domain (amino acids 4-380).",
    "source_name": "InterPro P0A0J7",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A0J7/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020846/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://www.rcsb.org/structure/7LO7",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +208,7 @@
    "source_url": "https://www.rcsb.org/structure/7LO8",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F20",
+   "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
@@ -208,7 +218,7 @@
    "source_url": "https://www.rcsb.org/structure/8TTE",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F21",
+   "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
@@ -218,7 +228,7 @@
    "source_url": "https://www.rcsb.org/structure/8TTF",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F22",
+   "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
@@ -228,7 +238,7 @@
    "source_url": "https://www.rcsb.org/structure/8TTG",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F23",
+   "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
@@ -238,7 +248,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P0A0J7/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F24",
+   "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
@@ -248,17 +258,17 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A0J7",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F25",
+   "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
    "section": "prediction",
-   "text": "Amino acids 180-199 are predicted with low confidence, inside the Major facilitator superfamily domain domain.",
+   "text": "Amino acids 180-199 are predicted with low confidence, inside the Major facilitator superfamily domain.",
    "source_name": "AlphaFold DB P0A0J7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A0J7",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F26",
+   "id": "F27",
    "retrieved": "2026-12-07"
   },
   {
@@ -268,7 +278,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A0J7",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F27",
+   "id": "F28",
    "retrieved": "2026-12-07"
   }
  ],

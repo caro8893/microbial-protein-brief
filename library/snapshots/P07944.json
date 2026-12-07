@@ -133,12 +133,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Class D beta-lactamase/transpeptidase (IPR050515).",
+   "source_name": "InterPro P07944",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P07944/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F14",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 3 domain(s) in this protein: Penicillin-binding protein 3-like, N-terminal domain (amino acids 34-140); Penicillin-binding protein, dimerisation domain (amino acids 148-328); Penicillin-binding protein, transpeptidase (amino acids 347-659).",
    "source_name": "InterPro P07944",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P07944/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR007887/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR005311/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,22 +198,12 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F19",
-   "retrieved": "2026-12-07"
-  },
-  {
-   "section": "prediction",
-   "text": "Amino acids 200-211 are predicted with low confidence, inside the Penicillin-binding protein, dimerisation domain domain.",
-   "source_name": "AlphaFold DB P07944",
-   "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
-   "trust": "AI_PREDICTED",
-   "hint": "Hover over the yellow/orange parts of the model to see their scores.",
    "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
    "section": "prediction",
-   "text": "Amino acids 606-613 are predicted with low confidence, inside the Penicillin-binding protein, transpeptidase domain.",
+   "text": "Amino acids 200-211 are predicted with low confidence, inside the Penicillin-binding protein, dimerisation domain.",
    "source_name": "AlphaFold DB P07944",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
    "trust": "AI_PREDICTED",
@@ -213,12 +213,22 @@
   },
   {
    "section": "prediction",
+   "text": "Amino acids 606-613 are predicted with low confidence, inside the Penicillin-binding protein, transpeptidase domain.",
+   "source_name": "AlphaFold DB P07944",
+   "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
+   "trust": "AI_PREDICTED",
+   "hint": "Hover over the yellow/orange parts of the model to see their scores.",
+   "id": "F22",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "prediction",
    "text": "This is an AI prediction, not a lab measurement.",
    "source_name": "AlphaFold DB P07944",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P07944",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F22",
+   "id": "F23",
    "retrieved": "2026-12-07"
   }
  ],

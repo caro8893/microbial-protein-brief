@@ -53,12 +53,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: DNA gyrase, subunit B (IPR011557); DNA topoisomerase, type IIA, subunit B (IPR000565); DNA topoisomerase, type IIA (IPR001241).",
+   "source_name": "InterPro P0AES6",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AES6/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F6",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 7 domain(s) in this protein: Histidine kinase/HSP90-like ATPase domain (amino acids 31-175); DNA topoisomerase, type IIA, subunit B, domain 2 (amino acids 221-390); TOPRIM domain (amino acids 418-533); DNA gyrase subunit B, TOPRIM domain (amino acids 418-532); DNA gyrase subunit B, hook (amino acids 533-561); DNA gyrase subunit B insert domain (amino acids 564-729); DNA gyrase B subunit, C-terminal (amino acids 732-793).",
    "source_name": "InterPro P0AES6",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AES6/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR003594/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR013506/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006171/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR034160/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR049353/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR041423/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002288/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.rcsb.org/structure/1AJ6",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.rcsb.org/structure/1EI1",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.rcsb.org/structure/1KZN",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://www.rcsb.org/structure/3G7E",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://www.rcsb.org/structure/3NUH",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P0AES6/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,22 +208,12 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F20",
-   "retrieved": "2026-12-07"
-  },
-  {
-   "section": "prediction",
-   "text": "Amino acids 101-117 are predicted with low confidence, inside the Histidine kinase/HSP90-like ATPase domain domain.",
-   "source_name": "AlphaFold DB P0AES6",
-   "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
-   "trust": "AI_PREDICTED",
-   "hint": "Hover over the yellow/orange parts of the model to see their scores.",
    "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
    "section": "prediction",
-   "text": "Amino acids 391-405 are predicted with low confidence, between the DNA topoisomerase, type IIA, subunit B, domain 2 and TOPRIM domain domains, likely a flexible linker.",
+   "text": "Amino acids 101-117 are predicted with low confidence, inside the Histidine kinase/HSP90-like ATPase domain.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 797-804 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 391-405 are predicted with low confidence, between the DNA topoisomerase, type IIA, subunit B, domain 2 and TOPRIM domain domains, likely a flexible linker.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -233,12 +233,22 @@
   },
   {
    "section": "prediction",
+   "text": "Amino acids 797-804 are predicted with low confidence, at the end of the protein.",
+   "source_name": "AlphaFold DB P0AES6",
+   "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
+   "trust": "AI_PREDICTED",
+   "hint": "Hover over the yellow/orange parts of the model to see their scores.",
+   "id": "F24",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "prediction",
    "text": "This is an AI prediction, not a lab measurement.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F24",
+   "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
@@ -248,7 +258,7 @@
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F25",
+   "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
@@ -258,7 +268,7 @@
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F26",
+   "id": "F27",
    "retrieved": "2026-12-07"
   },
   {
@@ -268,7 +278,7 @@
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F27",
+   "id": "F28",
    "retrieved": "2026-12-07"
   },
   {
@@ -278,7 +288,7 @@
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F28",
+   "id": "F29",
    "retrieved": "2026-12-07"
   },
   {
@@ -288,7 +298,7 @@
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F29",
+   "id": "F30",
    "retrieved": "2026-12-07"
   }
  ],

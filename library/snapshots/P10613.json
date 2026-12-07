@@ -62,13 +62,33 @@
    "retrieved": "2026-12-07"
   },
   {
+   "section": "domains",
+   "text": "InterPro places this protein in the family: Lanosterol 14-alpha demethylase-like (IPR050529); Cytochrome P450, E-class, group IV (IPR002403); Cytochrome P450 (IPR001128).",
+   "source_name": "InterPro P10613",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P10613/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F7",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
+   "text": "Lanosterol 14-alpha demethylase-like (IPR050529): The Cytochrome P450 family is involved in diverse oxidative reactions in the biosynthesis of sterols, including cholesterol in mammals and ergosterol in fungi. Members of this family function as monooxygenases that catalyze the removal of methyl groups from sterol substrates, such as lanosterol and eburicol, playing a critical role in membrane composition and synthesis of steroid hormones and bile acids. Some members are involved in the metabolism of oxysterols and neurosteroids, while others participate in the biosynthesis of secondary metabolites with various biological activities. The...",
+   "source_name": "InterPro IPR050529",
+   "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR050529/",
+   "trust": "EXPERT_REVIEWED",
+   "hint": "The 'Description' section explains what this family does.",
+   "id": "F8",
+   "retrieved": "2026-12-07"
+  },
+  {
    "section": "structure",
    "text": "PDB 5FSA (2017) is a lab-measured structure by x-ray diffraction at 2.86 Å resolution: \"Crystal structure of sterol 14-alpha demethylase (CYP51) from a pathogenic yeast Candida albicans in complex with the antifungal drug posaconazole\". Bound small molecules: HEM, X2N.",
    "source_name": "PDB 5FSA",
    "source_url": "https://www.rcsb.org/structure/5FSA",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F7",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +98,7 @@
    "source_url": "https://www.rcsb.org/structure/5TZ1",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F8",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +108,7 @@
    "source_url": "https://www.rcsb.org/structure/5V5Z",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F9",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +118,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P10613",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F10",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +128,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P10613",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F11",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +138,7 @@
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F12",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +148,7 @@
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F13",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +158,7 @@
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F14",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +168,7 @@
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F15",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +178,7 @@
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F16",
+   "id": "F18",
    "retrieved": "2026-12-07"
   }
  ],
@@ -171,7 +191,7 @@
   {
    "section": "domains",
    "source_name": "InterPro P10613",
-   "reason": "InterPro lists no domains for this protein."
+   "reason": "InterPro does not split this protein into separate domains (it classifies it by family instead, above)."
   }
  ],
  "extras": {

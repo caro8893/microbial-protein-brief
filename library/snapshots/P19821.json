@@ -33,12 +33,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: DNA polymerase A (IPR002298); DNA polymerase 1 (IPR018320).",
+   "source_name": "InterPro P19821",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P19821/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F4",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 6 domain(s) in this protein: 5'-3' exonuclease (amino acids 12-264); 5'-3' exonuclease, alpha-helical arch, N-terminal (amino acids 14-173); DNA polymerase I-like, H3TH domain (amino acids 175-260); Helix-hairpin-helix DNA-binding motif, class 1 (amino acids 191-235); Taq polymerase, thermostable, exonuclease region (amino acids 295-420); DNA-directed DNA polymerase, family A, palm domain (amino acids 454-828).",
    "source_name": "InterPro P19821",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P19821/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F4",
+   "id": "F5",
    "retrieved": "2026-12-07"
   },
   {
@@ -48,7 +58,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002421/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F5",
+   "id": "F6",
    "retrieved": "2026-12-07"
   },
   {
@@ -58,7 +68,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020046/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020045/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR003583/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR015361/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001098/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://www.rcsb.org/structure/1BGX",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.rcsb.org/structure/1JXE",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.rcsb.org/structure/1KTQ",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.rcsb.org/structure/1QSS",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.rcsb.org/structure/1QSY",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P19821/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +208,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F20",
+   "id": "F21",
    "retrieved": "2026-12-07"
   }
  ],

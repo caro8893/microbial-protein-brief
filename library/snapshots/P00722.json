@@ -33,12 +33,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Beta-galactosidase, bacterial-type (IPR050347); Glycoside hydrolase, family 2, beta-galactosidase (IPR023933); Glycoside hydrolase, family 2 (IPR006101).",
+   "source_name": "InterPro P00722",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00722/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F4",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 5 domain(s) in this protein: Glycosyl hydrolases family 2, sugar binding domain (amino acids 52-219); Glycoside hydrolase family 2, immunoglobulin-like beta-sandwich (amino acids 221-334); Glycoside hydrolase family 2, catalytic domain (amino acids 336-630); Beta-galactosidase, domain 4 (amino acids 637-723); Beta galactosidase small chain/ domain 5 (amino acids 749-1022).",
    "source_name": "InterPro P00722",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00722/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F4",
+   "id": "F5",
    "retrieved": "2026-12-07"
   },
   {
@@ -48,7 +58,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006104/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F5",
+   "id": "F6",
    "retrieved": "2026-12-07"
   },
   {
@@ -58,7 +68,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006102/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006103/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR032312/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR004199/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://www.rcsb.org/structure/1DP0",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://www.rcsb.org/structure/1F4A",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.rcsb.org/structure/1F4H",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.rcsb.org/structure/1HN1",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.rcsb.org/structure/1JYN",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P00722/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +208,7 @@
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F20",
+   "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
@@ -208,7 +218,7 @@
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F21",
+   "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
@@ -218,7 +228,7 @@
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F22",
+   "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
@@ -228,7 +238,7 @@
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F23",
+   "id": "F24",
    "retrieved": "2026-12-07"
   }
  ],

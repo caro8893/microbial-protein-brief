@@ -53,12 +53,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Vancomycin/teicoplanin A-type resistance protein VanA-like (IPR058165); D-alanine--D-alanine ligase (IPR005905).",
+   "source_name": "InterPro Q06893",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q06893/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F6",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 3 domain(s) in this protein: D-alanine--D-alanine ligase, N-terminal domain (amino acids 5-121); ATP-grasp fold (amino acids 136-337); D-alanine--D-alanine ligase, C-terminal (amino acids 138-337).",
    "source_name": "InterPro Q06893",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q06893/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011127/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011761/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011095/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q06893",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q06893",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   }
  ],

@@ -63,12 +63,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Penicillin-binding protein 2x (IPR053467); Class D beta-lactamase/transpeptidase (IPR050515).",
+   "source_name": "InterPro P14677",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P14677/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F7",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 3 domain(s) in this protein: Penicillin-binding protein, dimerisation domain (amino acids 72-263); Penicillin-binding protein, transpeptidase (amino acids 289-609); PASTA domain (amino acids 632-750).",
    "source_name": "InterPro P14677",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P14677/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR005311/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +108,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR005543/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +118,7 @@
    "source_url": "https://www.rcsb.org/structure/1PMD",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://www.rcsb.org/structure/1QME",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +138,7 @@
    "source_url": "https://www.rcsb.org/structure/1QMF",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F13",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +148,7 @@
    "source_url": "https://www.rcsb.org/structure/1RP5",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F14",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +158,7 @@
    "source_url": "https://www.rcsb.org/structure/2Z2L",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F15",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +168,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P14677/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F16",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +178,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P14677",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F17",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +188,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P14677",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F18",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +198,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P14677",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F19",
+   "id": "F20",
    "retrieved": "2026-12-07"
   }
  ],
@@ -201,7 +211,7 @@
   {
    "section": "partners",
    "source_name": "STRING",
-   "reason": "This database could not be reached right now (the website answered with error 400). Try again later; the rest of the report is unaffected."
+   "reason": "STRING has no entry for this protein. STRING keeps one reference genome per species; if that strain lacks the gene (for example, mecA is missing from non-resistant S. aureus strains), there is no partner data."
   }
  ],
  "extras": {

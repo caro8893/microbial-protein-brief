@@ -42,13 +42,33 @@
    "retrieved": "2026-12-07"
   },
   {
+   "section": "domains",
+   "text": "InterPro places this protein in the family: Chaperone DnaK (IPR012725); Heat shock protein 70 family (IPR013126).",
+   "source_name": "InterPro P0A6Y8",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A6Y8/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F5",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
+   "text": "Chaperone DnaK (IPR012725): Molecular chaperones are a diverse family of proteins that function to protect proteins in the intracellular milieu from irreversible aggregation during synthesis and in times of cellular stress. The bacterial molecular chaperone DnaK is an enzyme that couples cycles of ATP binding, hydrolysis, and ADP release by an N-terminal ATP-hydrolysing domain to cycles of sequestration and release of unfolded proteins by a C-terminal substrate binding domain. In prokaryotes, the grpE protein is a co-chaperone for DnaK, and acts as a nucleotide exchange factor, stimulating the rate of ADP release...",
+   "source_name": "InterPro IPR012725",
+   "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012725/",
+   "trust": "EXPERT_REVIEWED",
+   "hint": "The 'Description' section explains what this family does.",
+   "id": "F6",
+   "retrieved": "2026-12-07"
+  },
+  {
    "section": "structure",
    "text": "PDB 13IQ (2026) is a lab-measured structure by x-ray diffraction at 1.87 Å resolution: \"E. coli DnaK bound to Telaprevir\".",
    "source_name": "PDB 13IQ",
    "source_url": "https://www.rcsb.org/structure/13IQ",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F5",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -58,7 +78,7 @@
    "source_url": "https://www.rcsb.org/structure/13IU",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F6",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +88,7 @@
    "source_url": "https://www.rcsb.org/structure/13IV",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F7",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +98,7 @@
    "source_url": "https://www.rcsb.org/structure/13JG",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F8",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +108,7 @@
    "source_url": "https://www.rcsb.org/structure/13JK",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F9",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +118,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P0A6Y8/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F10",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +128,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A6Y8",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F11",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +138,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A6Y8",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F12",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +148,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A6Y8",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F13",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +158,7 @@
    "source_url": "https://string-db.org/network/511145.b0014",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F14",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +168,7 @@
    "source_url": "https://string-db.org/network/511145.b0014",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F15",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +178,7 @@
    "source_url": "https://string-db.org/network/511145.b0014",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F16",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +188,7 @@
    "source_url": "https://string-db.org/network/511145.b0014",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F17",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +198,7 @@
    "source_url": "https://string-db.org/network/511145.b0014",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F18",
+   "id": "F20",
    "retrieved": "2026-12-07"
   }
  ],
@@ -191,7 +211,7 @@
   {
    "section": "domains",
    "source_name": "InterPro P0A6Y8",
-   "reason": "InterPro lists no domains for this protein."
+   "reason": "InterPro does not split this protein into separate domains (it classifies it by family instead, above)."
   }
  ],
  "extras": {

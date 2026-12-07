@@ -192,13 +192,33 @@
    "retrieved": "2026-12-07"
   },
   {
+   "section": "domains",
+   "text": "InterPro places this protein in the family: Multidrug resistance protein MdtF-like (IPR004764); Acriflavin resistance protein (IPR001036).",
+   "source_name": "InterPro P31224",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P31224/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F20",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
+   "text": "Multidrug resistance protein MdtF-like (IPR004764): This entry represents a group of resistance-nodulation-cell division (RND) from bacteria, including Multidrug resistance protein MdtF from Escherichia coli. MdtF id part of the tripartite efflux system MdtEF-TolC, which confers resistance to compounds such as rhodamine 6G, erythromycin, doxorubicin, ethidium bromide, TPP, SDS, deoxycholate, crystal violet and benzalkonium .",
+   "source_name": "InterPro IPR004764",
+   "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR004764/",
+   "trust": "EXPERT_REVIEWED",
+   "hint": "The 'Description' section explains what this family does.",
+   "id": "F21",
+   "retrieved": "2026-12-07"
+  },
+  {
    "section": "structure",
    "text": "PDB 1IWG (2002) is a lab-measured structure by x-ray diffraction at 3.50 Å resolution: \"Crystal structure of Bacterial Multidrug Efflux transporter AcrB\".",
    "source_name": "PDB 1IWG",
    "source_url": "https://www.rcsb.org/structure/1IWG",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F20",
+   "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
@@ -208,7 +228,7 @@
    "source_url": "https://www.rcsb.org/structure/1OY6",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F21",
+   "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
@@ -218,7 +238,7 @@
    "source_url": "https://www.rcsb.org/structure/1OY8",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F22",
+   "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
@@ -228,7 +248,7 @@
    "source_url": "https://www.rcsb.org/structure/1OY9",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F23",
+   "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
@@ -238,7 +258,7 @@
    "source_url": "https://www.rcsb.org/structure/1OYD",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F24",
+   "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
@@ -248,7 +268,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F25",
+   "id": "F27",
    "retrieved": "2026-12-07"
   },
   {
@@ -258,7 +278,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F26",
+   "id": "F28",
    "retrieved": "2026-12-07"
   },
   {
@@ -268,7 +288,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F27",
+   "id": "F29",
    "retrieved": "2026-12-07"
   },
   {
@@ -278,7 +298,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F28",
+   "id": "F30",
    "retrieved": "2026-12-07"
   },
   {
@@ -288,7 +308,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F29",
+   "id": "F31",
    "retrieved": "2026-12-07"
   },
   {
@@ -298,7 +318,7 @@
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F30",
+   "id": "F32",
    "retrieved": "2026-12-07"
   },
   {
@@ -308,7 +328,7 @@
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "LAB_MEASURED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F31",
+   "id": "F33",
    "retrieved": "2026-12-07"
   },
   {
@@ -318,7 +338,7 @@
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F32",
+   "id": "F34",
    "retrieved": "2026-12-07"
   },
   {
@@ -328,7 +348,7 @@
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F33",
+   "id": "F35",
    "retrieved": "2026-12-07"
   },
   {
@@ -338,7 +358,7 @@
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F34",
+   "id": "F36",
    "retrieved": "2026-12-07"
   }
  ],
@@ -351,7 +371,7 @@
   {
    "section": "domains",
    "source_name": "InterPro P31224",
-   "reason": "InterPro lists no domains for this protein."
+   "reason": "InterPro does not split this protein into separate domains (it classifies it by family instead, above)."
   }
  ],
  "extras": {

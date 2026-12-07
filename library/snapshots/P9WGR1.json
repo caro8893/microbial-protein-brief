@@ -62,13 +62,33 @@
    "retrieved": "2026-12-07"
   },
   {
+   "section": "domains",
+   "text": "InterPro places this protein in the family: Enoyl-[acyl-carrier-protein] reductase (NADH) (IPR014358); Mycobacterial enoyl-ACP reductase (IPR053410); Short-chain dehydrogenase/reductase SDR (IPR002347).",
+   "source_name": "InterPro P9WGR1",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P9WGR1/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F7",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
+   "text": "Enoyl-[acyl-carrier-protein] reductase (NADH) (IPR014358): This entry contains enoyl-[acyl-carrier-protein] reductases ([ec:1.3.1.9]). They are components of the type II (dissociable) fatty acid synthase system and catalyse the terminal reaction in the fatty acid elongation cycle. They belong to the short-chain dehydrogenases/reductases (SDR) domain superfamily [[cite:PUB00000419], [cite:PUB00027779], [cite:PUB00027780]]. Crystal structures of these proteins have been extensively studied [[cite:PUB00027735], [cite:PUB00027148], [cite:PUB00027319], [cite:PUB00023818], [cite:PUB00027752], [cite:PUB00022895], [cite:PUB00021526]].",
+   "source_name": "InterPro IPR014358",
+   "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR014358/",
+   "trust": "EXPERT_REVIEWED",
+   "hint": "The 'Description' section explains what this family does.",
+   "id": "F8",
+   "retrieved": "2026-12-07"
+  },
+  {
    "section": "structure",
    "text": "PDB 1BVR (1999) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"M.TB. ENOYL-ACP REDUCTASE (INHA) IN COMPLEX WITH NAD+ AND C16-FATTY-ACYL-SUBSTRATE\".",
    "source_name": "PDB 1BVR",
    "source_url": "https://www.rcsb.org/structure/1BVR",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F7",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +98,7 @@
    "source_url": "https://www.rcsb.org/structure/1ENY",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F8",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +108,7 @@
    "source_url": "https://www.rcsb.org/structure/1ENZ",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F9",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,7 +118,7 @@
    "source_url": "https://www.rcsb.org/structure/1P44",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F10",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -108,7 +128,7 @@
    "source_url": "https://www.rcsb.org/structure/1P45",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F11",
+   "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +138,7 @@
    "source_url": "https://www.uniprot.org/uniprotkb/P9WGR1/entry#structure",
    "trust": "LAB_MEASURED",
    "hint": "",
-   "id": "F12",
+   "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
@@ -128,7 +148,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F13",
+   "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
@@ -138,7 +158,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F14",
+   "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
@@ -148,7 +168,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F15",
+   "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
@@ -158,7 +178,7 @@
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F16",
+   "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
@@ -168,7 +188,7 @@
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F17",
+   "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
@@ -178,7 +198,7 @@
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F18",
+   "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
@@ -188,7 +208,7 @@
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F19",
+   "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
@@ -198,7 +218,7 @@
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
-   "id": "F20",
+   "id": "F22",
    "retrieved": "2026-12-07"
   }
  ],
@@ -211,7 +231,7 @@
   {
    "section": "domains",
    "source_name": "InterPro P9WGR1",
-   "reason": "InterPro lists no domains for this protein."
+   "reason": "InterPro does not split this protein into separate domains (it classifies it by family instead, above)."
   }
  ],
  "extras": {

@@ -53,12 +53,22 @@
   },
   {
    "section": "domains",
+   "text": "InterPro places this protein in the family: Dihydropteroate synthase type-1 (IPR058150); Dihydropteroate synthase-like (IPR045031).",
+   "source_name": "InterPro P0C002",
+   "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0C002/",
+   "trust": "COMPUTER_INFERRED",
+   "hint": "Look for the 'Family' row on the InterPro protein page.",
+   "id": "F6",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "section": "domains",
    "text": "InterPro finds 2 domain(s) in this protein: Dihydropteroate synthase domain (amino acids 2-262); Pterin-binding domain (amino acids 2-258).",
    "source_name": "InterPro P0C002",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0C002/",
    "trust": "COMPUTER_INFERRED",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
-   "id": "F6",
+   "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
@@ -68,7 +78,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006390/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F7",
+   "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
@@ -78,7 +88,7 @@
    "source_url": "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000489/",
    "trust": "EXPERT_REVIEWED",
    "hint": "The 'Description' section explains what this domain does.",
-   "id": "F8",
+   "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
@@ -88,7 +98,7 @@
    "source_url": "https://www.rcsb.org/structure/7S2I",
    "trust": "LAB_MEASURED",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
-   "id": "F9",
+   "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
@@ -98,17 +108,17 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0C002",
    "trust": "AI_PREDICTED",
    "hint": "The model is coloured by confidence: dark blue = very high, orange = very low.",
-   "id": "F10",
+   "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "prediction",
-   "text": "Amino acids 12-22 are predicted with low confidence, inside the Dihydropteroate synthase domain domain.",
+   "text": "Amino acids 12-22 are predicted with low confidence, inside the Dihydropteroate synthase domain.",
    "source_name": "AlphaFold DB P0C002",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0C002",
    "trust": "AI_PREDICTED",
    "hint": "Hover over the yellow/orange parts of the model to see their scores.",
-   "id": "F11",
+   "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
@@ -118,7 +128,7 @@
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0C002",
    "trust": "AI_PREDICTED",
    "hint": "",
-   "id": "F12",
+   "id": "F13",
    "retrieved": "2026-12-07"
   }
  ],
