@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q06893 is reviewed by an expert curator.",
+   "text": "The UniProt entry Q06893 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt Q06893",
    "source_url": "https://www.uniprot.org/uniprotkb/Q06893/entry",
    "trust": "EXPERT_REVIEWED",
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q06893",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q06893",
    "trust": "AI_PREDICTED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanX with a combined score of 0.99 (0-1), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanX (combined score 0.99 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanHB with a combined score of 0.98 (0-1), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanHB (combined score 0.98 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
@@ -143,7 +143,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanW with a combined score of 0.97 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanW (combined score 0.97 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
@@ -153,7 +153,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanYB with a combined score of 0.97 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanYB (combined score 0.97 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanSB with a combined score of 0.93 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanSB (combined score 0.93 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
    "trust": "TEXT_MINED",

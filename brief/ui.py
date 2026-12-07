@@ -1,0 +1,228 @@
+"""The look of the web page: colours, spacing, cards and badges.
+
+This file only changes how things LOOK. It never changes what the report says: every
+card shows a Fact or a Gap exactly as collected.
+
+Plain-language notes:
+  - CSS is the language that styles web pages (colours, fonts, spacing). STYLES below is
+    one block of CSS added to the page.
+  - The small functions below each return a piece of HTML (the language of web pages)
+    for one visual element, such as a summary card or an evidence badge.
+  - Accessibility: badges always show their text (not colour alone), colours meet
+    contrast guidelines on white, and pictures carry a text description for screen readers.
+"""
+
+import html as _html
+
+import streamlit as st
+
+from .education import TRUST_EXPLAINED
+from .facts import Fact, FactSheet, Gap, Trust
+from .sources.alphafold import BANDS
+
+NAVY = "#1b3a5c"
+TEAL = "#2f7f7a"
+OFF_WHITE = "#f8f7f3"
+
+TRUST_COLOURS = {  # dark enough for white text (contrast ratio at least 4.5:1)
+    Trust.LAB_MEASURED: "#1b6e3a", Trust.EXPERT_REVIEWED: "#1f4f99", Trust.HAND_CHECKED: "#5b3a9e",
+    Trust.COMPUTER_INFERRED: "#8a5300", Trust.AI_PREDICTED: "#a83226", Trust.TEXT_MINED: "#5a6670",
+}
+BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13", "very low": "#ff7d45"}
+
+STYLES = f"""
+<style>
+:root {{ --mpb-navy: {NAVY}; --mpb-teal: {TEAL}; --mpb-off: {OFF_WHITE}; }}
+.block-container {{ max-width: 1100px; padding-top: 3.5rem; }}
+h1, h2, h3 {{ color: var(--mpb-navy); letter-spacing: -0.01em; }}
+h3 {{ font-size: 1.15rem !important; margin-top: 1.2rem !important; }}
+p, li {{ line-height: 1.6; }}
+a {{ color: var(--mpb-teal); }}
+
+.mpb-hero {{ background: linear-gradient(135deg, {NAVY} 0%, #24506f 100%); color: white;
+  border-radius: 14px; padding: 2rem 2rem 1.6rem; margin: .8rem 0 1.2rem; }}
+.mpb-hero h1 {{ color: white; font-size: 2rem; margin: 0 0 .4rem; padding: 0; }}
+.mpb-hero p {{ color: #dfe8ee; font-size: 1.05rem; margin: 0; max-width: 46rem; }}
+.mpb-hero .mpb-tag {{ display: inline-block; background: rgba(255,255,255,.14); border-radius: 999px;
+  padding: .15rem .7rem; font-size: .8rem; margin-top: .9rem; margin-right: .4rem; }}
+
+.mpb-card {{ background: white; border: 1px solid #dde3e6; border-radius: 10px; padding: .9rem 1rem;
+  margin-bottom: .6rem; }}
+.mpb-card h4 {{ margin: 0 0 .25rem; font-size: 1rem; color: var(--mpb-navy); }}
+.mpb-card p {{ margin: 0; color: #4a5866; font-size: .9rem; }}
+
+.mpb-grid {{ display: flex; flex-wrap: wrap; gap: .6rem; margin: .4rem 0 1rem; }}
+.mpb-stat {{ flex: 1 1 150px; background: white; border: 1px solid #dde3e6; border-top: 3px solid var(--mpb-teal);
+  border-radius: 10px; padding: .7rem .9rem; min-width: 0; }}
+.mpb-stat .label {{ font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #5a6670; }}
+.mpb-stat .value {{ font-size: 1.05rem; font-weight: 600; color: var(--mpb-navy); overflow-wrap: anywhere; }}
+.mpb-stat .sub {{ font-size: .8rem; color: #5a6670; }}
+
+.mpb-report-head h2 {{ margin: .2rem 0 0; font-size: 1.6rem; color: var(--mpb-navy); }}
+.mpb-report-head p {{ margin: .2rem 0 .4rem; color: #4a5866; }}
+
+.mpb-fact {{ background: white; border: 1px solid #e2e7ea; border-left: 4px solid var(--mpb-teal);
+  border-radius: 8px; padding: .65rem .9rem; margin-bottom: .5rem; }}
+.mpb-fact .text {{ margin: 0 0 .35rem; color: #1a2433; line-height: 1.55; }}
+.mpb-fact .meta {{ font-size: .8rem; color: #5a6670; display: flex; flex-wrap: wrap; gap: .3rem .6rem;
+  align-items: center; }}
+.mpb-fact .fid {{ font-weight: 600; color: var(--mpb-navy); }}
+.mpb-gap {{ background: #f3f1ea; border: 1px dashed #b9b3a3; border-radius: 8px; padding: .6rem .9rem;
+  margin-bottom: .5rem; font-size: .9rem; color: #4a4536; }}
+.mpb-note {{ background: #e6f0ef; border-left: 4px solid var(--mpb-teal); border-radius: 8px;
+  padding: .6rem .9rem; margin: .4rem 0 .8rem; color: #1a2433; }}
+
+.mpb-badge {{ color: white; border-radius: 4px; padding: .05rem .45rem; font-size: .72rem; font-weight: 600;
+  white-space: nowrap; }}
+.mpb-legend-row {{ margin: .3rem 0; font-size: .9rem; }}
+.mpb-row-title {{ font-weight: 600; color: var(--mpb-navy); }}
+.mpb-row-sub {{ font-size: .85rem; color: #4a5866; }}
+.mpb-pill {{ display: inline-block; background: #e6f0ef; color: #1f5d59; border-radius: 999px; padding: 0 .5rem;
+  font-size: .72rem; margin-right: .25rem; }}
+
+.mpb-steps {{ display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }}
+.mpb-step {{ flex: 1 1 220px; background: white; border: 1px solid #dde3e6; border-radius: 10px; padding: .8rem 1rem; }}
+.mpb-step b {{ color: var(--mpb-navy); }}
+.mpb-brand {{ font-weight: 700; color: var(--mpb-navy); font-size: 1.1rem; margin-bottom: .6rem; }}
+
+@media (max-width: 640px) {{
+  .mpb-hero {{ padding: 1.3rem 1.1rem; }}
+  .mpb-hero h1 {{ font-size: 1.5rem; }}
+  .block-container {{ padding-left: .8rem; padding-right: .8rem; }}
+}}
+</style>
+"""
+
+
+def esc(text) -> str:
+    return _html.escape(str(text if text is not None else ""))
+
+
+def html(snippet: str) -> None:
+    st.html(snippet)
+
+
+def inject_styles() -> None:
+    st.html(STYLES)
+
+
+def sidebar_brand() -> str:
+    return '<div class="mpb-brand">🧫 Microbial Protein Brief</div>'
+
+
+def hero() -> str:
+    return (
+        '<section class="mpb-hero" aria-label="About this tool">'
+        "<h1>Microbial Protein Brief</h1>"
+        "<p>Plain-language reports on microbial proteins, assembled from public scientific databases. "
+        "Every fact links to its source, shows how it was produced, and when it was retrieved.</p>"
+        '<span class="mpb-tag">UniProt</span><span class="mpb-tag">InterPro</span>'
+        '<span class="mpb-tag">RCSB PDB</span><span class="mpb-tag">AlphaFold DB</span>'
+        '<span class="mpb-tag">STRING</span>'
+        "</section>"
+    )
+
+
+def how_it_works() -> str:
+    steps = [
+        ("1. Identify", "Pick the exact UniProt entry. Gene names are shared, so check the organism."),
+        ("2. Collect", "Records are gathered from five public databases, each with a source link and date."),
+        ("3. Read and reuse", "Browse the report by topic, download it, or take it to your own AI assistant."),
+    ]
+    cards = "".join(f'<div class="mpb-step"><b>{esc(t)}</b><br>{esc(d)}</div>' for t, d in steps)
+    return f'<h3>How it works</h3><div class="mpb-steps">{cards}</div>'
+
+
+def library_row(entry: dict, ready: bool) -> str:
+    pills = "".join(f'<span class="mpb-pill">{esc(b)}</span>' for b in entry["basis"])
+    status = "Saved report" if ready else "Live lookup"
+    return (f'<div><span class="mpb-row-title">{esc(entry["label"])}</span> '
+            f'<span class="mpb-row-sub">· <i>{esc(entry["organism"])}</i> · {esc(entry["accession"])} · {status}</span>'
+            f'<br>{pills}<span class="mpb-row-sub">{esc(entry["why"])}</span></div>')
+
+
+def trust_badge(trust: Trust) -> str:
+    meaning = esc(TRUST_EXPLAINED[trust.name])
+    return (f'<span class="mpb-badge" title="{meaning}" style="background:{TRUST_COLOURS[trust]}">'
+            f"{esc(trust.value)}</span>")
+
+
+def report_header(title: str, info: dict, accession: str, retrieved: str) -> str:
+    gene = f"gene <i>{esc(info.get('gene'))}</i> · " if info.get("gene") else ""
+    return (f'<div class="mpb-report-head"><h2>{esc(title)}</h2>'
+            f"<p>{gene}UniProt {esc(accession)} · database records retrieved {esc(retrieved)}</p></div>")
+
+
+def summary_cards(sheet: FactSheet) -> str:
+    info = sheet.extras.get("uniprot", {})
+    domains = sheet.extras.get("domains") or []
+    pdb_count = len(info.get("pdb_ids") or [])
+    plddt = sheet.extras.get("plddt") or []
+    alphafold = f"AlphaFold model, mean pLDDT {sum(plddt) / len(plddt):.0f}" if plddt else "No AlphaFold model"
+    reviewed = "Reviewed (Swiss-Prot)" if info.get("reviewed") else "Unreviewed (TrEMBL)"
+    taxon = f"Taxon {info.get('taxon_id')}" if info.get("taxon_id") else ""
+    stats = [
+        ("Organism", f"<i>{esc(info.get('organism', 'unknown'))}</i>", esc(taxon)),
+        ("Accession", esc(sheet.accession), esc(reviewed)),
+        ("Sequence length", f"{esc(info.get('length', '?'))} aa", "amino acids"),
+        ("InterPro domains", str(len(domains)), "separate domains found"),
+        ("Structures", f"{pdb_count} in PDB", esc(alphafold)),
+    ]
+    cards = "".join(f'<div class="mpb-stat"><div class="label">{label}</div><div class="value">{value}</div>'
+                    f'<div class="sub">{sub}</div></div>' for label, value, sub in stats)
+    return f'<div class="mpb-grid" role="list" aria-label="Protein summary">{cards}</div>'
+
+
+def note_box(text: str) -> str:
+    return f'<div class="mpb-note">{esc(text)}</div>'
+
+
+def fact_card(fact: Fact) -> str:
+    hint = f'<span title="Where to look on the source page">🔎 {esc(fact.hint)}</span>' if fact.hint else ""
+    return (f'<div class="mpb-fact"><p class="text"><span class="fid">[{esc(fact.id)}]</span> {esc(fact.text)}</p>'
+            f'<div class="meta">{trust_badge(fact.trust)}'
+            f'<a href="{esc(fact.source_url)}" target="_blank" rel="noopener">{esc(fact.source_name)}</a>'
+            f"<span>retrieved {esc(fact.retrieved)}</span>{hint}</div></div>")
+
+
+def gap_card(gap: Gap, show_section: str = "") -> str:
+    where = esc(show_section) if show_section else esc(gap.source_name)
+    return f'<div class="mpb-gap"><b>Not available</b> ({where}): {esc(gap.reason)}</div>'
+
+
+def confidence_picture(scores: list[float], domains: list[dict]) -> str:
+    """AlphaFold explainer: one coloured stripe per amino acid, InterPro domains underneath."""
+    n = len(scores)
+    width, bar_h = 800, 28
+    x = lambda pos: (pos - 1) / n * width  # amino acid number -> position on the picture
+    low = sum(1 for s in scores if s < 70)
+    description = (f"Confidence along {n} amino acids: {n - low} at or above 70, {low} below 70. "
+                   + "; ".join(f"{d.get('name') or d.get('ipr')} at {d['start']}-{d['end']}" for d in domains))
+    parts = []
+    for i, score in enumerate(scores, start=1):
+        colour = next(BAND_COLOURS[name] for lowest, name, _ in BANDS if score >= lowest)
+        parts.append(f'<rect x="{x(i):.2f}" y="0" width="{width / n + 0.5:.2f}" height="{bar_h}" fill="{colour}">'
+                     f"<title>Amino acid {i}: pLDDT {score:.0f}</title></rect>")
+    y = bar_h + 10
+    for row, d in enumerate(domains):
+        top = y + (row % 2) * 26  # alternate rows so neighbouring labels do not overlap
+        w = x(d["end"] + 1) - x(d["start"])
+        label = esc(d.get("name") or d.get("ipr") or "domain")
+        parts.append(f'<rect x="{x(d["start"]):.1f}" y="{top}" width="{w:.1f}" height="20" rx="4" fill="#dfe5e8" stroke="#7d8a93">'
+                     f'<title>{label} ({d["start"]}-{d["end"]})</title></rect>'
+                     f'<text x="{x(d["start"]) + 4:.1f}" y="{top + 14}" font-size="11" fill="#1a2433">'
+                     f"{label[: max(3, int(w / 6.5))]}</text>")
+    total_h = y + 56
+    parts.append(f'<text x="0" y="{total_h - 2}" font-size="11" fill="#4a5866">1</text>'
+                 f'<text x="{width - 30}" y="{total_h - 2}" font-size="11" fill="#4a5866">{n}</text>')
+    return (f'<svg role="img" aria-label="{esc(description)}" viewBox="0 0 {width} {total_h}" width="100%" '
+            f'xmlns="http://www.w3.org/2000/svg">' + "".join(parts) + "</svg>")
+
+
+def confidence_legend() -> str:
+    ranges = {"very high": "90-100", "confident": "70-90", "low": "50-70", "very low": "below 50"}
+    items = [f'<span style="display:inline-block;width:14px;height:14px;background:{c};border:1px solid #999;'
+             f'vertical-align:middle;margin-right:4px;"></span>{name} ({ranges[name]})'
+             for name, c in BAND_COLOURS.items()]
+    return '<div style="font-size:0.85em;display:flex;flex-wrap:wrap;gap:.3rem 1rem;">' + "".join(
+        f"<span>{i}</span>" for i in items) + "</div>"

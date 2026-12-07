@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P25051 is reviewed by an expert curator.",
+   "text": "The UniProt entry P25051 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P25051",
    "source_url": "https://www.uniprot.org/uniprotkb/P25051/entry",
    "trust": "EXPERT_REVIEWED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P25051",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P25051",
    "trust": "AI_PREDICTED",

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0AES6 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0AES6 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0AES6",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AES6/entry",
    "trust": "EXPERT_REVIEWED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 101-117 are predicted with low confidence, inside the Histidine kinase/HSP90-like ATPase domain.",
+   "text": "Amino acids 101-117 have low prediction confidence (pLDDT below 70), inside the Histidine kinase/HSP90-like ATPase domain.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 391-405 are predicted with low confidence, between the DNA topoisomerase, type IIA, subunit B, domain 2 and TOPRIM domain domains, likely a flexible linker.",
+   "text": "Amino acids 391-405 have low prediction confidence (pLDDT below 70), between the DNA topoisomerase, type IIA, subunit B, domain 2 and TOPRIM domain domains, likely a flexible linker.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 797-804 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 797-804 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0AES6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AES6",
    "trust": "AI_PREDICTED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with gyrA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3699",
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "LAB_MEASURED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to parC with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with parC (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3699",
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
@@ -273,7 +273,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to dnaN with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, gene fusion, co-expression, text mining.",
+   "text": "STRING reports a functional association with dnaN (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, gene fusion, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3699",
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
@@ -283,7 +283,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to dnaA with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, gene fusion, text mining.",
+   "text": "STRING reports a functional association with dnaA (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, gene fusion, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3699",
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",
@@ -293,7 +293,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to recF with a combined score of 0.98 (0-1), based mainly on gene neighbourhood, gene fusion, co-expression, text mining.",
+   "text": "STRING reports a functional association with recF (combined score 0.98 on a 0-1 scale), based mainly on gene neighbourhood, gene fusion, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3699",
    "source_url": "https://string-db.org/network/511145.b3699",
    "trust": "TEXT_MINED",

@@ -7,7 +7,7 @@ Every piece of information the brief uses is stored as a Fact. A Fact always car
     filled in by a computer rule, or predicted by AI)
 
 The report shows every Fact with its source, label and date, and nothing else.
-That is the core idea of the whole project: nothing is invented.
+The tool adds no claims of its own; how far to trust each one is shown by its label.
 """
 
 import datetime
@@ -23,7 +23,7 @@ class Trust(str, Enum):
     HAND_CHECKED = "Hand-checked source"     # e.g. CDC / WHO facts we verified ourselves
     COMPUTER_INFERRED = "Computer-inferred"  # e.g. an unreviewed UniProt entry, domain scans
     AI_PREDICTED = "AI-predicted"            # e.g. an AlphaFold structure
-    TEXT_MINED = "Text-mined / mixed"        # e.g. STRING links partly from reading papers
+    TEXT_MINED = "Mixed evidence"        # e.g. STRING links partly from reading papers
 
 
 @dataclass

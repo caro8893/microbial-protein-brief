@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0AFI2 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0AFI2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0AFI2",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AFI2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 491-496 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 491-496 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 743-752 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 743-752 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -143,7 +143,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to mukB with a combined score of 1.00 (0-1), based mainly on experiments, text mining.",
+   "text": "STRING reports a functional association with mukB (combined score 1.00 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
    "trust": "LAB_MEASURED",
@@ -153,7 +153,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to parE with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with parE (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
    "trust": "LAB_MEASURED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrB with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with gyrB (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
    "trust": "TEXT_MINED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to tufA with a combined score of 0.98 (0-1), based mainly on co-expression.",
+   "text": "STRING reports a functional association with tufA (combined score 0.98 on a 0-1 scale), based mainly on co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
    "trust": "TEXT_MINED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to tufB with a combined score of 0.98 (0-1), based mainly on co-expression.",
+   "text": "STRING reports a functional association with tufB (combined score 0.98 on a 0-1 scale), based mainly on co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
    "trust": "TEXT_MINED",

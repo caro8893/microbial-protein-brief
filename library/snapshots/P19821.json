@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P19821 is reviewed by an expert curator.",
+   "text": "The UniProt entry P19821 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P19821",
    "source_url": "https://www.uniprot.org/uniprotkb/P19821/entry",
    "trust": "EXPERT_REVIEWED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-10 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-10 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 288-292 are predicted with low confidence, between the Helix-hairpin-helix DNA-binding motif, class 1 and Taq polymerase, thermostable, exonuclease region domains, likely a flexible linker.",
+   "text": "Amino acids 288-292 have low prediction confidence (pLDDT below 70), between the Helix-hairpin-helix DNA-binding motif, class 1 and Taq polymerase, thermostable, exonuclease region domains, likely a flexible linker.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P00722 is reviewed by an expert curator.",
+   "text": "The UniProt entry P00722 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P00722",
    "source_url": "https://www.uniprot.org/uniprotkb/P00722/entry",
    "trust": "EXPERT_REVIEWED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-5 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-5 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P00722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P00722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacY with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with lacY (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacA with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with lacA (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to galM with a combined score of 0.96 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with galM (combined score 0.96 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to galK with a combined score of 0.96 (0-1), based mainly on co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with galK (combined score 0.96 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacI with a combined score of 0.95 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with lacI (combined score 0.95 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
    "trust": "TEXT_MINED",

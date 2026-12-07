@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry A5HBL2 is reviewed by an expert curator.",
+   "text": "The UniProt entry A5HBL2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt A5HBL2",
    "source_url": "https://www.uniprot.org/uniprotkb/A5HBL2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -103,7 +103,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 294-301 are predicted with low confidence, inside the Radical SAM domain.",
+   "text": "Amino acids 294-301 have low prediction confidence (pLDDT below 70), inside the Radical SAM domain.",
    "source_name": "AlphaFold DB A5HBL2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 329-341 are predicted with low confidence, inside the Radical SAM domain.",
+   "text": "Amino acids 329-341 have low prediction confidence (pLDDT below 70), inside the Radical SAM domain.",
    "source_name": "AlphaFold DB A5HBL2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 343-349 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 343-349 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB A5HBL2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB A5HBL2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A5HBL2",
    "trust": "AI_PREDICTED",

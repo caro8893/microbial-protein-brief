@@ -116,11 +116,18 @@ def cross_references(entry: dict, database: str) -> list[dict]:
 # Step 1: find the right protein
 # ---------------------------------------------------------------------------
 
-def find_candidates(query: str, limit: int = 10) -> list[dict]:
+def build_query(query: str, organism: str = "") -> str:
+    """The UniProt search text. An optional organism narrows the matches, e.g. "Staphylococcus aureus"."""
+    organism = organism.strip().replace('"', "")
+    return f'({query}) AND (organism_name:"{organism}")' if organism else query
+
+
+def find_candidates(query: str, limit: int = 10, organism: str = "") -> list[dict]:
     """Return possible matches for what the user typed, best first.
 
     Each candidate is a short summary: accession, name, gene, organism, length, reviewed.
-    If the user typed an exact accession we just return that one entry.
+    If the user typed an exact accession we just return that one entry (the organism
+    filter is not needed then, because an accession is already unique).
     """
     query = query.strip()
     if ACCESSION_PATTERN.match(query.upper()):
@@ -130,7 +137,7 @@ def find_candidates(query: str, limit: int = 10) -> list[dict]:
     data = get_json(
         f"{API}/search",
         params={
-            "query": query,
+            "query": build_query(query, organism),
             "fields": "accession,protein_name,gene_names,organism_name,organism_id,length,reviewed",
             "format": "json",
             "size": limit,
@@ -164,7 +171,8 @@ def collect(sheet: FactSheet, entry: dict) -> None:
     url = entry_page(accession)
     source = f"UniProt {accession}"
     trust = Trust.EXPERT_REVIEWED if is_reviewed(entry) else Trust.COMPUTER_INFERRED
-    review_word = "reviewed by an expert curator" if is_reviewed(entry) else "unreviewed (filled in automatically)"
+    review_word = ("reviewed (Swiss-Prot): it has been manually annotated by UniProt curators" if is_reviewed(entry)
+                   else "unreviewed (TrEMBL): it was annotated automatically and has not been manually reviewed")
 
     name = protein_name(entry)
     organism = entry.get("organism", {}).get("scientificName", "an unknown organism")

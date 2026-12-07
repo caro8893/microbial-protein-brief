@@ -5,12 +5,13 @@ thing on the page (a heading, a text box, a button...). When a reader clicks som
 Streamlit runs this file again from the top.
 
 The page has three parts (chosen in the sidebar):
-  1. Search any protein: live lookup in five public databases.
+  1. Home / search: look up any protein live in five public databases.
   2. Featured library: curated proteins with ready-made reports (instant).
   3. Methods & data sources: how the tool works, its limits, and data licences.
 
-There is no AI here and nothing that costs money per use. Reports are built from the
-fetched facts with fixed templates (brief/report.py).
+There is no AI here and nothing that costs money per use. Reports are laid out from the
+fetched database records with fixed templates (brief/report.py). The look (colours,
+spacing, cards) lives in brief/ui.py so this file can focus on what the page does.
 """
 
 import datetime
@@ -18,14 +19,13 @@ import html
 
 import streamlit as st
 
-from brief import library
+from brief import library, ui
 from brief.collect import build_factsheet
-from brief.education import DATABASES, TRUST_EXPLAINED
+from brief.education import DATABASES, SECTION_INTROS, TRUST_EXPLAINED
 from brief.facts import FactSheet, Trust
 from brief.http import SourceError
-from brief.report import DISCLAIMER, sections_with_content, suggested_prompt, title_of, to_markdown
+from brief.report import DISCLAIMER, suggested_prompt, title_of, to_markdown
 from brief.sources import uniprot
-from brief.sources.alphafold import BANDS
 
 # --- Limits: keep the free host healthy and stay polite to the free databases --------
 SESSION_LOOKUP_LIMIT = 15     # new live reports one visitor can request per visit
@@ -34,11 +34,21 @@ DAILY_LIVE_LIMIT = 300        # new live reports for the whole site per day
 CACHE_HOURS = 24              # how long a report is remembered
 CACHE_MAX_REPORTS = 150       # how many reports are kept in memory at once
 
-TRUST_COLOURS = {
-    Trust.LAB_MEASURED: "#1b7f3b", Trust.EXPERT_REVIEWED: "#1f5fbf", Trust.HAND_CHECKED: "#6a3fb5",
-    Trust.COMPUTER_INFERRED: "#b26b00", Trust.AI_PREDICTED: "#c0392b", Trust.TEXT_MINED: "#7f8c8d",
+# Which report sections go in which tab.
+TABS = [
+    ("Overview", ["identity", "organism", "society", "detect"]),
+    ("Biological function", ["function", "location"]),
+    ("Domains", ["domains"]),
+    ("Structures", ["structure", "prediction"]),
+    ("Functional associations", ["partners"]),
+]
+SECTION_TITLES = {
+    "identity": "Identity", "organism": "The organism", "society": "Why it matters",
+    "detect": "What labs look for", "function": "Function", "location": "Location in the cell",
+    "domains": "Families and domains (InterPro)", "structure": "Lab-measured structures (PDB)",
+    "prediction": "AI-predicted structure (AlphaFold)", "partners": "Functional associations (STRING)",
 }
-BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13", "very low": "#ff7d45"}
+PAGES = ["Home", "Featured library", "Methods & data sources"]
 
 
 # ---------------------------------------------------------------------------
@@ -46,8 +56,8 @@ BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13"
 # ---------------------------------------------------------------------------
 
 @st.cache_data(ttl=CACHE_HOURS * 3600, max_entries=500, show_spinner=False)
-def search(query: str) -> list[dict]:
-    return uniprot.find_candidates(query)
+def search(query: str, organism: str = "") -> list[dict]:
+    return uniprot.find_candidates(query, organism=organism)
 
 
 @st.cache_data(ttl=CACHE_HOURS * 3600, max_entries=CACHE_MAX_REPORTS, show_spinner=False)
@@ -105,85 +115,84 @@ def get_report(accession: str) -> FactSheet | None:
     return FactSheet.from_dict(data)
 
 
+def go_to(page: str, **state) -> None:
+    """Switch page (used by buttons on the home page)."""
+    st.session_state["nav"] = page
+    st.session_state.update(state)
+
+
 # ---------------------------------------------------------------------------
-# Drawing helpers
+# The report
 # ---------------------------------------------------------------------------
 
-def trust_badge(trust: Trust) -> str:
-    meaning = html.escape(TRUST_EXPLAINED[trust.name])
-    return (f'<span title="{meaning}" style="background:{TRUST_COLOURS[trust]};color:white;'
-            f'border-radius:4px;padding:1px 6px;font-size:0.75em;white-space:nowrap;">{trust.value}</span>')
+def show_sections(sheet: FactSheet, keys: list[str]) -> None:
+    shown = False
+    for key in keys:
+        facts = sheet.by_section(key)
+        gaps = [g for g in sheet.gaps if g.section == key]
+        if not (facts or gaps):
+            continue
+        shown = True
+        st.markdown(f"### {SECTION_TITLES[key]}")
+        st.caption(SECTION_INTROS.get(key, ""))
+        ui.html("".join(ui.fact_card(f) for f in facts) + "".join(ui.gap_card(g) for g in gaps))
+        if key == "domains" and sheet.extras.get("domains"):
+            st.dataframe(
+                [{"Domain": d.get("name"), "InterPro": d.get("ipr"), "Start": d["start"], "End": d["end"],
+                  "Length (aa)": d["end"] - d["start"] + 1} for d in sheet.extras["domains"]],
+                hide_index=True, use_container_width=True,
+            )
+        if key == "prediction" and sheet.extras.get("plddt"):
+            st.markdown("**Prediction confidence along the protein**")
+            st.markdown(ui.confidence_picture(sheet.extras["plddt"], sheet.extras.get("domains", [])),
+                        unsafe_allow_html=True)
+            ui.html(ui.confidence_legend())
+            st.caption("Each stripe is one amino acid, coloured as on the AlphaFold website. Grey boxes "
+                       "are InterPro domains. Hover for exact scores.")
+    if not shown:
+        st.info("None of the databases returned information for this part of the report.")
 
 
-def confidence_picture(scores: list[float], domains: list[dict]) -> str:
-    """AlphaFold explainer: one coloured stripe per amino acid, InterPro domains underneath."""
-    n = len(scores)
-    width, bar_h = 800, 28
-    x = lambda pos: (pos - 1) / n * width  # amino acid number -> position on the picture
-    parts = []
-    for i, score in enumerate(scores, start=1):
-        colour = next(BAND_COLOURS[name] for lowest, name, _ in BANDS if score >= lowest)
-        parts.append(f'<rect x="{x(i):.2f}" y="0" width="{width / n + 0.5:.2f}" height="{bar_h}" fill="{colour}">'
-                     f'<title>Amino acid {i}: score {score:.0f}</title></rect>')
-    y = bar_h + 10
-    for row, d in enumerate(domains):
-        top = y + (row % 2) * 26  # alternate rows so neighbouring labels do not overlap
-        w = x(d["end"] + 1) - x(d["start"])
-        label = html.escape(d.get("name") or d.get("ipr") or "domain")
-        parts.append(f'<rect x="{x(d["start"]):.1f}" y="{top}" width="{w:.1f}" height="20" rx="4" fill="#ddd" stroke="#888">'
-                     f'<title>{label} ({d["start"]}-{d["end"]})</title></rect>'
-                     f'<text x="{x(d["start"]) + 4:.1f}" y="{top + 14}" font-size="11" fill="#222">'
-                     f'{label[: max(3, int(w / 6.5))]}</text>')
-    total_h = y + 56
-    parts.append(f'<text x="0" y="{total_h - 2}" font-size="11" fill="#555">1</text>'
-                 f'<text x="{width - 30}" y="{total_h - 2}" font-size="11" fill="#555">{n}</text>')
-    return (f'<svg viewBox="0 0 {width} {total_h}" width="100%" xmlns="http://www.w3.org/2000/svg">'
-            + "".join(parts) + "</svg>")
-
-
-def legend() -> str:
-    items = [f'<span style="background:{c};padding:0 10px;margin-right:4px;"></span>{name}'
-             for name, c in BAND_COLOURS.items()]
-    return '<div style="font-size:0.85em;">' + " &nbsp; ".join(items) + "</div>"
+def show_sources_tab(sheet: FactSheet) -> None:
+    st.markdown("### Every fact and its source")
+    st.dataframe(
+        [{"ID": f.id, "Section": SECTION_TITLES.get(f.section, f.section), "Evidence": f.trust.value,
+          "Source": f.source_name, "Link": f.source_url, "Retrieved": f.retrieved} for f in sheet.facts],
+        hide_index=True, use_container_width=True,
+        column_config={"Link": st.column_config.LinkColumn("Link", display_text="open")},
+    )
+    if sheet.gaps:
+        st.markdown("### Not available")
+        ui.html("".join(ui.gap_card(g, show_section=SECTION_TITLES.get(g.section, g.section)) for g in sheet.gaps))
+    st.markdown("### Evidence labels")
+    ui.html("".join(f'<p class="mpb-legend-row">{ui.trust_badge(Trust[name])} {html.escape(meaning)}</p>'
+                    for name, meaning in TRUST_EXPLAINED.items()))
+    st.markdown("### Data licences")
+    st.markdown("\n".join(f"- **[{name}]({d['url']})**: [{d['license']}]({d['license_url']})"
+                          for name, d in DATABASES.items()))
 
 
 def show_report(sheet: FactSheet, note: str = "") -> None:
     info = sheet.extras.get("uniprot", {})
-    st.subheader(title_of(sheet))
-    st.caption(f"{info.get('organism', '')} · gene {info.get('gene') or 'n/a'} · "
-               f"{info.get('length', '?')} amino acids · UniProt {sheet.accession} · "
-               f"database facts retrieved {sheet.retrieved_on}")
+    ui.html(ui.report_header(title_of(sheet), info, sheet.accession, sheet.retrieved_on))
+    ui.html(ui.summary_cards(sheet))
     if note:
-        st.info(note)
+        ui.html(ui.note_box(note))
 
-    markdown = to_markdown(sheet)
     col1, col2 = st.columns(2)
-    col1.download_button("⬇️ Download report (.md)", markdown, file_name=f"{sheet.accession}_brief.md",
-                         mime="text/markdown", use_container_width=True)
-    with col2.popover("🤖 Use with your own AI", use_container_width=True):
-        st.write("Copy this (button at the top right of the box) and paste it into Claude, ChatGPT "
-                 "or another assistant. It includes the whole report and asks the AI to stick to these facts.")
+    col1.download_button("Download report (.md)", to_markdown(sheet), file_name=f"{sheet.accession}_brief.md",
+                         mime="text/markdown", use_container_width=True, icon=":material/download:")
+    with col2.popover("Use with your own AI", use_container_width=True, icon=":material/content_copy:"):
+        st.write("Copy this (button at the top right of the box) into Claude, ChatGPT or another assistant. "
+                 "It includes the report and asks the AI to stay within these facts.")
         st.code(suggested_prompt(sheet), language=None)
 
-    for key, heading, intro, facts, gaps in sections_with_content(sheet):
-        st.markdown(f"#### {heading}")
-        st.caption(intro)
-        for f in facts:
-            hint = f"<br><small>🔎 Where to look: {html.escape(f.hint)}</small>" if f.hint else ""
-            st.markdown(
-                f'<b>[{f.id}]</b> {html.escape(f.text)} {trust_badge(f.trust)}<br>'
-                f'<small><a href="{html.escape(f.source_url)}" target="_blank">{html.escape(f.source_name)}</a>'
-                f' · retrieved {html.escape(f.retrieved)}</small>{hint}',
-                unsafe_allow_html=True,
-            )
-        for g in gaps:
-            st.markdown(f"🕳️ **Gap ({g.source_name}):** {g.reason}")
-        if key == "prediction" and sheet.extras.get("plddt"):
-            st.markdown("**Where the AI is confident, along the protein** (hover for details)")
-            st.html(confidence_picture(sheet.extras["plddt"], sheet.extras.get("domains", [])))
-            st.html(legend())
-            st.caption("Each thin stripe is one amino acid, coloured like the AlphaFold website. "
-                       "Grey boxes underneath are the domains from InterPro.")
+    tabs = st.tabs([name for name, _ in TABS] + ["Sources"])
+    for tab, (_name, keys) in zip(tabs, TABS):
+        with tab:
+            show_sections(sheet, keys)
+    with tabs[-1]:
+        show_sources_tab(sheet)
     st.caption(DISCLAIMER)
 
 
@@ -191,79 +200,98 @@ def show_report(sheet: FactSheet, note: str = "") -> None:
 # Pages
 # ---------------------------------------------------------------------------
 
-def page_search() -> None:
-    st.title("🧫 Microbial Protein Brief")
-    st.write("A free, plain-language report on any microbial protein, built **only** from public science "
-             "databases. Every line shows its source, how it was produced, and when it was retrieved. "
-             "Nothing is generated by AI, so nothing is invented. Where data is missing, the report says so.")
-    st.caption(DISCLAIMER)
+def page_home() -> None:
+    ui.html(ui.hero())
+    with st.form("search"):
+        col1, col2 = st.columns([3, 2])
+        query = col1.text_input("Protein, gene or UniProt accession", placeholder="e.g. mecA, KPC-2 or P07944",
+                                value=st.session_state.get("query", ""))
+        organism = col2.text_input("Organism (optional)", placeholder="e.g. Staphylococcus aureus",
+                                   value=st.session_state.get("organism", ""),
+                                   help="Narrows the matches when a name is shared by many organisms.")
+        submitted = st.form_submit_button("Search", type="primary", use_container_width=True,
+                                          icon=":material/search:")
+    if submitted:
+        st.session_state.update(query=query.strip(), organism=organism.strip(), search_accession=None)
 
-    query = st.text_input("Protein name, gene, or UniProt accession", placeholder="e.g. mecA, PBP2a, or P07944")
-    if not query:
-        st.write("New here? Try the **Featured library** in the sidebar for instant examples.")
+    query = st.session_state.get("query", "")
+    if query:
+        run_search(query, st.session_state.get("organism", ""))
         return
+
+    st.markdown("### Explore the featured library")
+    st.caption("Curated proteins with ready-made reports, chosen using WHO priority lists, CARD and core microbiology.")
+    categories = library.load_catalogue()["categories"]
+    cols = st.columns(2)
+    for i, category in enumerate(categories):
+        with cols[i % 2].container(border=True):
+            examples = ", ".join(p["label"] for p in category["proteins"][:3])
+            st.markdown(f"**{category['name']}**")
+            n = len(category["proteins"])
+            st.caption(f"{n} protein{'s' if n != 1 else ''} · e.g. {examples}")
+            st.button("Browse category", key=f"cat_{i}", on_click=go_to,
+                      args=("Featured library",), kwargs={"library_category": category["name"]})
+    ui.html(ui.how_it_works())
+
+
+def run_search(query: str, organism: str) -> None:
     if session_count("searches") >= SESSION_SEARCH_LIMIT:
         st.warning("You've reached this visit's search limit. Please come back later.")
         return
     try:
-        candidates = search(query.strip())
+        candidates = search(query, organism)
         bump("searches")
     except SourceError as error:
         st.error(f"UniProt could not be reached right now ({error}). Please try again in a few minutes.")
         return
     if not candidates:
-        st.warning("UniProt found nothing for that. Try another name, or paste an accession like P07944.")
+        st.warning("UniProt found nothing for that. Check the spelling, remove the organism filter, "
+                   "or paste an accession like P07944.")
         return
 
-    st.markdown("##### 1. Pick the exact protein")
+    st.markdown("### 1. Choose the exact protein")
     if len({c["name"] for c in candidates}) > 1:
-        st.info("Several **different** proteins match this name. Gene names are not unique (for example, "
-                "*mecA* names both the MRSA resistance protein and an unrelated adapter protein), so check "
-                "the name, organism and length.")
+        st.info("These matches are **different proteins**. Gene names are not unique, so check the name, "
+                "organism and length. The organism filter above can narrow the list.")
     labels = [
-        f'{"⭐ " if c["reviewed"] else ""}{c["accession"]} · {c["name"]} · {c["gene"] or "no gene name"} '
+        f'{"★ " if c["reviewed"] else ""}{c["accession"]} · {c["name"]} · {c["gene"] or "no gene name"} '
         f'· {c["organism"]} · {c["length"]} aa'
         for c in candidates
     ]
-    choice = st.radio("Matches from UniProt (⭐ = reviewed by an expert curator)", labels, index=0)
+    choice = st.radio("Matches from UniProt (★ = reviewed entry)", labels, index=0)
     accession = candidates[labels.index(choice)]["accession"]
-    if st.button(f"Make the report for {accession}", type="primary"):
+    if st.button(f"Build report for {accession}", type="primary"):
         st.session_state["search_accession"] = accession
 
     chosen = st.session_state.get("search_accession")
     if chosen:
-        st.markdown("##### 2. Report")
+        st.markdown("### 2. Report")
         sheet = get_report(chosen)
         if sheet:
             show_report(sheet)
 
 
 def page_library() -> None:
-    st.title("📚 Featured Microbial Protein Library")
     catalogue = library.load_catalogue()
-    st.write("A curated set of proteins for learning, with an emphasis on antimicrobial resistance plus "
-             "foundational microbiology proteins. This is **not** a list of the most searched proteins. "
-             "Each one was chosen for a stated reason:")
+    st.title("Featured Microbial Protein Library")
+    sources = catalogue["selection_sources"]
     st.markdown(
-        f"- **WHO-BPPL-2024**: the organism or resistance is on the [WHO Bacterial Priority Pathogens List 2024]"
-        f"({catalogue['selection_sources']['WHO-BPPL-2024']})\n"
-        f"- **WHO-FPPL-2022**: the organism is on the [WHO Fungal Priority Pathogens List 2022]"
-        f"({catalogue['selection_sources']['WHO-FPPL-2022']})\n"
-        f"- **CARD**: catalogued as a resistance determinant in [CARD]({catalogue['selection_sources']['CARD']})\n"
-        "- **Foundational**: a protein every microbiology or biotech learner meets (curator choice)"
+        "Curated for learning, with an emphasis on antimicrobial resistance plus foundational microbiology. "
+        "Not a list of the most searched proteins. Selection basis: "
+        f"[WHO-BPPL-2024]({sources['WHO-BPPL-2024']}) · [WHO-FPPL-2022]({sources['WHO-FPPL-2022']}) · "
+        f"[CARD]({sources['CARD']}) · Foundational (curator choice)."
     )
     entries = library.all_entries()
     categories = [c["name"] for c in catalogue["categories"]]
-    category = st.selectbox("Category", categories)
-    in_category = [e for e in entries if e["category"] == category]
-    for e in in_category:
-        saved = "⚡ ready" if library.load_snapshot(e["accession"]) else "live lookup"
-        cols = st.columns([5, 1])
-        cols[0].markdown(f"**{e['label']}** · *{e['organism']}* · {e['accession']} · "
-                         f"`{', '.join(e['basis'])}` · {saved}<br><small>Why featured (curator note): "
-                         f"{html.escape(e['why'])}</small>", unsafe_allow_html=True)
-        if cols[1].button("Open", key=f"open_{e['accession']}"):
-            st.session_state["library_accession"] = e["accession"]
+    default = st.session_state.get("library_category")
+    category = st.selectbox("Category", categories,
+                            index=categories.index(default) if default in categories else 0)
+    for e in [e for e in entries if e["category"] == category]:
+        cols = st.columns([5, 1], vertical_alignment="center")
+        with cols[0]:
+            ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
+        cols[1].button("Open", key=f"open_{e['accession']}", use_container_width=True,
+                       on_click=lambda a=e["accession"]: st.session_state.update(library_accession=a))
 
     chosen = st.session_state.get("library_accession")
     if chosen:
@@ -275,69 +303,65 @@ def page_library() -> None:
 
 
 def page_methods() -> None:
-    st.title("🔬 Methods & Data Sources")
+    st.title("Methods & data sources")
     st.markdown("""
-**What this tool is.** A free educational tool that gathers facts about one protein from five public
-databases and lays them out as a plain-language report. It is independent and not affiliated with or
-endorsed by any of the databases, the WHO, the CDC or CARD.
+**What this tool is.** A free, independent educational tool that gathers database records about one
+protein and lays them out as a plain-language report. It is not affiliated with or endorsed by any of
+the databases, the WHO, the CDC or CARD.
 
 **How a report is made**
-1. **Identify the exact protein** with UniProt. Gene names are not unique, so the reader picks from all matches.
-2. **Collect facts** from UniProt, InterPro, RCSB PDB, AlphaFold DB and STRING. Each fact is stored with its
-   source link, an evidence label and the date it was retrieved.
-3. **Add hand-checked context** (organism, public-health importance, what labs test for), only where a person
+1. **Identify the exact protein** with UniProt. Gene names are not unique, so the reader chooses from
+   all matches, optionally filtered by organism.
+2. **Collect records** from UniProt, InterPro, RCSB PDB, AlphaFold DB and STRING. Each fact keeps its
+   source link, an evidence label and its retrieval date.
+3. **Add hand-checked context** (organism, public-health importance, lab testing) only where a person
    has checked it against sources such as the CDC, WHO or CARD.
-4. **Lay out the report with fixed templates.** No text is generated by AI. If a database has nothing, or is
-   down, the report shows a gap and explains why, instead of guessing.
+4. **Lay out the report with fixed templates.** No AI writes the text. The report only repeats what the
+   databases say, so it is as reliable as those records; errors in a database will appear here too.
+   Missing or unreachable data is shown as "not available" instead of being filled in.
 
-**Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates, so they
-load instantly. Selection criteria are listed on the library page. Saved reports can become out of date; the
-date on every fact tells you how fresh it is.
+**Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates,
+so they load instantly. Saved reports can become out of date; check the date on each fact.
 
-**Using your own AI.** Each report can be downloaded, or copied with a suggested prompt that asks your AI
-assistant to use only the report's facts and to say when something is not covered. What your AI writes is
-outside this tool's checks.
+**Using your own AI.** Reports can be downloaded or copied with a suggested prompt that asks your AI
+assistant to stay within the report's facts. What your AI writes is outside this tool's checks.
 """)
     st.markdown("#### Evidence labels")
-    for name, meaning in TRUST_EXPLAINED.items():
-        st.markdown(f"{trust_badge(Trust[name])} {html.escape(meaning)}", unsafe_allow_html=True)
-
+    ui.html("".join(f'<p class="mpb-legend-row">{ui.trust_badge(Trust[name])} {html.escape(meaning)}</p>'
+                    for name, meaning in TRUST_EXPLAINED.items()))
     st.markdown("#### The databases")
     for name, d in DATABASES.items():
-        st.markdown(f"**[{name}]({d['url']})**: {d['what']}  \n*How it's made:* {d['how_made']}  \n"
-                    f"*Licence:* [{d['license']}]({d['license_url']})")
-
+        with st.expander(name):
+            st.markdown(f"{d['what']}\n\n*How it's made:* {d['how_made']}\n\n"
+                        f"*Licence:* [{d['license']}]({d['license_url']}) · [Website]({d['url']})")
     st.markdown("""
 #### Limitations
-- **Coverage depends on the databases.** Many microbial proteins have no lab structure, no reviewed entry,
-  or no STRING data (STRING uses one reference genome per species, so genes not in that strain, such as
-  *mecA* in MRSA, are missing).
-- **Computer-inferred and AI-predicted facts can be wrong.** They are labelled so you can weigh them.
-- **Hand-checked context exists only for some proteins.** Elsewhere that part is left as a gap.
-- **Snapshots age.** Featured reports show the date they were retrieved.
+- **Reports are only as good as the databases.** Records can contain errors or be out of date.
+- **Coverage varies.** Many microbial proteins have no lab structure, no reviewed entry, or no STRING
+  data (STRING uses one reference genome per species, so genes absent from that strain, such as *mecA*
+  in MRSA, are missing).
+- **Automatically assigned and AI-predicted facts can be wrong.** They are labelled so you can weigh them.
+- **Hand-checked context exists only for some proteins.** Elsewhere that part is shown as not available.
 - **Not for clinical use.** For learning and research, not for treatment decisions.
 
 #### Fair use and limits
-To keep this free service healthy and to respect the public databases, each visitor can request a limited
-number of new live reports per visit, and the site has a daily total. Reports are remembered for a day, so
-repeat views are instant. Featured library reports are always available.
+Each visitor can request a limited number of new live reports per visit, and the site has a daily total.
+Reports are remembered for a day, so repeat views are instant. Featured library reports are always available.
 
-#### Architecture
-The data engine (`brief/sources/`, `brief/collect.py`) is separate from this web page, so it can also be
-offered later as an MCP connector for people's own AI assistants. Code: Python + Streamlit, hosted free on
-Streamlit Community Cloud.
-
-#### Credits
-Data from UniProt (CC BY 4.0), InterPro (CC0), RCSB PDB / wwPDB (CC0), AlphaFold DB (CC BY 4.0;
-Fleming et al., 2025, *J Mol Biol*) and STRING (CC BY 4.0). Selection criteria reference the WHO priority
-pathogen lists and CARD (McMaster University); CARD content is linked, not copied.
+#### Architecture and credits
+Python + Streamlit, hosted free on Streamlit Community Cloud. The data engine (`brief/sources/`,
+`brief/collect.py`) is separate from the web page so it can later be offered as an MCP connector.
+Data: UniProt (CC BY 4.0), InterPro (CC0), RCSB PDB / wwPDB (CC0), AlphaFold DB (CC BY 4.0;
+Fleming et al., 2025, *J Mol Biol*) and STRING (CC BY 4.0). Selection criteria reference the WHO
+priority pathogen lists and CARD (McMaster University); CARD content is linked, not copied.
 """)
 
 
-st.set_page_config(page_title="Microbial Protein Brief", page_icon="🧫", layout="centered")
-PAGES = {"🔎 Search any protein": page_search, "📚 Featured library": page_library,
-         "🔬 Methods & data sources": page_methods}
+st.set_page_config(page_title="Microbial Protein Brief", page_icon="🧫", layout="wide")
+ui.inject_styles()
 with st.sidebar:
-    page = st.radio("Go to", list(PAGES), label_visibility="collapsed")
-    st.caption("Free and independent. No account needed. " + DISCLAIMER)
-PAGES[page]()
+    ui.html(ui.sidebar_brand())
+    page = st.radio("Navigation", PAGES, key="nav", label_visibility="collapsed")
+    st.caption("Free and independent. No account needed.\n\n" + DISCLAIMER)
+
+{"Home": page_home, "Featured library": page_library, "Methods & data sources": page_methods}[page]()

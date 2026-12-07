@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P52002 is reviewed by an expert curator.",
+   "text": "The UniProt entry P52002 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
    "trust": "EXPERT_REVIEWED",
@@ -273,7 +273,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 505-509 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 505-509 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P52002",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P52002",
    "trust": "AI_PREDICTED",
@@ -283,7 +283,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 673-678 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 673-678 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P52002",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P52002",
    "trust": "AI_PREDICTED",
@@ -293,7 +293,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1032-1046 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1032-1046 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P52002",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P52002",
    "trust": "AI_PREDICTED",
@@ -303,7 +303,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P52002",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P52002",
    "trust": "AI_PREDICTED",
@@ -313,7 +313,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to mexA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with mexA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
    "trust": "LAB_MEASURED",
@@ -323,7 +323,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to oprM with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with oprM (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
    "trust": "LAB_MEASURED",
@@ -333,7 +333,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to opmQ with a combined score of 1.00 (0-1), based mainly on curated databases, co-occurrence across species.",
+   "text": "STRING reports a functional association with opmQ (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
    "trust": "TEXT_MINED",
@@ -343,7 +343,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to oprJ with a combined score of 0.99 (0-1), based mainly on curated databases, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with oprJ (combined score 0.99 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
    "trust": "TEXT_MINED",
@@ -353,7 +353,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to PA4974 with a combined score of 0.99 (0-1), based mainly on curated databases.",
+   "text": "STRING reports a functional association with PA4974 (combined score 0.99 on a 0-1 scale), based mainly on curated databases. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
    "trust": "TEXT_MINED",

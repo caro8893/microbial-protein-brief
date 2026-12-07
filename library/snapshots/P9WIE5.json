@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P9WIE5 is reviewed by an expert curator.",
+   "text": "The UniProt entry P9WIE5 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P9WIE5",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WIE5/entry",
    "trust": "EXPERT_REVIEWED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-23 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-23 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P9WIE5",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WIE5",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P9WIE5",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WIE5",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to furA with a combined score of 0.98 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with furA (combined score 0.98 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
    "trust": "TEXT_MINED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ahpC with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with ahpC (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
    "trust": "TEXT_MINED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to sodA with a combined score of 0.96 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with sodA (combined score 0.96 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
    "trust": "TEXT_MINED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to pncA with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with pncA (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
    "trust": "TEXT_MINED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to Rv1907c with a combined score of 0.96 (0-1), based mainly on gene neighbourhood, co-expression.",
+   "text": "STRING reports a functional association with Rv1907c (combined score 0.96 on a 0-1 scale), based mainly on gene neighbourhood, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
    "trust": "TEXT_MINED",

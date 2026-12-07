@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0A0J7 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0A0J7 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0A0J7",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A0J7/entry",
    "trust": "EXPERT_REVIEWED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 180-199 are predicted with low confidence, inside the Major facilitator superfamily domain.",
+   "text": "Amino acids 180-199 have low prediction confidence (pLDDT below 70), inside the Major facilitator superfamily domain.",
    "source_name": "AlphaFold DB P0A0J7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A0J7",
    "trust": "AI_PREDICTED",
@@ -273,7 +273,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0A0J7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A0J7",
    "trust": "AI_PREDICTED",

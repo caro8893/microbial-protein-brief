@@ -140,3 +140,8 @@ def test_location_sentence_is_tidy_and_never_repeats():
     assert uniprot.location_sentence(["Secreted"]) == "It is secreted: made inside the cell and sent outside it."
     assert uniprot.location_sentence(["Cytoplasm", "Cell inner membrane", "Cytoplasm"]) == \
         "It is found in the cytoplasm and the cell inner membrane."
+
+
+def test_organism_filter_narrows_the_uniprot_query():
+    assert uniprot.build_query("mecA", "Staphylococcus aureus") == '(mecA) AND (organism_name:"Staphylococcus aureus")'
+    assert uniprot.build_query("mecA", "") == "mecA"

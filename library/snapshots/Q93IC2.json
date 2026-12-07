@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q93IC2 is unreviewed (filled in automatically).",
+   "text": "The UniProt entry Q93IC2 is unreviewed (TrEMBL): it was annotated automatically and has not been manually reviewed.",
    "source_name": "UniProt Q93IC2",
    "source_url": "https://www.uniprot.org/uniprotkb/Q93IC2/entry",
    "trust": "COMPUTER_INFERRED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-26 are predicted with low confidence, overlapping the membrane anchor (expected: AlphaFold predicts the protein without its membrane).",
+   "text": "Amino acids 1-26 have low prediction confidence (pLDDT below 70), overlapping the membrane anchor (AlphaFold models the protein chain on its own, without the surrounding membrane).",
    "source_name": "AlphaFold DB Q93IC2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 603-611 are predicted with low confidence, inside the Penicillin-binding protein, transpeptidase domain.",
+   "text": "Amino acids 603-611 have low prediction confidence (pLDDT below 70), inside the Penicillin-binding protein, transpeptidase domain.",
    "source_name": "AlphaFold DB Q93IC2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q93IC2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q93IC2",
    "trust": "AI_PREDICTED",

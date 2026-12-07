@@ -1,8 +1,9 @@
 """Turn a FactSheet into a report, using fixed templates (no AI).
 
 Why templates instead of AI? Every sentence in the report is a fact we fetched, shown
-with its source link, evidence label and retrieval date. Nothing is generated, so
-nothing can be invented. If a database has no answer, the report says so (a "gap").
+with its source link, evidence label and retrieval date. The tool adds no claims of its
+own, but the databases themselves can contain errors, so evidence labels matter.
+If a database has no answer, the report says so (a "gap").
 
 Two outputs:
   - to_markdown(): the whole report as a Markdown text file, for Copy/Download.
@@ -43,7 +44,7 @@ def to_markdown(sheet: FactSheet) -> str:
         f"- **Organism:** {info.get('organism', 'unknown')}",
         f"- **Length:** {info.get('length', '?')} amino acids",
         f"- **Database facts retrieved:** {sheet.retrieved_on}",
-        f"- **Made with:** {TOOL_NAME} (facts only, no AI-generated text)",
+        f"- **Made with:** {TOOL_NAME} (database records laid out with templates; no AI-generated text)",
         "",
         f"> {DISCLAIMER}",
         "",

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0A8V2 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0A8V2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0A8V2",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A8V2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 906-911 are predicted with low confidence, inside the DNA-directed RNA polymerase, subunit 2, hybrid-binding domain.",
+   "text": "Amino acids 906-911 have low prediction confidence (pLDDT below 70), inside the DNA-directed RNA polymerase, subunit 2, hybrid-binding domain.",
    "source_name": "AlphaFold DB P0A8V2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A8V2",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0A8V2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A8V2",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoS with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with rpoS (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
    "trust": "LAB_MEASURED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoD with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpoD (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
    "trust": "LAB_MEASURED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to nusA with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression.",
+   "text": "STRING reports a functional association with nusA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
    "trust": "LAB_MEASURED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpoA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
    "trust": "LAB_MEASURED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpsD with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpsD (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
    "trust": "LAB_MEASURED",

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P02976 is reviewed by an expert curator.",
+   "text": "The UniProt entry P02976 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P02976",
    "source_url": "https://www.uniprot.org/uniprotkb/P02976/entry",
    "trust": "EXPERT_REVIEWED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-40 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-40 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 91-99 are predicted with low confidence, inside the Protein A, Ig-binding domain.",
+   "text": "Amino acids 91-99 have low prediction confidence (pLDDT below 70), inside the Protein A, Ig-binding domain.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 152-157 are predicted with low confidence, inside the Protein A, Ig-binding domain.",
+   "text": "Amino acids 152-157 have low prediction confidence (pLDDT below 70), inside the Protein A, Ig-binding domain.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 210-215 are predicted with low confidence, inside the Protein A, Ig-binding domain.",
+   "text": "Amino acids 210-215 have low prediction confidence (pLDDT below 70), inside the Protein A, Ig-binding domain.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 268-274 are predicted with low confidence, inside the Protein A, Ig-binding domain.",
+   "text": "Amino acids 268-274 have low prediction confidence (pLDDT below 70), inside the Protein A, Ig-binding domain.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 327-420 are predicted with low confidence, between the Protein A, Ig-binding domain and LysM domain domains, likely a flexible linker.",
+   "text": "Amino acids 327-420 have low prediction confidence (pLDDT below 70), between the Protein A, Ig-binding domain and LysM domain domains, likely a flexible linker.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 467-516 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 467-516 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P02976",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02976",
    "trust": "AI_PREDICTED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to fnbA with a combined score of 0.88 (0-1), based mainly on experiments, text mining.",
+   "text": "STRING reports a functional association with fnbA (combined score 0.88 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 93061.SAOUHSC_00069",
    "source_url": "https://string-db.org/network/93061.SAOUHSC_00069",
    "trust": "TEXT_MINED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to sdrD with a combined score of 0.83 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with sdrD (combined score 0.83 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 93061.SAOUHSC_00069",
    "source_url": "https://string-db.org/network/93061.SAOUHSC_00069",
    "trust": "TEXT_MINED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to srtA with a combined score of 0.82 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with srtA (combined score 0.82 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 93061.SAOUHSC_00069",
    "source_url": "https://string-db.org/network/93061.SAOUHSC_00069",
    "trust": "TEXT_MINED",
@@ -273,7 +273,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ABD31433.1 with a combined score of 0.77 (0-1), based mainly on experiments, text mining.",
+   "text": "STRING reports a functional association with ABD31433.1 (combined score 0.77 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 93061.SAOUHSC_00069",
    "source_url": "https://string-db.org/network/93061.SAOUHSC_00069",
    "trust": "TEXT_MINED",
@@ -283,7 +283,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ABD30294.1 with a combined score of 0.73 (0-1), based mainly on experiments, text mining.",
+   "text": "STRING reports a functional association with ABD30294.1 (combined score 0.73 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 93061.SAOUHSC_00069",
    "source_url": "https://string-db.org/network/93061.SAOUHSC_00069",
    "trust": "TEXT_MINED",

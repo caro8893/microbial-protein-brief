@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q99ZW2 is reviewed by an expert curator.",
+   "text": "The UniProt entry Q99ZW2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt Q99ZW2",
    "source_url": "https://www.uniprot.org/uniprotkb/Q99ZW2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 175-179 are predicted with low confidence, between the CRISPR-associated endonuclease Cas9, bridge helix and CRISPR-associated endonuclease Cas9, REC lobe domains, likely a flexible linker.",
+   "text": "Amino acids 175-179 have low prediction confidence (pLDDT below 70), between the CRISPR-associated endonuclease Cas9, bridge helix and CRISPR-associated endonuclease Cas9, REC lobe domains, likely a flexible linker.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 713-718 are predicted with low confidence, between the CRISPR-associated endonuclease Cas9, REC lobe and Cas9-type HNH domain domains, likely a flexible linker.",
+   "text": "Amino acids 713-718 have low prediction confidence (pLDDT below 70), between the CRISPR-associated endonuclease Cas9, REC lobe and Cas9-type HNH domain domains, likely a flexible linker.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 764-777 are predicted with low confidence, between the CRISPR-associated endonuclease Cas9, REC lobe and HNH nuclease domains, likely a flexible linker.",
+   "text": "Amino acids 764-777 have low prediction confidence (pLDDT below 70), between the CRISPR-associated endonuclease Cas9, REC lobe and HNH nuclease domains, likely a flexible linker.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 861-868 are predicted with low confidence, inside the Cas9-type HNH domain.",
+   "text": "Amino acids 861-868 have low prediction confidence (pLDDT below 70), inside the Cas9-type HNH domain.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1012-1035 are predicted with low confidence, inside the Cas9, RuvC domain.",
+   "text": "Amino acids 1012-1035 have low prediction confidence (pLDDT below 70), inside the Cas9, RuvC domain.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1243-1249 are predicted with low confidence, inside the CRISPR-associated endonuclease Cas9, PAM-interacting domain.",
+   "text": "Amino acids 1243-1249 have low prediction confidence (pLDDT below 70), inside the CRISPR-associated endonuclease Cas9, PAM-interacting domain.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q99ZW2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q99ZW2",
    "trust": "AI_PREDICTED",

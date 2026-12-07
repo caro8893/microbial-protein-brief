@@ -14,8 +14,9 @@ DATABASES = {
         "url": "https://www.uniprot.org",
         "what": "The main catalogue of proteins. Each protein has an entry (an 'accession' like P07944) "
                 "with its name, gene, organism, job, and links to other databases.",
-        "how_made": "Reviewed entries (Swiss-Prot, gold star) are checked by expert curators who read the "
-                    "research papers. Unreviewed entries (TrEMBL) are filled in automatically by computer rules.",
+        "how_made": "Reviewed entries (Swiss-Prot, gold star) are manually annotated by curators. Individual "
+                    "statements can rest on experiments, similarity to other proteins or prediction, and UniProt "
+                    "marks the evidence for each. Unreviewed entries (TrEMBL) are annotated automatically.",
         "license": "CC BY 4.0 (free to reuse with credit)",
         "license_url": "https://www.uniprot.org/help/license",
     },
@@ -23,8 +24,8 @@ DATABASES = {
         "url": "https://www.ebi.ac.uk/interpro/",
         "what": "Finds a protein's working parts, called domains: stretches that fold into a unit and do "
                 "one job, like binding an antibiotic.",
-        "how_made": "Computer models trained on known protein families scan the sequence; curators write "
-                    "the descriptions of each domain family.",
+        "how_made": "Signatures (statistical models of protein families and domains) are matched to the sequence "
+                    "automatically. The descriptions of each InterPro entry are written by curators.",
         "license": "CC0 (public domain)",
         "license_url": "https://interpro-documentation.readthedocs.io/en/latest/license.html",
     },
@@ -40,18 +41,20 @@ DATABASES = {
         "url": "https://alphafold.ebi.ac.uk",
         "what": "3D shapes predicted by the AlphaFold AI from the protein's sequence, with a confidence "
                 "score (pLDDT, 0-100) for every amino acid.",
-        "how_made": "Predicted by AI, not measured. High-confidence regions are often close to lab "
-                    "structures; low-confidence regions are often flexible or disordered. Not validated "
-                    "for clinical use.",
+        "how_made": "Predicted by AI, not measured. pLDDT is a per-amino-acid estimate of local confidence. "
+                    "Low scores can mean a flexible or disordered region, or simply a region the model could "
+                    "not predict well. pLDDT does not measure how domains are placed relative to each other. "
+                    "Not validated for clinical use.",
         "license": "CC BY 4.0 (free to reuse with credit)",
         "license_url": "https://alphafold.ebi.ac.uk/download",
     },
     "STRING": {
         "url": "https://string-db.org",
-        "what": "A map of proteins that work together: physical contact, the same pathway, or genes "
-                "that travel together across genomes.",
-        "how_made": "Combines lab experiments, curated pathways, genome comparisons and software that "
-                    "reads research papers (text mining). Each link has a score from 0 to 1.",
+        "what": "Functional associations between proteins: proteins that likely contribute to a shared "
+                "function. An association is not necessarily a physical interaction.",
+        "how_made": "Combines several evidence channels: experiments (including some transferred from other "
+                    "organisms), curated databases, co-expression, genomic context and text mining. Each "
+                    "association has a combined confidence score from 0 to 1.",
         "license": "CC BY 4.0 (free to reuse with credit)",
         "license_url": "https://string-db.org/cgi/download",
     },
@@ -72,17 +75,22 @@ SECTION_INTROS = {
                "chain of amino acids.",
     "structure": "3D shapes measured in a lab (PDB). A ligand is a small molecule bound in the structure, "
                  "such as an antibiotic; it shows where and how drugs attach.",
-    "prediction": "The AI-predicted shape from AlphaFold. The score shows where the prediction is "
-                  "reliable. Low-confidence stretches are often flexible parts, not mistakes.",
-    "partners": "Proteins that may work with this one, from STRING. Experimental links are stronger "
-                "evidence than text-mined ones.",
+    "prediction": "The AI-predicted shape from AlphaFold. The pLDDT score shows how confident the model is "
+                  "about the local shape at each position. Low scores may mark flexible regions or regions "
+                  "the model could not predict well.",
+    "partners": "Functional associations from STRING: proteins that likely contribute to a shared function. "
+                "This does not necessarily mean they physically bind.",
 }
 
 TRUST_EXPLAINED = {
-    "LAB_MEASURED": "Measured directly in a lab experiment (e.g. an X-ray structure).",
-    "EXPERT_REVIEWED": "Checked by an expert curator who read the research (e.g. reviewed UniProt).",
+    "LAB_MEASURED": "Based on lab experiments: a measured structure (PDB), or a STRING association with "
+                    "strong experimental evidence.",
+    "EXPERT_REVIEWED": "From a manually curated record (reviewed UniProt / Swiss-Prot entry, or a curated "
+                       "InterPro description). Curated does not always mean experimentally proven.",
     "HAND_CHECKED": "From a public-health or reference source (CDC, WHO, CARD), checked by hand by this project.",
-    "COMPUTER_INFERRED": "Filled in by a computer rule or model and not yet checked by an expert.",
+    "COMPUTER_INFERRED": "Assigned automatically (by annotation rules or sequence-signature matching), "
+                         "not individually reviewed by a curator for this protein.",
     "AI_PREDICTED": "Predicted by AI (AlphaFold), not measured.",
-    "TEXT_MINED": "Found partly by software reading research papers; treat as a lead to check.",
+    "TEXT_MINED": "A STRING association supported mainly by non-experimental evidence (co-expression, genomic "
+                  "context, curated databases or text mining); treat it as a lead to check.",
 }

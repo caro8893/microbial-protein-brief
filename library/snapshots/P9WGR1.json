@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P9WGR1 is reviewed by an expert curator.",
+   "text": "The UniProt entry P9WGR1 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P9WGR1",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WGR1/entry",
    "trust": "EXPERT_REVIEWED",
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 204-210 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 204-210 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P9WGR1",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P9WGR1",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to kasA with a combined score of 1.00 (0-1), based mainly on curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with kasA (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to fabG1 with a combined score of 1.00 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with fabG1 (combined score 1.00 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to kasB with a combined score of 1.00 (0-1), based mainly on curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with kasB (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to fas with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with fas (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to hadB with a combined score of 0.99 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with hadB (combined score 0.99 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
    "trust": "TEXT_MINED",

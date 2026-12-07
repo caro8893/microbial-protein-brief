@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P31224 is reviewed by an expert curator.",
+   "text": "The UniProt entry P31224 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
    "trust": "EXPERT_REVIEWED",
@@ -283,7 +283,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 501-510 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 501-510 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -293,7 +293,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1034-1049 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1034-1049 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -303,7 +303,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -313,7 +313,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to acrA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with acrA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "LAB_MEASURED",
@@ -323,7 +323,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to tolC with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with tolC (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "LAB_MEASURED",
@@ -333,7 +333,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to mdtA with a combined score of 0.99 (0-1), based mainly on curated databases, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with mdtA (combined score 0.99 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",
@@ -343,7 +343,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to acrE with a combined score of 0.98 (0-1), based mainly on curated databases, co-occurrence across species.",
+   "text": "STRING reports a functional association with acrE (combined score 0.98 on a 0-1 scale), based mainly on curated databases, co-occurrence across species. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",
@@ -353,7 +353,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to cusC with a combined score of 0.98 (0-1), based mainly on gene fusion, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with cusC (combined score 0.98 on a 0-1 scale), based mainly on gene fusion, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
    "trust": "TEXT_MINED",

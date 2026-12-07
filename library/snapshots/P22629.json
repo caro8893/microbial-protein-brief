@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P22629 is reviewed by an expert curator.",
+   "text": "The UniProt entry P22629 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P22629",
    "source_url": "https://www.uniprot.org/uniprotkb/P22629/entry",
    "trust": "EXPERT_REVIEWED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-30 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-30 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P22629",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P22629",
    "trust": "AI_PREDICTED",
@@ -143,7 +143,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 175-183 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 175-183 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P22629",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P22629",
    "trust": "AI_PREDICTED",
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P22629",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P22629",
    "trust": "AI_PREDICTED",

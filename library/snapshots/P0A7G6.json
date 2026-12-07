@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0A7G6 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0A7G6 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0A7G6",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A7G6/entry",
    "trust": "EXPERT_REVIEWED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 332-353 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 332-353 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P0A7G6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A7G6",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0A7G6",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A7G6",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to umuD with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-expression, text mining.",
+   "text": "STRING reports a functional association with umuD (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
    "trust": "LAB_MEASURED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to lexA with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with lexA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
    "trust": "LAB_MEASURED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to recX with a combined score of 1.00 (0-1), based mainly on experiments, gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with recX (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
    "trust": "TEXT_MINED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to umuC with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with umuC (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
    "trust": "TEXT_MINED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to polA with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with polA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
    "trust": "LAB_MEASURED",

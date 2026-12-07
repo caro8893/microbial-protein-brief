@@ -63,7 +63,7 @@ def describe_location(start: int, end: int, domains: list[dict], membrane: list[
     """Say where an uncertain stretch sits, using the domains and membrane anchor we know."""
     for m_start, m_end in membrane:
         if start <= m_end and end >= m_start:
-            return "overlapping the membrane anchor (expected: AlphaFold predicts the protein without its membrane)"
+            return "overlapping the membrane anchor (AlphaFold models the protein chain on its own, without the surrounding membrane)"
     inside = [d["name"] for d in domains if d["start"] <= start and end <= d["end"]]
     if inside:
         name = inside[0]
@@ -117,13 +117,13 @@ def collect(sheet: FactSheet, accession: str) -> None:
     membrane = sheet.extras.get("uniprot", {}).get("membrane", [])
     for start, end in uncertain_stretches(scores):
         sheet.add(Fact("prediction",
-                       f"Amino acids {start}-{end} are predicted with low confidence, "
+                       f"Amino acids {start}-{end} have low prediction confidence (pLDDT below 70), "
                        f"{describe_location(start, end, domains, membrane)}.",
                        source, url, Trust.AI_PREDICTED,
                        hint="Hover over the yellow/orange parts of the model to see their scores."))
 
     sheet.add(Fact("prediction",
-                   "This is an AI prediction, not a lab measurement.",
+                   "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
                    source, url, Trust.AI_PREDICTED))
     sheet.extras["plddt"] = scores
 

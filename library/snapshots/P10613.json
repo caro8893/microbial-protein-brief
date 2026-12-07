@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P10613 is reviewed by an expert curator.",
+   "text": "The UniProt entry P10613 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P10613",
    "source_url": "https://www.uniprot.org/uniprotkb/P10613/entry",
    "trust": "EXPERT_REVIEWED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P10613",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P10613",
    "trust": "AI_PREDICTED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ERG9 with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with ERG9 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
@@ -143,7 +143,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ERG24 with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-expression, text mining.",
+   "text": "STRING reports a functional association with ERG24 (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
@@ -153,7 +153,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ERG4 with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with ERG4 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ERG6 with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with ERG6 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ERG7 with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-expression, text mining.",
+   "text": "STRING reports a functional association with ERG7 (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
    "trust": "LAB_MEASURED",

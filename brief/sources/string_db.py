@@ -62,7 +62,9 @@ def collect(sheet: FactSheet, accession: str, taxon_id: int | None, string_ids: 
     for link in partners:
         trust = Trust.LAB_MEASURED if (link.get("escore") or 0) >= 0.7 else Trust.TEXT_MINED
         sheet.add(Fact("partners",
-                       f"STRING links it to {link.get('preferredName_B')} with a combined score of "
-                       f"{link.get('score', 0):.2f} (0-1), based mainly on {evidence_words(link)}.",
+                       f"STRING reports a functional association with {link.get('preferredName_B')} (combined score "
+                       f"{link.get('score', 0):.2f} on a 0-1 scale), based mainly on {evidence_words(link)}. "
+                       "A functional association means the proteins likely contribute to a shared function; "
+                       "it does not necessarily mean they physically bind.",
                        f"STRING {string_id}", network_page(string_id), trust,
                        hint="Line colours show the evidence type; the legend is below the network."))

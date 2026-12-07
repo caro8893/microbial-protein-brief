@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P00811 is reviewed by an expert curator.",
+   "text": "The UniProt entry P00811 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P00811",
    "source_url": "https://www.uniprot.org/uniprotkb/P00811/entry",
    "trust": "EXPERT_REVIEWED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-18 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-18 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P00811",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00811",
    "trust": "AI_PREDICTED",
@@ -173,7 +173,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P00811",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00811",
    "trust": "AI_PREDICTED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to blc with a combined score of 0.95 (0-1), based mainly on gene neighbourhood, gene fusion, text mining.",
+   "text": "STRING reports a functional association with blc (combined score 0.95 on a 0-1 scale), based mainly on gene neighbourhood, gene fusion, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
    "trust": "TEXT_MINED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ftsI with a combined score of 0.91 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with ftsI (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
    "trust": "TEXT_MINED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ampD with a combined score of 0.91 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with ampD (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
    "trust": "TEXT_MINED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrA with a combined score of 0.91 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with gyrA (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
    "trust": "TEXT_MINED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to dacB with a combined score of 0.90 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with dacB (combined score 0.90 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
    "trust": "TEXT_MINED",

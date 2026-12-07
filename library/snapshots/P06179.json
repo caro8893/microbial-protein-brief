@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P06179 is reviewed by an expert curator.",
+   "text": "The UniProt entry P06179 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P06179",
    "source_url": "https://www.uniprot.org/uniprotkb/P06179/entry",
    "trust": "EXPERT_REVIEWED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-6 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-6 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 489-495 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 489-495 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -223,7 +223,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgE with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgE (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
    "trust": "LAB_MEASURED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgK with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgK (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
    "trust": "LAB_MEASURED",
@@ -243,7 +243,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgL with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgL (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
    "trust": "LAB_MEASURED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to fliD with a combined score of 1.00 (0-1), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with fliD (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
    "trust": "LAB_MEASURED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to fliS with a combined score of 1.00 (0-1), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with fliS (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
    "trust": "LAB_MEASURED",

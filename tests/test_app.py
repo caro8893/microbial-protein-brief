@@ -1,4 +1,4 @@
-"""Runs the web page without internet, using pretend data.
+"""Runs the web page without internet, using pretend data and the saved library reports.
 
 Streamlit's AppTest "clicks" through the page like a reader would.
 """
@@ -21,54 +21,84 @@ def fake_factsheet(accession, progress=lambda m: None):
 
 
 def setup(monkeypatch, use_snapshots=False):
-    if not use_snapshots:  # pretend the protein is not in the saved library, so it is fetched "live"
-        monkeypatch.setattr(brief.library, "load_snapshot", lambda accession: None)
     st.cache_data.clear()      # start every test with an empty memory
     st.cache_resource.clear()
-    monkeypatch.setattr(uniprot, "find_candidates", lambda q, limit=10: [uniprot.summarise(UNREVIEWED_ENTRY)])
+    if not use_snapshots:  # pretend the protein is not in the saved library, so it is fetched "live"
+        monkeypatch.setattr(brief.library, "load_snapshot", lambda accession: None)
+    searches = []
+    monkeypatch.setattr(uniprot, "find_candidates",
+                        lambda q, limit=10, organism="": searches.append((q, organism)) or [uniprot.summarise(UNREVIEWED_ENTRY)])
     monkeypatch.setattr(brief.collect, "build_factsheet", fake_factsheet)
-    return AppTest.from_file("../app.py", default_timeout=30).run()
+    at = AppTest.from_file("../app.py", default_timeout=30).run()
+    return at, searches
 
 
 def page_text(at) -> str:
-    return " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
+    parts = [m.value for m in at.markdown] + [c.value for c in at.caption]
+    parts += [h.proto.body for h in at.get("html")]
+    return " ".join(parts)
 
 
-def test_search_builds_a_report_without_any_ai(monkeypatch):
-    at = setup(monkeypatch)
-    at.text_input[0].input("Q93IC2").run()
-    at.button[0].click().run()
+def search_and_build(at, query="Q93IC2", organism=""):
+    at.text_input[0].input(query)
+    at.text_input[1].input(organism)
+    at.button[0].click().run()          # the Search button
+    build = [b for b in at.button if b.label.startswith("Build report")][0]
+    build.click().run()
+    return at
+
+
+def test_search_builds_a_tabbed_report(monkeypatch):
+    at, searches = setup(monkeypatch)
+    search_and_build(at, organism="Staphylococcus aureus")
     assert not at.exception, at.exception
+    assert searches[-1] == ("Q93IC2", "Staphylococcus aureus")
     text = page_text(at)
-    assert "Hand-checked source" in text
-    assert "Gap (STRING)" in text
-    assert "retrieved" in text
+    assert [t.label for t in at.tabs] == ["Overview", "Biological function", "Domains", "Structures",
+                                         "Functional associations", "Sources"]
+    assert "Hand-checked source" in text and "retrieved" in text
+    assert "Not available" in text and "STRING" in text
+    assert "Sequence length" in text and "InterPro domains" in text
 
 
 def test_session_limit_stops_new_lookups(monkeypatch):
-    at = setup(monkeypatch)
+    at, _ = setup(monkeypatch)
     at.session_state["lookups"] = 999
-    at.text_input[0].input("Q93IC2").run()
-    at.button[0].click().run()
+    search_and_build(at)
     assert not at.exception
     assert any("limit" in w.value for w in at.warning)
 
 
 def test_library_and_methods_pages_open(monkeypatch):
-    at = setup(monkeypatch)
-    at.sidebar.radio[0].set_value("📚 Featured library").run()
+    at, _ = setup(monkeypatch)
+    at.sidebar.radio[0].set_value("Featured library").run()
     assert not at.exception, at.exception
-    assert "not** a list of the most searched" in page_text(at) or "most searched" in page_text(at)
-    at.sidebar.radio[0].set_value("🔬 Methods & data sources").run()
+    assert "Not a list of the most searched proteins" in page_text(at)
+    at.sidebar.radio[0].set_value("Methods & data sources").run()
     assert not at.exception, at.exception
     assert "Limitations" in page_text(at)
 
 
+def test_home_category_button_opens_library(monkeypatch):
+    at, _ = setup(monkeypatch)
+    at.button(key="cat_1").click().run()
+    assert not at.exception, at.exception
+    assert at.sidebar.radio[0].value == "Featured library"
+
+
 def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):
-    at = setup(monkeypatch, use_snapshots=True)
+    at, _ = setup(monkeypatch, use_snapshots=True)
     at.session_state["lookups"] = 999
-    at.sidebar.radio[0].set_value("📚 Featured library").run()
+    at.sidebar.radio[0].set_value("Featured library").run()
     at.button(key="open_Q9F663").click().run()
     assert not at.exception, at.exception
-    assert "Why featured" in page_text(at) or any("Why featured" in i.value for i in at.info)
+    assert "Why featured" in page_text(at)
     assert not any("limit" in w.value for w in at.warning)
+
+
+def test_no_accuracy_guarantee_claims():
+    import pathlib
+    for path in ["app.py", "README.md", "brief/report.py", "brief/ui.py", "brief/education.py"]:
+        text = pathlib.Path(__file__).resolve().parent.parent.joinpath(path).read_text().lower()
+        for phrase in ["nothing is invented", "nothing can be invented", "guarantee"]:
+            assert phrase not in text, (path, phrase)
