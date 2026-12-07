@@ -1,0 +1,71 @@
+# Microbial Protein Brief: rules for Claude
+
+A free, public, deterministic Streamlit app that builds microbial protein reports only
+from public databases. There is no AI in the app path. See README.md for the full picture.
+
+## Commands
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q                                          # offline tests, must pass
+python .claude/skills/validate-brief/scripts/check_snapshots.py  # offline integrity check
+streamlit run app.py
+```
+
+Before merging or deploying, use the `validate-brief` skill (`/validate-brief`).
+
+## Scientific integrity (non-negotiable)
+
+- Every statement shown to readers is a `Fact` (`brief/facts.py`) with a source name, a
+  direct `https://` link, an evidence label (`Trust`), and a retrieval date. Text that
+  can't meet this is not shown.
+- Missing or unreachable data becomes a `Gap` with a plain reason. Never fill a gap
+  with a guess, a default, or text from memory.
+- Identify proteins by UniProt accession plus organism and NCBI taxon ID, never by gene
+  name alone (for example, *mecA* names unrelated proteins).
+- Never fabricate data, sources, or test results, and never say something was validated
+  unless the check was actually run. When a check is skipped, say so.
+- Hand-checked notes (`brief/big_picture/*.yaml`) are written and checked by Caro.
+  Claude may draft them, but they need Caro's review and a `checked_on` date before merging.
+
+## Evidence labels (current mapping; change only on purpose, and update tests)
+
+| Source | Label |
+|---|---|
+| UniProt reviewed (Swiss-Prot) | `EXPERT_REVIEWED` |
+| UniProt unreviewed (TrEMBL), UniProt topology | `COMPUTER_INFERRED` |
+| InterPro family/domain matches | `COMPUTER_INFERRED` |
+| InterPro entry descriptions | `EXPERT_REVIEWED` |
+| RCSB PDB structures | `LAB_MEASURED` |
+| AlphaFold DB | `AI_PREDICTED` |
+| STRING, experimental score >= 0.7 | `LAB_MEASURED`, otherwise `TEXT_MINED` |
+| CDC/WHO/CARD notes in `big_picture/` | `HAND_CHECKED` |
+
+An unreviewed entry is never promoted to expert-reviewed.
+
+## Adding or changing a database source
+
+- One module per database in `brief/sources/`, called from `brief/collect.py`.
+- All HTTP goes through `brief/http.py` (timeout, one polite retry, `SourceError`).
+  A source failure must become a gap, never crash the report.
+- Free, keyless, public APIs only. Record the licence and attribution in
+  `brief/education.py`, the Methods page, and the README table.
+- Add offline tests with small fixtures shaped like the real response (`tests/`).
+  Tests must not call the internet.
+
+## Zero cost and security
+
+- No paid APIs, SDKs, or services, and no AI calls in the app. Ask Caro before adding
+  anything that could bill.
+- Never commit credentials. `.streamlit/secrets.toml` stays git-ignored.
+- Don't change repository visibility, add workflow schedules, or remove `timeout-minutes`
+  without approval.
+- Keep the request limits and caching in `app.py` and the retry and timeout rules in
+  `brief/http.py`.
+
+## Working style
+
+- MVP deadline is Dec 14, 2026: fix and harden. Don't add features or change the
+  architecture without approval.
+- Keep the plain-language docstring at the top of every file. Caro will maintain this code.
+- Make small, meaningful commits. In each PR, report what changed, test results, and open issues.
