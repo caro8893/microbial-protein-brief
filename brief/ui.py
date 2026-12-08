@@ -512,25 +512,76 @@ def concept_list(concepts: list[dict]) -> str:
     return f'<ul class="mpb-concept-list">{items}</ul>'
 
 
-def domain_diagram(rows: list[dict], length: int) -> str:
-    """A bar the width of the protein, with each InterPro domain drawn where it sits."""
-    if not length:
-        length = max((r["end"] for r in rows), default=1)
-    width, bar_y, bar_h = 800, 34, 46
-    x = lambda pos: (pos - 1) / length * width
-    parts = [f'<rect x="0" y="{bar_y + bar_h / 2 - 7:.0f}" width="{width}" height="14" rx="7" fill="#dfe5e8"/>']
+def _domain_lanes(rows: list[dict], x) -> list[int]:
+    """Which row of the drawing each domain goes in, so nested domains stay visible.
+
+    InterPro domains often sit inside one another (Cas9 has a short motif inside a longer
+    domain). Drawing them on one line hides the inner one, so each domain takes the first
+    lane where it does not touch a domain already there.
+    """
+    lane_ends: list[float] = []
+    lanes = []
     for row in rows:
         left, right = x(row["start"]), x(row["end"] + 1)
+        for lane, taken_until in enumerate(lane_ends):
+            if left >= taken_until + 3:          # a small gap, so blocks never look merged
+                lanes.append(lane)
+                lane_ends[lane] = right
+                break
+        else:
+            lanes.append(len(lane_ends))
+            lane_ends.append(right)
+    return lanes
+
+
+def _label_row(text: str, centre: float, width: float, taken: list[list[tuple]]) -> int | None:
+    """Pick a line for a position label that no other label on that line occupies."""
+    half = (len(text) * 6.6 + 8) / 2
+    left, right = max(centre - half, 0), min(centre + half, width)
+    for line, spans in enumerate(taken):
+        if all(right <= a or left >= b for a, b in spans):
+            spans.append((left, right))
+            return line
+    return None                                   # no room: the table still gives the position
+
+
+def domain_diagram(rows: list[dict], length: int) -> str:
+    """A bar the width of the protein, with each InterPro domain drawn where it sits.
+
+    Overlapping or nested domains are stacked on their own lines, and a position label is
+    only drawn where it fits without touching another one.
+    """
+    if not length:
+        length = max((r["end"] for r in rows), default=1)
+    width, top, bar_h, label_h, lane_gap = 800, 30, 40, 16, 6
+    x = lambda pos: (pos - 1) / length * width
+    lanes = _domain_lanes(rows, x)
+    lane_count = max(lanes, default=0) + 1 if rows else 1
+    lane_top = lambda lane: top + lane * (bar_h + 2 * label_h + lane_gap)
+    # A grey backbone behind every line, so each line reads as the whole sequence.
+    parts = [f'<rect x="0" y="{lane_top(lane) + bar_h / 2 - 7:.0f}" width="{width}" height="14" '
+             f'rx="7" fill="#dfe5e8"/>' for lane in range(lane_count)]
+
+    label_lines: dict[int, list[list[tuple]]] = {}
+    for row, lane in zip(rows, lanes):
+        left, right = x(row["start"]), x(row["end"] + 1)
         box = max(right - left, 6)
+        y = lane_top(lane)
         parts.append(
-            f'<rect x="{left:.1f}" y="{bar_y}" width="{box:.1f}" height="{bar_h}" rx="8" '
+            f'<rect x="{left:.1f}" y="{y:.0f}" width="{box:.1f}" height="{bar_h}" rx="8" '
             f'fill="{row["colour"]}"><title>{esc(row["name"])} ({row["start"]}-{row["end"]})</title></rect>'
-            f'<text x="{left + box / 2:.1f}" y="{bar_y + bar_h / 2 + 6:.0f}" text-anchor="middle" '
-            f'font-size="17" font-weight="700" fill="white">{row["number"]}</text>'
-            f'<text x="{left + box / 2:.1f}" y="{bar_y - 10:.0f}" text-anchor="middle" font-size="13" '
-            f'fill="#1a2433">{row["start"]}–{row["end"]}</text>')
-    ticks = [1] + [round(length * f / 5) for f in range(1, 5)] + [length]
-    axis_y = bar_y + bar_h + 16
+            f'<text x="{left + box / 2:.1f}" y="{y + bar_h / 2 + 6:.0f}" text-anchor="middle" '
+            f'font-size="17" font-weight="700" fill="white">{row["number"]}</text>')
+        text = f'{row["start"]}\u2013{row["end"]}'
+        lines = label_lines.setdefault(lane, [[], []])
+        line = _label_row(text, left + box / 2, width, lines)
+        if line is not None:
+            label_y = y - 8 - line * label_h
+            parts.append(f'<text x="{left + box / 2:.1f}" y="{label_y:.0f}" text-anchor="middle" '
+                         f'font-size="13" fill="#1a2433">{text}</text>')
+
+    axis_y = lane_top(lane_count - 1) + bar_h + 16
+    ticks = sorted({1, *(round(length * f / 5) for f in range(1, 5)), length})
     for tick in ticks:
         pos = min(max(x(tick), 2), width - 2)
         anchor = "start" if pos < 20 else "end" if pos > width - 20 else "middle"
@@ -542,7 +593,7 @@ def domain_diagram(rows: list[dict], length: int) -> str:
                  f'fill="#5a6670">Amino acid position</text>')
     described = "; ".join(f'{r["number"]}. {r["name"]} at {r["start"]} to {r["end"]}' for r in rows)
     return (f'<svg role="img" aria-label="Domain positions along {length} amino acids: {esc(described)}" '
-            f'viewBox="0 0 {width} {axis_y + 60}" width="100%" xmlns="http://www.w3.org/2000/svg">'
+            f'viewBox="-8 0 {width + 16} {axis_y + 60}" width="100%" xmlns="http://www.w3.org/2000/svg">'
             + "".join(parts) + "</svg>")
 
 

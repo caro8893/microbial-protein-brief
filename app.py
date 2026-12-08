@@ -304,7 +304,8 @@ def show_explore_with_ai(sheet: FactSheet) -> None:
     choice = st.radio("What would you like to ask?", labels, key=f"prompt_{sheet.accession}")
     st.markdown(f"**The prompt asks the assistant to:** "
                 f"{dict(report_module.PROMPT_CHOICES)[choice]}")
-    st.code(report_module.prompt_for(sheet, choice), language=None, height=320)
+    st.code(report_module.prompt_for(sheet, choice), language=None, height=320,
+            wrap_lines=True)        # wrapped, so a phone does not need sideways scrolling
     st.caption("The whole report, with its evidence labels, dates and links, is included below "
                "the instruction. Use the copy button at the top right of the box, then paste it "
                "into your own assistant account.")
@@ -520,8 +521,16 @@ def page_library() -> None:
     if filter_text.strip():
         shown = search_rules.filter_entries(shown, filter_text)
         if not shown:
-            st.info(f"No featured protein here matches “{filter_text.strip()}”. "
-                    "Try another word, or search UniProt from the home page.")
+            elsewhere = search_rules.filter_entries(entries, filter_text)
+            if elsewhere:
+                names = ", ".join(e["label"] for e in elsewhere[:3])
+                st.info(f"Nothing in this list matches “{filter_text.strip()}”, but "
+                        f"{len(elsewhere)} featured protein{'s' if len(elsewhere) != 1 else ''} "
+                        f"elsewhere in the library do: {names}"
+                        f"{'…' if len(elsewhere) > 3 else ''}. Choose another topic or category above.")
+            else:
+                st.info(f"No featured protein matches “{filter_text.strip()}”. "
+                        "Try another word, or search UniProt from the home page.")
         else:
             st.caption(f"{len(shown)} match{'es' if len(shown) != 1 else ''} in this list.")
 

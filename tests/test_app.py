@@ -186,6 +186,10 @@ def test_library_filter_narrows_the_list_without_touching_uniprot(monkeypatch):
     assert "P9WIE5" in text and "P9WGY9" not in text          # only the match is listed
     assert searches == []                                     # nothing was asked of UniProt
 
+    at.text_input[0].set_value("Cas9").run()                  # not in this category, but in the library
+    assert at.info and "elsewhere in the library" in at.info[0].value
+    assert "Cas9" in at.info[0].value
+
 
 def test_library_topic_keeps_every_category_available(monkeypatch):
     at, _ = setup(monkeypatch, use_snapshots=True)
