@@ -9,6 +9,7 @@ Three files, each a plain list of text written during development and reviewed b
   organisms.yaml  - one summary per organism, found by NCBI taxonomy ID
   proteins.yaml   - one summary per protein, found by UniProt accession
   domains.yaml    - one sentence per InterPro entry, for the domains table
+  concepts.yaml   - a small glossary; proteins.yaml says which terms belong to which protein
 
 Rules this module keeps:
   - No AI runs in the app. These are stored sentences, read from files.
@@ -114,6 +115,25 @@ def protein_summary(accession: str) -> dict | None:
     return parts or None
 
 
+def key_concepts(accession: str) -> list[dict]:
+    """The ideas worth knowing for one protein: [{term, plain, source, status}, ...].
+
+    The terms come from proteins.yaml and their explanations from concepts.yaml, so the
+    same explanation is reused everywhere a term appears.
+    """
+    entry = ((_load("proteins.yaml") or {}).get("proteins") or {}).get((accession or "").strip())
+    glossary = _load("concepts.yaml") or {}
+    status, checked, drafted = _status(glossary)
+    found = []
+    for term in (entry or {}).get("key_concepts") or []:
+        meaning = (glossary.get("terms") or {}).get(term)
+        if meaning:
+            found.append({"term": term, "plain": meaning["plain"].strip(),
+                          "source": meaning.get("source") or {}, "status": status,
+                          "dated": checked or drafted})
+    return found
+
+
 def domain_summary(ipr: str) -> Summary | None:
     """One plain sentence about an InterPro domain, or None if we have not written one."""
     data = _load("domains.yaml") or {}
@@ -130,5 +150,6 @@ def counts() -> dict:
     """How many summaries exist, for the Methods page and the review sheet."""
     proteins = (_load("proteins.yaml") or {}).get("proteins") or {}
     domains = (_load("domains.yaml") or {}).get("domains") or {}
-    return {"organisms": len(_load("organisms.yaml") or []),
-            "proteins": len(proteins), "domains": len(domains)}
+    terms = (_load("concepts.yaml") or {}).get("terms") or {}
+    return {"organisms": len(_load("organisms.yaml") or []), "proteins": len(proteins),
+            "domains": len(domains), "concepts": len(terms)}

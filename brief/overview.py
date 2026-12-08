@@ -17,6 +17,10 @@ from . import curated
 from .facts import FactSheet, Trust
 
 
+# Colours for the domain diagram and the table dots, in order. Dark enough for white text.
+DOMAIN_COLOURS = ["#2f7f7a", "#4a6fa5", "#7d5ba6", "#9c6b3f", "#3f7d53", "#8a4f6d"]
+
+
 @dataclass
 class Line:
     """One line of the quick answer."""
@@ -175,9 +179,40 @@ def quick_answer(sheet: FactSheet) -> list[Line]:
             importance_line(sheet), location_line(sheet), structure_line(sheet)]
 
 
+def at_a_glance(sheet: FactSheet) -> Line:
+    """One short paragraph for the top of the Overview: what this protein is and does."""
+    line = function_line(sheet)
+    if line.missing:
+        return line
+    info = sheet.extras.get("uniprot", {})
+    where = location_line(sheet)
+    extra = "" if where.missing else f" {where.text.rstrip('.')}."
+    organism = info.get("organism")
+    opening = f"From {organism}. " if organism else ""
+    return Line(line.question, f"{opening}{line.text.rstrip('.')}.{extra}", line.trust,
+                line.sources + ([] if where.missing else where.sources),
+                line.retrieved, line.fact_ids + where.fact_ids, line.note)
+
+
+def overview_panel(sheet: FactSheet) -> dict:
+    """Everything the Overview tab shows, in the order Caro asked for.
+
+    glance / organism / importance are Lines; concepts is the small glossary for this
+    protein. Nothing here is generated at run time: it is the collected facts plus the
+    curated text in brief/curated/.
+    """
+    return {"glance": at_a_glance(sheet),
+            "organism": organism_line(sheet),
+            "importance": importance_line(sheet),
+            "concepts": curated.key_concepts(sheet.accession)}
+
+
 def function_explainer(sheet: FactSheet) -> list[Line]:
-    """The top of the Biological function tab: the job, the mechanism, the location."""
-    return [function_line(sheet), mechanism_line(sheet), location_line(sheet)]
+    """The Biological function tab: the mechanism and where it happens.
+
+    "What does it do?" stays on the Overview, so the two tabs do not repeat each other.
+    """
+    return [mechanism_line(sheet), location_line(sheet)]
 
 
 def domain_table(sheet: FactSheet) -> list[dict]:
@@ -193,18 +228,34 @@ def domain_table(sheet: FactSheet) -> list[dict]:
             if marker in fact.text:
                 originals[row["ipr"]] = fact.text.split(marker, 1)[1]
     rows = []
-    for d in sheet.extras.get("domains") or []:
+    for number, d in enumerate(sheet.extras.get("domains") or [], start=1):
         summary = curated.domain_summary(d["ipr"])
+        status = summary.status if summary else ""
         rows.append({
+            "number": number,
+            "colour": DOMAIN_COLOURS[(number - 1) % len(DOMAIN_COLOURS)],
             "ipr": d["ipr"],
             "name": d.get("name") or d["ipr"],
             "start": d["start"],
             "end": d["end"],
             "length": d["end"] - d["start"] + 1,
             "plain": summary.text if summary else "",
-            "plain_status": summary.status if summary else "",
+            "plain_status": status,
             "plain_note": summary.status_note if summary else "",
+            # What a reader should make of the row: the match itself is computational.
+            "evidence": ("InterPro match (computer-inferred) · plain wording hand-checked"
+                         if status == curated.VERIFIED else
+                         "InterPro match (computer-inferred) · plain wording is a project draft"
+                         if status else
+                         "InterPro match (computer-inferred) · InterPro's own wording"),
             "original": originals.get(d["ipr"], ""),
             "url": f"https://www.ebi.ac.uk/interpro/entry/InterPro/{d['ipr']}/",
         })
     return rows
+
+
+DOMAIN_CAVEAT = (
+    "Domain assignments are computer-inferred matches to InterPro signatures. What a domain "
+    "family does in general does not establish what this particular protein does, and a role "
+    "described as possible stays possible here."
+)

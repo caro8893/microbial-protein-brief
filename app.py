@@ -23,16 +23,55 @@ spacing, cards) lives in brief/ui.py so this file can focus on what the page doe
 
 import datetime
 import html
+import importlib
+import os
+import sys
 
 import streamlit as st
 
-from brief import curated, library, overview, search as search_rules, ui
-from brief.collect import build_factsheet
-from brief.education import DATABASES, SECTION_INTROS, TRUST_EXPLAINED
-from brief.facts import FactSheet, Trust
-from brief.http import SourceError
-from brief.report import DISCLAIMER, suggested_prompt, title_of, to_markdown
-from brief.sources import uniprot
+
+def freshen_brief_modules() -> bool:
+    """Reload our own `brief/...` files when they changed on disk since they were imported.
+
+    Why this exists: when the host updates the code of a running app, it runs this file
+    again from the top but keeps the already-imported `brief` modules in memory. The new
+    app.py then calls a function the old, remembered module does not have yet, and the page
+    fails with "module 'brief.ui' has no attribute ...". Reloading the changed files first
+    keeps the page working without waiting for the app to be restarted by hand.
+
+    Returns True when something was reloaded, so the caller can clear the caches.
+    """
+    reloaded = False
+    names = sorted((n for n in list(sys.modules) if n == "brief" or n.startswith("brief.")),
+                   key=len, reverse=True)       # deepest modules first, package last
+    for name in names:
+        module = sys.modules.get(name)
+        path = getattr(module, "__file__", None)
+        if not module or not path or not os.path.exists(path):
+            continue
+        changed_at = os.path.getmtime(path)
+        seen = getattr(module, "_mpb_loaded_at", None)
+        if seen is not None and seen != changed_at:
+            importlib.reload(module)
+            reloaded = True
+        sys.modules[name]._mpb_loaded_at = changed_at
+    return reloaded
+
+
+if freshen_brief_modules():      # stale code was replaced, so remembered results may be stale too
+    st.cache_data.clear()
+    st.cache_resource.clear()
+
+from brief import curated, library, overview, search as search_rules, ui  # noqa: E402
+from brief.collect import build_factsheet  # noqa: E402
+from brief.education import DATABASES, SECTION_INTROS, TRUST_EXPLAINED  # noqa: E402
+from brief.facts import FactSheet, Trust  # noqa: E402
+from brief.http import SourceError  # noqa: E402
+from brief import report as report_module  # noqa: E402
+from brief.report import DISCLAIMER, title_of, to_markdown  # noqa: E402
+from brief.sources import uniprot  # noqa: E402
+
+freshen_brief_modules()      # record when each module was loaded, for the next rerun
 
 # --- Limits: keep the free host healthy and stay polite to the free databases --------
 SESSION_LOOKUP_LIMIT = 15     # new live reports one visitor can request per visit
@@ -192,50 +231,79 @@ def show_sections(sheet: FactSheet, keys: list[str], heading_level: str = "###")
 
 
 def show_overview_tab(sheet: FactSheet) -> None:
-    """Plain answers first, with the database cards underneath for anyone who wants them."""
-    ui.html(ui.quick_answer(overview.quick_answer(sheet)))
-    st.caption("Each line shows how it was produced and links to its source. Lines marked "
-               "\"Project draft\" were written for this site from the sources shown and are "
-               "waiting for the curator's check.")
-    with st.expander("Show the evidence behind this (every database record)"):
+    """At a glance, the organism, why it matters and the key words. Evidence underneath."""
+    panel = overview.overview_panel(sheet)
+    ui.html(ui.glance_panel(panel))
+    st.caption('Summaries marked "Project draft" were written for this site from the sources '
+               "linked beside them and are waiting for the curator's check.")
+    if panel["concepts"]:
+        with st.expander("What these key concepts mean"):
+            ui.html(ui.concept_list(panel["concepts"]))
+    with st.expander("Supporting evidence and original database annotations"):
         show_sections(sheet, ["identity", "organism", "society", "detect"], heading_level="####")
 
 
 def show_function_tab(sheet: FactSheet) -> None:
-    for line in overview.function_explainer(sheet):
-        ui.html(ui.quick_answer([line]).replace("<h3>Quick answer</h3>", ""))
-    with st.expander("Show the evidence behind this (UniProt's own wording)"):
+    """How the protein works and where, without repeating the Overview's summary."""
+    ui.html(ui.quick_answer(overview.function_explainer(sheet)).replace(
+        "<h3>Quick answer</h3>", "<h3>How it works</h3>"))
+    with st.expander("Supporting evidence and original database annotations"):
         show_sections(sheet, ["function", "location"], heading_level="####")
 
 
 def show_domains_tab(sheet: FactSheet) -> None:
     rows = overview.domain_table(sheet)
     family_facts = [f for f in sheet.by_section("domains") if "places this protein in the family" in f.text]
-    if family_facts:
-        st.markdown("#### Protein family")
-        ui.html("".join(ui.fact_card(f) for f in family_facts))
     if not rows:
-        st.markdown("#### Domains")
+        if family_facts:
+            st.markdown("#### Protein family")
+            ui.html("".join(ui.fact_card(f) for f in family_facts))
         gaps = [g for g in sheet.gaps if g.section == "domains"]
-        ui.html("".join(ui.gap_card(g) for g in gaps) if gaps else "")
-        if not gaps:
+        ui.html("".join(ui.gap_card(g) for g in gaps))
+        if not gaps and not family_facts:
             st.info("InterPro listed no separate domains for this protein.")
         return
-    st.markdown("#### What each domain does")
-    st.caption("A domain is a working part of a protein. The plain sentence is this site's "
-               "summary of the InterPro entry; InterPro's own description is underneath each row.")
-    for row in rows:
-        ui.html(ui.domain_summary_row(row))
-        if row["original"]:
-            with st.expander(f"InterPro's full description of {row['name']}"):
-                st.write(row["original"])
-                st.caption(f"Source: InterPro {row['ipr']} · {row['url']}")
-    st.markdown("#### Domain positions")
-    st.dataframe(
-        [{"Domain": r["name"], "InterPro": r["ipr"], "Start": r["start"], "End": r["end"],
-          "Length (aa)": r["length"]} for r in rows],
-        hide_index=True, width="stretch",
-    )
+
+    st.markdown("#### Understanding the protein's domains")
+    st.caption("A domain is a working part of a protein. Each coloured block below is one "
+               "InterPro domain, drawn where it sits along the sequence.")
+    length = (sheet.extras.get("uniprot") or {}).get("length") or 0
+    st.markdown(ui.domain_diagram(rows, length), unsafe_allow_html=True)
+    ui.html(ui.domain_table(rows))
+    st.caption(overview.DOMAIN_CAVEAT)
+    with st.expander("Original InterPro annotations and references"):
+        if family_facts:
+            st.markdown("**Protein family**")
+            ui.html("".join(ui.fact_card(f) for f in family_facts))
+        for row in rows:
+            st.markdown(f"**{row['number']}. {row['name']} ({row['ipr']})**")
+            st.write(row["original"] or "InterPro gives no description text for this entry.")
+            st.caption(f"Source: InterPro {row['ipr']} · {row['url']}")
+
+
+def show_explore_with_ai(sheet: FactSheet) -> None:
+    """Five ready-made prompts the reader can take to their own AI account.
+
+    Nothing is sent anywhere: the prompt is shown for copying, and the buttons are plain
+    links to each assistant's website. No AI service is called by this site.
+    """
+    st.markdown("#### ✦ Explore with AI")
+    st.caption("Choose how you would like to continue learning. The prompt below includes this "
+               "protein's identity, the whole report, its evidence labels, retrieval dates and "
+               "source links.")
+    labels = [label for label, _ in report_module.PROMPT_CHOICES]
+    choice = st.radio("What would you like to ask?", labels, key=f"prompt_{sheet.accession}")
+    st.markdown(f"**The prompt asks the assistant to:** "
+                f"{dict(report_module.PROMPT_CHOICES)[choice]}")
+    st.code(report_module.prompt_for(sheet, choice), language=None, height=320)
+    st.caption("The whole report, with its evidence labels, dates and links, is included below "
+               "the instruction. Use the copy button at the top right of the box, then paste it "
+               "into your own assistant account.")
+    cols = st.columns(len(report_module.ASSISTANTS))
+    for col, (name, url) in zip(cols, report_module.ASSISTANTS):
+        col.link_button(name, url, width="stretch")
+    st.caption("Optional, and free: you sign in to your own assistant. This site never sends "
+               "your report anywhere and pays no AI charges.")
 
 
 def show_sources_tab(sheet: FactSheet) -> None:
@@ -268,24 +336,22 @@ def show_report(sheet: FactSheet, note: str = "", back_label: str = "") -> None:
     if note:
         ui.html(ui.note_box(note))
 
-    col1, col2 = st.columns(2)
-    col1.download_button("Download report (.md)", to_markdown(sheet), file_name=f"{sheet.accession}_brief.md",
-                         mime="text/markdown", width="stretch", icon=":material/download:")
-    with col2.popover("Use with your own AI", width="stretch", icon=":material/content_copy:"):
-        st.write("Copy this (button at the top right of the box) into Claude, ChatGPT or another assistant. "
-                 "It includes the report and asks the AI to stay within these facts.")
-        st.code(suggested_prompt(sheet), language=None)
+    st.download_button("Download report (.md)", to_markdown(sheet),
+                       file_name=f"{sheet.accession}_brief.md", mime="text/markdown",
+                       icon=":material/download:")
 
-    tabs = st.tabs([name for name, _ in TABS] + ["Sources"])
+    tabs = st.tabs([name for name, _ in TABS] + ["Explore with AI", "Sources"])
     with tabs[0]:
         show_overview_tab(sheet)
     with tabs[1]:
         show_function_tab(sheet)
     with tabs[2]:
         show_domains_tab(sheet)
-    for tab, (_name, keys) in zip(tabs[3:-1], TABS[3:]):
+    for tab, (_name, keys) in zip(tabs[3:len(TABS)], TABS[3:]):
         with tab:
             show_sections(sheet, keys)
+    with tabs[-2]:
+        show_explore_with_ai(sheet)
     with tabs[-1]:
         show_sources_tab(sheet)
     st.caption(DISCLAIMER)
@@ -431,7 +497,7 @@ the databases, the WHO, the CDC or CARD.
 **The "Quick answer" and the plain-language summaries.** Every report opens with a few plain
 sentences. They are assembled by fixed rules from the facts above plus short explanations written for
 this project and stored in its code ({counts['organisms']} organisms, {counts['proteins']} proteins,
-{counts['domains']} InterPro domains). Those explanations were drafted from the sources listed beside
+{counts['domains']} InterPro domains and a {counts['concepts']}-term glossary). Those explanations were drafted from the sources listed beside
 each one, are reviewed by this project's curator, and show their review status: "Hand-checked source"
 once checked, "Project draft" until then. No AI runs when you use this site, and nothing is generated
 on the fly. Where no summary exists, the database's own wording is shown and labelled as such.
@@ -439,8 +505,12 @@ on the fly. Where no summary exists, the database's own wording is shown and lab
 **Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates,
 so they load instantly. Saved reports can become out of date; check the date on each fact.
 
-**Using your own AI.** Reports can be downloaded or copied with a suggested prompt that asks your AI
-assistant to stay within the report's facts. What your AI writes is outside this tool's checks.
+**Explore with AI.** Each report has an "Explore with AI" tab with five ready-made prompts
+(explain it to a beginner, its function, its structure and domains, its evidence and limits, a study
+guide). Choosing one builds a prompt containing the protein's identity, the whole report, the
+evidence labels, the retrieval dates and the source links, for you to copy into your own assistant
+account. This site calls no AI service, sends your report nowhere, and pays no AI charges. What your
+assistant then writes is outside this tool's checks.
 """)
     st.markdown("#### Evidence labels")
     ui.html("".join(f'<p class="mpb-legend-row">{ui.trust_badge(Trust[name])} {html.escape(meaning)}</p>'

@@ -94,3 +94,36 @@ def test_every_featured_protein_has_summaries_for_its_organism_domains_and_itsel
         assert curated.organism_summary(info.get("taxon_id"), info.get("organism", "")), info.get("organism")
         for domain in sheet.extras.get("domains") or []:
             assert curated.domain_summary(domain["ipr"]), domain["ipr"]
+
+
+def test_every_key_concept_has_an_explanation_and_a_source():
+    """Chips on the Overview must always be explainable; no bare jargon."""
+    for entry in library.all_entries():
+        concepts = curated.key_concepts(entry["accession"])
+        assert concepts, entry["accession"]
+        for concept in concepts:
+            assert concept["plain"].strip()
+            assert concept["source"].get("url", "").startswith("https://"), concept["term"]
+
+
+def test_review_sheet_covers_what_the_app_shows():
+    """The sheet Caro reviews must contain the same text the page displays."""
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    out = root / "build" / "review_sheet_test.md"
+    result = subprocess.run([sys.executable, str(root / "scripts" / "review_sheet.py"), str(out)],
+                            capture_output=True, text=True, cwd=root, timeout=300)
+    assert result.returncode == 0, result.stderr
+    sheet = out.read_text()
+    out.unlink()
+    panel = overview.overview_panel(library.load_snapshot("P07944"))
+    assert panel["glance"].text.split(". ")[1][:60] in sheet          # the summary itself
+    assert panel["organism"].text[:60] in sheet
+    for concept in panel["concepts"]:
+        assert concept["term"] in sheet
+    for row in overview.domain_table(library.load_snapshot("P07944")):
+        assert row["plain"][:50] in sheet
+    assert "Points to check" in sheet

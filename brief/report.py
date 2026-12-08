@@ -66,6 +66,61 @@ def to_markdown(sheet: FactSheet) -> str:
     return "\n".join(lines)
 
 
+# The five ways a reader can carry a report into their own AI assistant. Each one is a
+# fixed instruction; the report itself is added underneath by prompt_for(). Nothing is sent
+# anywhere by this tool: the reader copies the text into their own account.
+PROMPT_CHOICES = [
+    ("Explain this protein to a beginner",
+     "Explain this protein in plain language to someone new to microbiology. Define the terms "
+     "you use, and build up from what the organism is to what this protein does for it."),
+    ("Understand its documented biological function",
+     "Walk me through this protein's documented function and mechanism, step by step. Separate "
+     "what the records state from what is inferred, and name the evidence for each step."),
+    ("Interpret its structure and domains",
+     "Explain this protein's domains and 3D structure: what each domain does, how the parts fit "
+     "together, and how much weight a lab-measured structure deserves next to an AI prediction."),
+    ("Evaluate its scientific evidence and limitations",
+     "Assess the evidence in this report. Which statements are lab-measured, which are expert-"
+     "reviewed, which are computer-inferred or AI-predicted, and what is missing? Tell me where "
+     "the report is weakest and what I would need to check it."),
+    ("Create a study guide and review questions",
+     "Turn this report into a study guide: the key points in order, a short glossary, and eight "
+     "review questions with answers, each tied to the fact ids it comes from."),
+]
+
+# Where a reader can paste the prompt. These are ordinary sign-in pages, not APIs.
+ASSISTANTS = [("Claude", "https://claude.ai/new"),
+              ("ChatGPT", "https://chatgpt.com/"),
+              ("Gemini", "https://gemini.google.com/app")]
+
+
+def prompt_for(sheet: FactSheet, choice: str = "") -> str:
+    """A ready-to-paste prompt: the chosen task, the shared ground rules, then the report."""
+    task = next((text for label, text in PROMPT_CHOICES if label == choice), "")
+    info = sheet.extras.get("uniprot", {})
+    header = (f"{task}\n\n" if task else "")
+    return (
+        header
+        + f"The protein is {title_of(sheet)} (UniProt {sheet.accession}) from "
+        + f"{info.get('organism', 'an organism the record does not name')}"
+        + (f", NCBI taxon {info['taxon_id']}" if info.get("taxon_id") else "")
+        + ". The fact sheet below was built from public databases on "
+        + f"{sheet.retrieved_on}. Each fact has an id like [F3], an evidence label and a "
+          "source link.\n\n"
+        "Please:\n"
+        "1. Use only these facts. If my question is not covered by them, say so clearly "
+        "instead of guessing.\n"
+        "2. Cite the fact ids you use, and keep each fact's evidence label in mind: "
+        "lab-measured and expert-reviewed carry more weight than computer-inferred, "
+        "AI-predicted or project-draft text.\n"
+        "3. Keep the retrieval dates in view: database records change.\n"
+        "4. End with two or three questions I could explore next, and which database I would "
+        "check for each.\n\n"
+        "---\n\n"
+        + to_markdown(sheet)
+    )
+
+
 def suggested_prompt(sheet: FactSheet) -> str:
     """Instructions for the reader's own AI, so it stays as careful as this report."""
     return (

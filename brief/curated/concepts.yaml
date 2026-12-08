@@ -1,0 +1,215 @@
+# A small glossary of the ideas a beginner meets in these reports.
+#
+# Drafted by Claude during development from the sources listed. No AI runs in the app.
+# Each term stays "draft" until Caro checks it and sets status: verified with a date.
+# proteins.yaml lists which terms belong to which protein ("key_concepts").
+
+status: draft
+drafted_on: 2026-12-08
+checked_on:
+
+terms:
+  beta-lactam antibiotics:
+    plain: >-
+      Penicillins, cephalosporins and carbapenems. They all share a four-membered ring and
+      work by blocking the enzymes that build the bacterial cell wall.
+    source: {name: NCBI Bookshelf (StatPearls, Beta-lactam antibiotics), url: "https://www.ncbi.nlm.nih.gov/books/NBK545311/"}
+  beta-lactamase:
+    plain: >-
+      A bacterial enzyme that cuts the beta-lactam ring, inactivating the antibiotic before
+      it reaches its target.
+    source: {name: "InterPro IPR045155", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR045155/"}
+  carbapenems:
+    plain: >-
+      A class of beta-lactam antibiotics kept for serious or resistant infections, which is
+      why enzymes that destroy them are treated as a critical threat.
+    source: {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+  cell wall:
+    plain: >-
+      The mesh outside a bacterium's membrane that holds its shape and resists internal
+      pressure. Many antibiotics target the enzymes that build it.
+    source: {name: "InterPro IPR001460", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/"}
+  peptidoglycan:
+    plain: >-
+      The material of the bacterial cell wall: sugar chains tied together by short peptides.
+    source: {name: "InterPro IPR001460", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/"}
+  penicillin-binding proteins:
+    plain: >-
+      The enzymes that cross-link peptidoglycan. They are named after penicillin because
+      beta-lactam antibiotics attach to them and stop them working.
+    source: {name: "InterPro IPR001460", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001460/"}
+  periplasm:
+    plain: >-
+      The space between the two membranes of a Gram-negative bacterium, where many
+      antibiotic-destroying enzymes sit.
+    source: {name: "UniProt subcellular location: Periplasm", url: "https://www.uniprot.org/locations/SL-0200"}
+  plasmid:
+    plain: >-
+      A small circle of DNA, separate from the chromosome, that bacteria can pass to each
+      other. Resistance genes carried on plasmids spread quickly.
+    source: {name: CDC (antimicrobial resistance), url: "https://www.cdc.gov/antimicrobial-resistance/about/index.html"}
+  horizontal gene transfer:
+    plain: >-
+      Bacteria passing genes sideways to other bacteria instead of only to their offspring.
+    source: {name: CARD (mecA), url: "https://card.mcmaster.ca/ontology/36911"}
+  antimicrobial resistance:
+    plain: >-
+      When bacteria, fungi or other microbes stop responding to the medicines used against
+      them, so infections become harder to treat.
+    source: {name: WHO (antimicrobial resistance), url: "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"}
+  MRSA:
+    plain: >-
+      Methicillin-resistant Staphylococcus aureus: staph that resists several antibiotics,
+      including the beta-lactams usually used against it.
+    source: {name: CDC (MRSA), url: "https://www.cdc.gov/mrsa/about/"}
+  efflux pump:
+    plain: >-
+      A membrane machine that pushes drugs back out of the cell, lowering the amount that
+      reaches its target inside.
+    source: {name: "InterPro IPR020846", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020846/"}
+  porin:
+    plain: >-
+      A water-filled channel through the outer membrane of a Gram-negative bacterium. Some
+      antibiotics can only get in through one.
+    source: {name: "InterPro IPR033900", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR033900/"}
+  outer membrane:
+    plain: >-
+      The extra outer layer of Gram-negative bacteria, which keeps many drugs out and makes
+      these species harder to treat.
+    source: {name: "InterPro IPR033900", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR033900/"}
+  ribosome:
+    plain: >-
+      The machine that reads messenger RNA and builds proteins. Several antibiotic classes
+      work by jamming it.
+    source: {name: "InterPro IPR000795", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000795/"}
+  macrolides:
+    plain: >-
+      Antibiotics such as erythromycin that bind the ribosome and stop protein production.
+    source: {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+  ribosomal RNA methylation:
+    plain: >-
+      Adding small methyl groups to ribosomal RNA. One change at the right spot can stop
+      several antibiotics from binding.
+    source: {name: "InterPro IPR020598", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020598/"}
+  glycopeptide antibiotics:
+    plain: >-
+      Vancomycin and teicoplanin, which work by gripping the end of cell-wall building
+      blocks instead of blocking an enzyme.
+    source: {name: CDC (VRE), url: "https://www.cdc.gov/vre/about/index.html"}
+  fluoroquinolones:
+    plain: >-
+      Antibiotics such as ciprofloxacin that trap DNA gyrase and topoisomerase IV while the
+      DNA is cut.
+    source: {name: "InterPro IPR002205", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002205/"}
+  DNA supercoiling:
+    plain: >-
+      The winding of the DNA double helix. Bacteria keep it slightly underwound so the
+      strands can be separated for copying and reading.
+    source: {name: "InterPro IPR002205", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002205/"}
+  transcription:
+    plain: >-
+      Copying DNA into RNA. RNA polymerase does this, and the TB drug rifampicin blocks it.
+    source: {name: "InterPro IPR007644", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR007644/"}
+  translation:
+    plain: >-
+      Building a protein from the instructions in messenger RNA, on the ribosome.
+    source: {name: "InterPro IPR000795", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000795/"}
+  pro-drug:
+    plain: >-
+      A medicine given in an inactive form that the body, or the microbe itself, converts
+      into the active drug.
+    source: {name: NCBI Bookshelf (StatPearls, Isoniazid), url: "https://www.ncbi.nlm.nih.gov/books/NBK557617/"}
+  mycolic acids:
+    plain: >-
+      The long waxy fats in the mycobacterial cell wall. They make tuberculosis bacteria
+      tough and slow to treat.
+    source: {name: "InterPro IPR014358", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR014358/"}
+  ergosterol:
+    plain: >-
+      The fungal counterpart of cholesterol, needed for fungal membranes. Azole antifungals
+      block the enzyme that makes it.
+    source: {name: CDC (drug-resistant candidiasis), url: "https://www.cdc.gov/candidiasis/antimicrobial-resistance/index.html"}
+  enzyme active site:
+    plain: >-
+      The pocket of an enzyme where the reaction happens. Many drugs work by sitting in it.
+    source: {name: "InterPro IPR045155", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR045155/"}
+  protein domain:
+    plain: >-
+      A part of a protein that folds and works on its own. One protein often has several,
+      each with its own job.
+    source: {name: InterPro (about), url: "https://www.ebi.ac.uk/interpro/about/interpro/"}
+  drug target:
+    plain: >-
+      The protein a medicine is designed to act on. Changes in a target can make the drug
+      stop working.
+    source: {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+  DNA repair:
+    plain: >-
+      Fixing damaged DNA. Bacteria have systems that find a matching copy and rebuild the
+      broken piece.
+    source: {name: "InterPro IPR020588", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020588/"}
+  cell division:
+    plain: >-
+      One bacterium splitting into two, which needs a ring of proteins and a new wall
+      between the daughter cells.
+    source: {name: "InterPro IPR000158", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000158/"}
+  chaperone:
+    plain: >-
+      A protein that helps other proteins fold correctly and keeps them from clumping
+      together under stress.
+    source: {name: "InterPro IPR012725", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012725/"}
+  CRISPR:
+    plain: >-
+      A bacterial defence system that stores pieces of invading DNA and uses them as guides
+      to cut that DNA later. It became the basis of gene editing.
+    source: {name: "InterPro IPR028629", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR028629/"}
+  PCR:
+    plain: >-
+      The polymerase chain reaction: copying a chosen stretch of DNA many times in a tube,
+      using a heat-resistant DNA polymerase.
+    source: {name: US National Park Service, url: "https://www.nps.gov/articles/thermophile-yell.htm"}
+  nitrogen fixation:
+    plain: >-
+      Turning nitrogen gas from the air into ammonia that living things can use.
+    source: {name: "Setubal et al., Journal of Bacteriology 2009", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2704721"}
+  membrane protein:
+    plain: >-
+      A protein that sits inside a cell membrane, often acting as a channel, a pump or a
+      receiver of signals.
+    source: {name: "UniProt subcellular location: Membrane", url: "https://www.uniprot.org/locations/SL-0162"}
+  immune evasion:
+    plain: >-
+      Ways a microbe avoids being found or killed by the immune system.
+    source: {name: "InterPro IPR003132", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR003132/"}
+  folate pathway:
+    plain: >-
+      The route bacteria use to make folate, a vitamin they need to build DNA. Sulfonamides
+      block one of its steps.
+    source: {name: "InterPro IPR006390", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006390/"}
+  gene regulation:
+    plain: >-
+      How a cell decides which genes to switch on, and how strongly.
+    source: {name: "InterPro IPR006103", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006103/"}
+  flagellum:
+    plain: >-
+      The whip-like tail a bacterium spins to swim.
+    source: {name: "InterPro IPR001029", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001029/"}
+  biotin:
+    plain: >-
+      A vitamin that streptavidin binds extremely tightly, which is why the pair is used as
+      a molecular "clip" in laboratories.
+    source: {name: "InterPro IPR051764", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR051764/"}
+  colistin:
+    plain: >-
+      A last-resort antibiotic used against multidrug-resistant Gram-negative bacteria.
+    source: {name: CDC (antimicrobial resistance), url: "https://www.cdc.gov/antimicrobial-resistance/about/index.html"}
+  tetracyclines:
+    plain: >-
+      Antibiotics that block the ribosome; some bacteria resist them with proteins that
+      protect the ribosome instead of destroying the drug.
+    source: {name: "InterPro IPR035650", url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR035650/"}
+  light-driven pump:
+    plain: >-
+      A membrane protein that uses light, rather than chemical fuel, to move ions across
+      the membrane.
+    source: {name: Max Planck Institute of Biochemistry, url: "https://www.biochem.mpg.de/6522059/Org_Hasal"}

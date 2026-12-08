@@ -60,7 +60,8 @@ a {{ color: var(--mpb-teal); }}
 .mpb-stat .sub {{ font-size: .8rem; color: #5a6670; }}
 
 .mpb-report-head h2 {{ margin: .2rem 0 0; font-size: 1.6rem; color: var(--mpb-navy); }}
-.mpb-report-head p {{ margin: .2rem 0 .4rem; color: #4a5866; }}
+.mpb-report-head p {{ margin: .15rem 0 .3rem; color: #4a5866; }}
+.mpb-report-head .mpb-subtitle {{ font-size: 1.05rem; color: #3b4a59; }}
 
 .mpb-fact {{ background: white; border: 1px solid #e2e7ea; border-left: 4px solid var(--mpb-teal);
   border-radius: 8px; padding: .65rem .9rem; margin-bottom: .5rem; }}
@@ -86,6 +87,27 @@ a {{ color: var(--mpb-teal); }}
   gap: .3rem .6rem; align-items: center; }}
 .mpb-qa .fid {{ font-weight: 600; color: var(--mpb-navy); }}
 
+.mpb-halves {{ display: flex; flex-wrap: wrap; gap: .7rem; margin: .8rem 0 .2rem; }}
+.mpb-half {{ flex: 1 1 260px; background: var(--mpb-off); border: 1px solid #e4e8ea; border-radius: 10px;
+  padding: .7rem .9rem; }}
+.mpb-half h4 {{ margin: 0 0 .3rem; font-size: .95rem; color: var(--mpb-navy); }}
+.mpb-half p {{ margin: 0 0 .3rem; font-size: .95rem; color: #1a2433; }}
+.mpb-half .qa-none {{ color: #5a6670; }}
+.mpb-concepts-head {{ margin: 1rem 0 .4rem; font-size: .95rem; color: var(--mpb-navy); }}
+.mpb-chips {{ display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .6rem; }}
+.mpb-chip {{ background: #e6f0ef; color: #1f5d59; border-radius: 999px; padding: .15rem .7rem;
+  font-size: .85rem; cursor: help; }}
+.mpb-concept-list {{ margin: .2rem 0 .4rem 1.1rem; font-size: .92rem; color: #1a2433; }}
+.mpb-concept-list li {{ margin-bottom: .3rem; }}
+
+.mpb-table {{ width: 100%; border-collapse: collapse; font-size: .92rem; margin: .4rem 0 .6rem; }}
+.mpb-table th {{ text-align: left; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em;
+  color: #5a6670; border-bottom: 2px solid #dde3e6; padding: .4rem .5rem; }}
+.mpb-table td {{ border-bottom: 1px solid #eef1f3; padding: .55rem .5rem; vertical-align: top;
+  color: #1a2433; }}
+.mpb-table td.num {{ white-space: nowrap; }}
+.mpb-dot {{ display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: .4rem; }}
+
 .mpb-badge {{ color: white; border-radius: 4px; padding: .05rem .45rem; font-size: .72rem; font-weight: 600;
   white-space: nowrap; }}
 .mpb-legend-row {{ margin: .3rem 0; font-size: .9rem; }}
@@ -98,6 +120,17 @@ a {{ color: var(--mpb-teal); }}
 .mpb-step {{ flex: 1 1 220px; background: white; border: 1px solid #dde3e6; border-radius: 10px; padding: .8rem 1rem; }}
 .mpb-step b {{ color: var(--mpb-navy); }}
 .mpb-brand {{ font-weight: 700; color: var(--mpb-navy); font-size: 1.1rem; margin-bottom: .6rem; }}
+
+@media (max-width: 760px) {{
+  /* The domains table becomes one card per domain, so nothing is squeezed off a phone. */
+  .mpb-table thead {{ display: none; }}
+  .mpb-table tr {{ display: block; border: 1px solid #dde3e6; border-radius: 10px;
+    padding: .5rem .7rem; margin-bottom: .5rem; background: white; }}
+  .mpb-table td {{ display: block; border: none; padding: .15rem 0; }}
+  .mpb-table td::before {{ content: attr(data-label); display: block; font-size: .7rem;
+    text-transform: uppercase; letter-spacing: .04em; color: #5a6670; }}
+  .mpb-table td:first-child::before {{ content: none; }}
+}}
 
 @media (max-width: 640px) {{
   .mpb-hero {{ padding: 1.3rem 1.1rem; }}
@@ -202,25 +235,29 @@ def trust_badge(trust: Trust) -> str:
 
 
 def report_header(title: str, info: dict, accession: str, retrieved: str) -> str:
-    gene = f"gene <i>{esc(info.get('gene'))}</i> · " if info.get("gene") else ""
+    """Name, then organism and accession, then one quiet line of provenance."""
+    gene = f" · gene <i>{esc(info.get('gene'))}</i>" if info.get("gene") else ""
+    taxon = f" · taxon {esc(info['taxon_id'])}" if info.get("taxon_id") else ""
+    reviewed = ("reviewed (Swiss-Prot) entry" if info.get("reviewed")
+                else "unreviewed (TrEMBL) entry")
     return (f'<div class="mpb-report-head"><h2>{esc(title)}</h2>'
-            f"<p>{gene}UniProt {esc(accession)} · database records retrieved {esc(retrieved)}</p></div>")
+            f'<p class="mpb-subtitle"><i>{esc(info.get("organism", "organism not named"))}</i> · '
+            f"UniProt {esc(accession)}{gene}</p>"
+            f'<p class="mpb-row-sub">{reviewed}{taxon} · database records retrieved '
+            f"{esc(retrieved)}</p></div>")
 
 
 def summary_cards(sheet: FactSheet) -> str:
+    """The three numbers worth seeing before anything else."""
     info = sheet.extras.get("uniprot", {})
     domains = sheet.extras.get("domains") or []
     pdb_count = len(info.get("pdb_ids") or [])
     plddt = sheet.extras.get("plddt") or []
-    alphafold = f"AlphaFold model, mean pLDDT {sum(plddt) / len(plddt):.0f}" if plddt else "No AlphaFold model"
-    reviewed = "Reviewed (Swiss-Prot)" if info.get("reviewed") else "Unreviewed (TrEMBL)"
-    taxon = f"Taxon {info.get('taxon_id')}" if info.get("taxon_id") else ""
     stats = [
-        ("Organism", f"<i>{esc(info.get('organism', 'unknown'))}</i>", esc(taxon)),
-        ("Accession", esc(sheet.accession), esc(reviewed)),
         ("Sequence length", f"{esc(info.get('length', '?'))} aa", "amino acids"),
-        ("InterPro domains", str(len(domains)), "separate domains found"),
-        ("Structures", f"{pdb_count} in PDB", esc(alphafold)),
+        ("Domains", str(len(domains)), "InterPro matches"),
+        ("Structures", f"{pdb_count} in PDB",
+         f"AlphaFold mean pLDDT {sum(plddt) / len(plddt):.0f}" if plddt else "no AlphaFold model"),
     ]
     cards = "".join(f'<div class="mpb-stat"><div class="label">{label}</div><div class="value">{value}</div>'
                     f'<div class="sub">{sub}</div></div>' for label, value, sub in stats)
@@ -241,7 +278,7 @@ def quick_answer(lines) -> str:
                     "Not available</span></div>")
         else:
             links = " · ".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">'
-                               f'{esc(s["name"])}</a>' for s in line.sources if s.get("url"))
+                               f'{esc(s["name"])}</a>' for s in _unique(line.sources))
             ids = f'<span class="fid">{esc(" ".join(line.fact_ids))}</span>' if line.fact_ids else ""
             date = f"<span>retrieved {esc(line.retrieved)}</span>" if line.retrieved else ""
             note = f'<span title="{esc(line.note)}">ⓘ</span>' if line.note else ""
@@ -250,6 +287,110 @@ def quick_answer(lines) -> str:
         rows.append(f'<div class="mpb-qa-row"><h4>{esc(line.question)}</h4>{body}</div>')
     return ('<section class="mpb-qa" aria-label="Quick answer"><h3>Quick answer</h3>'
             + "".join(rows) + "</section>")
+
+
+def _unique(sources):
+    """Each source once, in the order it was added (a protein's own entry can repeat)."""
+    seen, kept = set(), []
+    for source in sources:
+        url = source.get("url")
+        if url and url not in seen:
+            seen.add(url)
+            kept.append(source)
+    return kept
+
+
+def _citation(line) -> str:
+    """The small line of sources and labels under a plain-language paragraph."""
+    links = " · ".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a>'
+                       for s in _unique(line.sources))
+    ids = f'<span class="fid">{esc(" ".join(line.fact_ids))}</span>' if line.fact_ids else ""
+    date = f"<span>{esc(line.retrieved)}</span>" if line.retrieved else ""
+    return f'<div class="meta">{trust_badge(line.trust)}{ids}{links}{date}</div>'
+
+
+def glance_panel(panel: dict) -> str:
+    """The top of the Overview: one summary, then the organism and why it matters."""
+    glance, organism, importance = panel["glance"], panel["organism"], panel["importance"]
+    if glance.missing:
+        body = f'<p class="qa-answer qa-none">{esc(glance.text)}</p>'
+    else:
+        body = f'<p class="qa-answer">{esc(glance.text)}</p>{_citation(glance)}'
+    cards = []
+    for title, line in [("The organism", organism), ("Why it matters", importance)]:
+        inner = (f'<p class="qa-none">{esc(line.text)}</p>' if line.missing
+                 else f"<p>{esc(line.text)}</p>{_citation(line)}")
+        cards.append(f'<div class="mpb-half"><h4>{esc(title)}</h4>{inner}</div>')
+    concepts = ""
+    if panel["concepts"]:
+        chips = "".join(f'<span class="mpb-chip" title="{esc(c["plain"])}">{esc(c["term"])}</span>'
+                        for c in panel["concepts"])
+        concepts = f'<h4 class="mpb-concepts-head">Key concepts</h4><div class="mpb-chips">{chips}</div>'
+    return ('<section class="mpb-qa" aria-label="At a glance"><h3>At a glance</h3>'
+            f'{body}<div class="mpb-halves">{"".join(cards)}</div>{concepts}</section>')
+
+
+def concept_list(concepts: list[dict]) -> str:
+    """The key concepts written out, for readers who cannot hover (phones, screen readers)."""
+    items = "".join(f'<li><b>{esc(c["term"])}</b> — {esc(c["plain"])} '
+                    + (f'<a href="{esc(c["source"]["url"])}" target="_blank" rel="noopener">'
+                       f'{esc(c["source"].get("name", "source"))}</a>' if c.get("source", {}).get("url") else "")
+                    + "</li>" for c in concepts)
+    return f'<ul class="mpb-concept-list">{items}</ul>'
+
+
+def domain_diagram(rows: list[dict], length: int) -> str:
+    """A bar the width of the protein, with each InterPro domain drawn where it sits."""
+    if not length:
+        length = max((r["end"] for r in rows), default=1)
+    width, bar_y, bar_h = 800, 34, 46
+    x = lambda pos: (pos - 1) / length * width
+    parts = [f'<rect x="0" y="{bar_y + bar_h / 2 - 7:.0f}" width="{width}" height="14" rx="7" fill="#dfe5e8"/>']
+    for row in rows:
+        left, right = x(row["start"]), x(row["end"] + 1)
+        box = max(right - left, 6)
+        parts.append(
+            f'<rect x="{left:.1f}" y="{bar_y}" width="{box:.1f}" height="{bar_h}" rx="8" '
+            f'fill="{row["colour"]}"><title>{esc(row["name"])} ({row["start"]}-{row["end"]})</title></rect>'
+            f'<text x="{left + box / 2:.1f}" y="{bar_y + bar_h / 2 + 6:.0f}" text-anchor="middle" '
+            f'font-size="17" font-weight="700" fill="white">{row["number"]}</text>'
+            f'<text x="{left + box / 2:.1f}" y="{bar_y - 10:.0f}" text-anchor="middle" font-size="13" '
+            f'fill="#1a2433">{row["start"]}–{row["end"]}</text>')
+    ticks = [1] + [round(length * f / 5) for f in range(1, 5)] + [length]
+    axis_y = bar_y + bar_h + 16
+    for tick in ticks:
+        pos = min(max(x(tick), 2), width - 2)
+        anchor = "start" if pos < 20 else "end" if pos > width - 20 else "middle"
+        parts.append(f'<line x1="{pos:.1f}" y1="{axis_y}" x2="{pos:.1f}" y2="{axis_y + 7}" '
+                     f'stroke="#7d8a93" stroke-width="2"/>'
+                     f'<text x="{pos:.1f}" y="{axis_y + 24}" text-anchor="{anchor}" font-size="13" '
+                     f'fill="#4a5866">{tick}</text>')
+    parts.append(f'<text x="{width / 2:.0f}" y="{axis_y + 46}" text-anchor="middle" font-size="13" '
+                 f'fill="#5a6670">Amino acid position</text>')
+    described = "; ".join(f'{r["number"]}. {r["name"]} at {r["start"]} to {r["end"]}' for r in rows)
+    return (f'<svg role="img" aria-label="Domain positions along {length} amino acids: {esc(described)}" '
+            f'viewBox="0 0 {width} {axis_y + 60}" width="100%" xmlns="http://www.w3.org/2000/svg">'
+            + "".join(parts) + "</svg>")
+
+
+def domain_table(rows: list[dict]) -> str:
+    """One table: what each domain is, what it does, where it sits and how sure we are."""
+    body = []
+    for row in rows:
+        plain = (esc(row["plain"]) if row["plain"]
+                 else "<i>No plain-language summary yet. InterPro's own description is below.</i>")
+        body.append(
+            f'<tr><td data-label="Domain"><span class="mpb-dot" style="background:{row["colour"]}">'
+            f'</span><b>{row["number"]}. {esc(row["name"])}</b></td>'
+            f'<td data-label="InterPro"><a href="{esc(row["url"])}" target="_blank" rel="noopener">'
+            f'{esc(row["ipr"])}</a></td>'
+            f'<td data-label="Biological role">{plain}</td>'
+            f'<td class="num" data-label="Position">{row["start"]}–{row["end"]}</td>'
+            f'<td class="num" data-label="Length">{row["length"]} aa</td>'
+            f'<td class="mpb-row-sub" data-label="Evidence">{esc(row["evidence"])}</td></tr>')
+    return ('<table class="mpb-table"><thead><tr><th>Domain</th><th>InterPro</th>'
+            "<th>Biological role</th><th>Position</th><th>Length</th><th>Evidence</th></tr></thead>"
+            f'<tbody>{"".join(body)}</tbody></table>')
 
 
 def domain_summary_row(row: dict) -> str:

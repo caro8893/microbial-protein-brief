@@ -38,9 +38,12 @@ guesses as facts. This tool sits in between:
    and stored in [`brief/curated/`](brief/curated/) (organisms, proteins and InterPro domains).
    They cite their sources and show whether the curator has checked them yet
    ("Hand-checked source") or not ("Project draft"). No AI runs when you use the site.
-4. **You can take it further with your own AI.** Download the report, or copy it with a
-   suggested prompt that asks your AI to use only these facts and to say when something
-   isn't covered.
+4. **You can take it further with your own AI.** Download the report, or open the
+   "Explore with AI" tab and pick one of five prompts (explain it to a beginner, its
+   function, its structure and domains, its evidence and limits, a study guide). The prompt
+   is built from the report and asks your assistant to use only these facts and to say when
+   something isn't covered. You paste it into your own account: this site calls no AI
+   service and sends your report nowhere.
 
 ## Featured Microbial Protein Library
 
@@ -57,7 +60,7 @@ app.py                     the web page: Search, Featured library, Methods & dat
 brief/facts.py             what a "fact", a "gap" and an "evidence label" are
 brief/sources/             one file per database: uniprot, interpro, pdb, alphafold, string_db
 brief/big_picture/         hand-checked notes about each organism (mecA.yaml)
-brief/curated/             plain-language summaries: organisms.yaml, proteins.yaml, domains.yaml
+brief/curated/             plain-language summaries: organisms, proteins, domains, concepts
 brief/overview.py          builds the Quick answer and the domains table from facts + summaries
 brief/collect.py           runs every database and gathers the facts
 brief/report.py            lays out the report and the suggested AI prompt (no AI used)

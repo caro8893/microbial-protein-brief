@@ -24,7 +24,7 @@ domains:
   IPR000868:
     plain: "The water-splitting (hydrolase) part of isochorismatase-family enzymes, which includes nicotinamidases."
   IPR000917:
-    plain: "A sulfatase-like part found in enzymes that transfer chemical groups onto membrane molecules."
+    plain: "A sulfatase-like part found in enzymes that transfer chemical groups onto membrane molecules; the grouping is by shape, so it does not pin down this protein's reaction."
   IPR001029:
     plain: "The front end of flagellin, which packs into the core of the flagellum filament."
   IPR001098:
@@ -66,7 +66,7 @@ domains:
   IPR005225:
     plain: "A small GTP-binding module, the switch that many proteins use to turn activity on and off."
   IPR005311:
-    plain: "The front part of class B penicillin-binding proteins, which helps them pair up."
+    plain: "The front part of class B penicillin-binding proteins. InterPro notes that its exact function is not settled, though it is strongly implicated in these proteins pairing up."
   IPR005543:
     plain: "A PASTA module sticking out of the cell, found in penicillin-binding proteins and related kinases."
   IPR005877:
@@ -96,7 +96,7 @@ domains:
   IPR007680:
     plain: "The middle part of the enzyme that links arabinose sugars into the mycobacterial cell wall."
   IPR007887:
-    plain: "The front part of penicillin-binding proteins such as PBP2a, the protein behind MRSA's resistance."
+    plain: "The front part of penicillin-binding proteins, including PBP2a. InterPro describes a possible role in late cell-wall steps rather than an established one."
   IPR011095:
     plain: "The catalytic end of the ligase that joins the two D-alanines (or D-alanine and D-lactate) in cell-wall blocks."
   IPR011127:
@@ -108,7 +108,7 @@ domains:
   IPR013506:
     plain: "The second part of topoisomerase subunit B, which helps grip and move DNA."
   IPR014981:
-    plain: "The outer D3 part of flagellin; removing it makes the flagellum filament less stable."
+    plain: "An outer part of flagellin with no specific function assigned; removing it makes the filament less stable."
   IPR015361:
     plain: "The region that gives Taq polymerase its 5'-3' exonuclease activity, so it can trim DNA as well as copy it."
   IPR018316:

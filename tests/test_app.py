@@ -36,6 +36,7 @@ def setup(monkeypatch, use_snapshots=False):
 def page_text(at) -> str:
     parts = [m.value for m in at.markdown] + [c.value for c in at.caption]
     parts += [h.proto.body for h in at.get("html")]
+    parts += [e.label for e in at.get("expander")]     # expander titles are part of the page too
     return " ".join(parts)
 
 
@@ -55,10 +56,10 @@ def test_search_builds_a_tabbed_report(monkeypatch):
     assert searches[-1] == ("Q93IC2", "")  # an exact accession is unique, so the organism filter is not needed
     text = page_text(at)
     assert [t.label for t in at.tabs] == ["Overview", "Biological function", "Domains", "Structures",
-                                         "Functional associations", "Sources"]
+                                         "Functional associations", "Explore with AI", "Sources"]
     assert "Hand-checked source" in text and "retrieved" in text
     assert "Not available" in text and "STRING" in text
-    assert "Sequence length" in text and "InterPro domains" in text
+    assert "Sequence length" in text and "InterPro matches" in text
 
 
 def test_open_replaces_the_list_with_the_report_and_offers_a_way_back(monkeypatch):
@@ -73,13 +74,28 @@ def test_open_replaces_the_list_with_the_report_and_offers_a_way_back(monkeypatc
     assert any(b.label == "Open" for b in at.button), "going back should show the list again"
 
 
-def test_report_opens_with_a_quick_answer_in_plain_words(monkeypatch):
+def test_report_opens_with_a_plain_language_overview(monkeypatch):
     at, _ = setup(monkeypatch)
     search_and_build(at)
     text = page_text(at)
-    for question in ["Quick answer", "What is this protein?", "What is this organism?",
-                     "What does it do?", "Why does it matter?", "Do we know its 3D shape?"]:
-        assert question in text, question
+    for heading in ["At a glance", "The organism", "Why it matters",
+                    "Supporting evidence and original database annotations"]:
+        assert heading in text, heading
+
+
+def test_explore_with_ai_offers_five_prompts_and_sends_nothing(monkeypatch):
+    """The prompts must be copyable text and plain links: no AI service is called."""
+    from brief import report
+
+    at, _ = setup(monkeypatch)
+    search_and_build(at)
+    labels = [label for label, _ in report.PROMPT_CHOICES]
+    assert len(labels) == 5
+    options = [r.options for r in at.radio if set(labels) <= set(r.options)]
+    assert options, "the five prompt choices are offered"
+    code = " ".join(c.value for c in at.code)
+    assert "Use only these facts" in code and "Q93IC2" in code
+    assert [name for name, _ in report.ASSISTANTS] == ["Claude", "ChatGPT", "Gemini"]
 
 
 def test_session_limit_stops_new_lookups(monkeypatch):
