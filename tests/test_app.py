@@ -3,6 +3,8 @@
 Streamlit's AppTest "clicks" through the page like a reader would.
 """
 
+import html
+
 import streamlit as st
 from streamlit.testing.v1 import AppTest
 
@@ -116,11 +118,52 @@ def test_library_and_methods_pages_open(monkeypatch):
     assert "Limitations" in page_text(at)
 
 
-def test_home_category_button_opens_library(monkeypatch):
+def test_home_topic_card_opens_that_topic_in_the_library(monkeypatch):
     at, _ = setup(monkeypatch)
-    at.button(key="cat_1").click().run()
+    at.button(key="theme_1").click().run()          # the second home-page topic card
     assert not at.exception, at.exception
     assert at.sidebar.radio[0].value == "Featured library"
+    assert at.selectbox[0].value == "Topic: Cellular Machinery"
+    # The technical categories are still there, nothing was replaced.
+    assert any(o.startswith("Category: ") for o in at.selectbox[0].options)
+
+
+def test_home_shows_counted_highlights_and_topics(monkeypatch):
+    at, _ = setup(monkeypatch)
+    text = html.unescape(page_text(at))      # the cards are HTML, so "&" arrives escaped
+    assert "49" in text and "featured protein reports" in text
+    assert "No account" in text
+    for name in ["Antibiotics & Resistance", "Cellular Machinery",
+                 "Protein Structure", "Biotechnology & Discovery"]:
+        assert name in text
+    assert "1. Discover" in text and "2. Understand" in text and "3. Explore" in text
+
+
+def test_home_example_runs_the_search_it_promises(monkeypatch):
+    at, searches = setup(monkeypatch)
+    at.button(key="ex_0").click().run()             # "What makes MRSA resistant to antibiotics?"
+    assert not at.exception, at.exception
+    assert searches and searches[-1][0] == "mecA"
+    assert "match" in page_text(at)
+
+
+def test_home_example_can_open_a_saved_report_directly(monkeypatch):
+    at, _ = setup(monkeypatch, use_snapshots=True)
+    at.button(key="ex_3").click().run()             # "Show me a finished report" -> P07944
+    assert not at.exception, at.exception
+    text = page_text(at)
+    assert "P07944" in text and "At a glance" in text
+
+
+def test_library_topic_keeps_every_category_available(monkeypatch):
+    at, _ = setup(monkeypatch, use_snapshots=True)
+    at.sidebar.radio[0].set_value("Featured library").run()
+    options = at.selectbox[0].options
+    assert len([o for o in options if o.startswith("Topic: ")]) == 4
+    assert len([o for o in options if o.startswith("Category: ")]) == 7
+    at.selectbox[0].set_value("Category: Fungal drug target").run()
+    assert not at.exception, at.exception
+    assert "P10613" in page_text(at)
 
 
 def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):

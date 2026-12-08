@@ -96,12 +96,13 @@ SECTION_TITLES = {
 }
 PAGES = ["Home", "Featured library", "Methods & data sources"]
 
-# Searches a beginner can try with one click, and why each one is interesting.
+# Searches a beginner can try with one click, written as questions rather than gene names.
+# "accession" opens that saved report directly; the others run the search.
 EXAMPLES = [
-    ("mecA", "the MRSA resistance gene"),
-    ("KPC-2", "a carbapenem-destroying enzyme"),
-    ("P07944", "a UniProt accession"),
-    ("Cas9", "the CRISPR enzyme"),
+    ("What makes MRSA resistant to antibiotics?", "Searches mecA, the MRSA resistance gene", "mecA"),
+    ("How do bacteria destroy carbapenems?", "Searches KPC-2, a carbapenem-destroying enzyme", "KPC-2"),
+    ("What is the CRISPR enzyme?", "Searches Cas9, the protein behind gene editing", "Cas9"),
+    ("Show me a finished report", "Opens PBP2a from S. aureus, our worked example", "accession:P07944"),
 ]
 
 
@@ -376,44 +377,63 @@ def show_open_report() -> bool:
 def page_home() -> None:
     if show_open_report():
         return
-    ui.html(ui.hero())
-    with st.form("search"):
-        query = st.text_input("Search for a protein", placeholder="e.g. mecA, KPC-2 or P07944",
-                              value=st.session_state.get("query", ""),
-                              help="A gene name, a protein name, or a UniProt accession like P07944.")
-        with st.expander("More options"):
-            organism = st.text_input("Only this organism (optional)",
-                                     placeholder="e.g. Staphylococcus aureus",
-                                     value=st.session_state.get("organism", ""),
-                                     help="Useful when a gene name is shared by several organisms.")
-        submitted = st.form_submit_button("Search", type="primary", width="stretch",
-                                          icon=":material/search:")
+
+    # The welcome band: hero text and the search box share one navy panel.
+    with st.container(key="mpb_hero"):
+        ui.markup(ui.hero())
+        with st.form("search"):
+            query = st.text_input("Search protein, gene or accession",
+                                  placeholder="e.g. mecA, KPC-2 or P07944",
+                                  value=st.session_state.get("query", ""),
+                                  help="A gene name, a protein name, or a UniProt accession like P07944.")
+            with st.expander("Search within one organism (optional)"):
+                organism = st.text_input("Organism", placeholder="e.g. Staphylococcus aureus",
+                                         value=st.session_state.get("organism", ""),
+                                         help="Useful when a gene name is shared by several organisms.")
+            submitted = st.form_submit_button("Search", type="primary", width="stretch",
+                                              icon=":material/search:")
+        ui.html(ui.hero_tags(DATABASES))
     if submitted:
         st.session_state.update(query=query.strip(), organism=organism.strip(), open_report=None)
-
-    st.caption("New here? Try one of these:")
-    cols = st.columns(len(EXAMPLES))
-    for col, (text, why) in zip(cols, EXAMPLES):
-        col.button(text, key=f"ex_{text}", width="stretch", help=why, on_click=set_query, args=(text,))
 
     query = st.session_state.get("query", "")
     if query:
         run_search(query, st.session_state.get("organism", ""))
         return
 
-    st.markdown("### Explore the featured library")
-    st.caption("Curated proteins with ready-made reports, chosen using WHO priority lists, CARD and core microbiology.")
-    categories = library.load_catalogue()["categories"]
+    # Platform highlights. Every number is counted from the data, not written by hand.
+    entries = library.all_entries()
+    ui.html(ui.stat_strip([(len(DATABASES), "scientific databases"),
+                           (len(entries), "featured protein reports"),
+                           ("Free", "public access")]))
+    st.caption("No account, sign-up or subscription is required, and nothing is charged to read a report.")
+
+    st.markdown("### Start with a topic")
+    themes = library.themes()
     cols = st.columns(2)
-    for i, category in enumerate(categories):
+    for i, theme in enumerate(themes):
         with cols[i % 2].container(border=True):
-            examples = ", ".join(p["label"] for p in category["proteins"][:3])
-            st.markdown(f"**{category['name']}**")
-            n = len(category["proteins"])
-            st.caption(f"{n} protein{'s' if n != 1 else ''} · e.g. {examples}")
-            st.button("Browse category", key=f"cat_{i}", on_click=go_to,
-                      args=("Featured library",), kwargs={"library_category": category["name"]})
-    ui.html(ui.how_it_works())
+            ui.markup(ui.theme_head(theme))
+            n = len(library.theme_entries(theme["name"]))
+            st.button(f"Explore {n} proteins", key=f"theme_{i}", width="stretch",
+                      on_click=go_to, args=("Featured library",),
+                      kwargs={"library_theme": theme["name"], "library_category": None})
+
+    st.markdown("### Not sure where to start?")
+    cols = st.columns(2)
+    for i, (text, why, target) in enumerate(EXAMPLES):
+        with cols[i % 2].container(border=True):
+            ui.markup(ui.example_head(text, why))
+            if target.startswith("accession:"):
+                st.button("Open the report", key=f"ex_{i}", width="stretch",
+                          on_click=open_report, args=(target.split(":", 1)[1], "the home page"))
+            else:
+                st.button("Run this search", key=f"ex_{i}", width="stretch",
+                          on_click=set_query, args=(target,))
+
+    ui.markup(ui.how_it_works())
+    st.caption("Browse every featured protein, including all technical categories, "
+               "on the Featured library page.")
 
 
 def run_search(query: str, organism: str) -> None:
@@ -460,11 +480,29 @@ def page_library() -> None:
         f"[CARD]({sources['CARD']}) · Foundational (curator choice)."
     )
     entries = library.all_entries()
+    theme_names = [t["name"] for t in library.themes()]
     categories = [c["name"] for c in catalogue["categories"]]
-    default = st.session_state.get("library_category")
-    category = st.selectbox("Category", categories,
-                            index=categories.index(default) if default in categories else 0)
-    for e in [e for e in entries if e["category"] == category]:
+    groups = [f"Topic: {name}" for name in theme_names] + [f"Category: {name}" for name in categories]
+
+    chosen = st.session_state.get("library_theme")
+    default = f"Topic: {chosen}" if chosen in theme_names else None
+    if default is None:
+        category = st.session_state.get("library_category")
+        default = f"Category: {category}" if category in categories else groups[0]
+    group = st.selectbox("Show", groups, index=groups.index(default) if default in groups else 0,
+                         help="Topics are beginner entry points. Categories are the full technical list.")
+
+    if group.startswith("Topic: "):
+        name = group.removeprefix("Topic: ")
+        theme = next(t for t in library.themes() if t["name"] == name)
+        shown = library.theme_entries(name)
+        st.caption(theme["note"] + " Every protein below also appears in its category.")
+    else:
+        name = group.removeprefix("Category: ")
+        shown = [e for e in entries if e["category"] == name]
+        st.caption(f"{len(shown)} protein{'s' if len(shown) != 1 else ''} in this category.")
+
+    for e in shown:
         cols = st.columns([5, 1], vertical_alignment="center")
         with cols[0]:
             ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
@@ -546,7 +584,7 @@ priority pathogen lists and CARD (McMaster University); CARD content is linked, 
 st.set_page_config(page_title="Microbial Protein Brief", page_icon="🧫", layout="wide")
 ui.inject_styles()
 with st.sidebar:
-    ui.html(ui.sidebar_brand())
+    ui.markup(ui.sidebar_brand())
     page = st.radio("Navigation", PAGES, key="nav", label_visibility="collapsed",
                     on_change=close_report)
     st.caption("Free and independent. No account needed.\n\n" + DISCLAIMER)

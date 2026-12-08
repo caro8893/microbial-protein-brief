@@ -40,12 +40,46 @@ h3 {{ font-size: 1.15rem !important; margin-top: 1.2rem !important; }}
 p, li {{ line-height: 1.6; }}
 a {{ color: var(--mpb-teal); }}
 
-.mpb-hero {{ background: linear-gradient(135deg, {NAVY} 0%, #24506f 100%); color: white;
-  border-radius: 14px; padding: 2rem 2rem 1.6rem; margin: .8rem 0 1.2rem; }}
-.mpb-hero h1 {{ color: white; font-size: 2rem; margin: 0 0 .4rem; padding: 0; }}
-.mpb-hero p {{ color: #dfe8ee; font-size: 1.05rem; margin: 0; max-width: 46rem; }}
-.mpb-hero .mpb-tag {{ display: inline-block; background: rgba(255,255,255,.14); border-radius: 999px;
-  padding: .15rem .7rem; font-size: .8rem; margin-top: .9rem; margin-right: .4rem; }}
+/* Home page: the welcome band holds the hero text and the search box together. */
+.st-key-mpb_hero {{ background: linear-gradient(135deg, #1b3a5c 0%, #24506f 65%, #2a5f71 100%);
+  border-radius: 16px; padding: 2.1rem 2.1rem 1.5rem; margin: .4rem 0 1rem; }}
+.st-key-mpb_hero label, .st-key-mpb_hero summary, .st-key-mpb_hero small,
+.st-key-mpb_hero [data-testid="stWidgetLabel"] * {{ color: #eaf2f6 !important; }}
+.st-key-mpb_hero [data-testid="stForm"] {{ border: none; padding: 0; }}
+.st-key-mpb_hero [data-baseweb="input"] {{ border-radius: 10px; border: none; }}
+.st-key-mpb_hero input {{ font-size: 1.05rem !important; padding: .8rem .6rem !important;
+  color: #16222e !important; background: white !important; }}
+.st-key-mpb_hero [data-baseweb="base-input"] {{ background: white !important; }}
+/* The search action: teal on navy, so it is clearly the next step. */
+.st-key-mpb_hero [data-testid="stBaseButton-primaryFormSubmit"] {{ background: var(--mpb-teal);
+  border: 1px solid var(--mpb-teal); color: white; font-weight: 600; }}
+.st-key-mpb_hero [data-testid="stBaseButton-primaryFormSubmit"]:hover {{ background: #26635f;
+  border-color: #26635f; color: white; }}
+.st-key-mpb_hero [data-testid="stExpander"] {{ border: none; background: rgba(255,255,255,.08);
+  border-radius: 10px; }}
+.mpb-hero {{ position: relative; padding: 0; margin: 0 0 1.1rem; }}
+.mpb-hero h1 {{ color: white; font-size: 2.2rem; margin: 0 0 .3rem; padding: 0; letter-spacing: -.02em; }}
+.mpb-hero .mpb-hero-lead {{ color: #9fe3da; font-size: 1.22rem; margin: 0 0 .5rem; font-weight: 500; }}
+.mpb-hero p {{ color: #d7e3ea; font-size: 1.02rem; margin: 0; max-width: 33rem; line-height: 1.6; }}
+.mpb-hero-text {{ position: relative; z-index: 1; }}
+.mpb-hero-art {{ position: absolute; right: -.6rem; top: -1.4rem; width: 225px; height: 185px;
+  pointer-events: none; }}
+.mpb-hero-tags {{ margin: .2rem 0 .1rem; }}
+.mpb-hero-tags .mpb-tag {{ display: inline-block; background: rgba(255,255,255,.14); color: #eaf2f6;
+  border-radius: 999px; padding: .2rem .75rem; font-size: .8rem; margin: .35rem .4rem 0 0; }}
+
+.mpb-highlights {{ display: flex; flex-wrap: wrap; gap: .7rem; margin: .2rem 0 .3rem; }}
+.mpb-highlight {{ flex: 1 1 180px; background: white; border: 1px solid #e3e8ea; border-radius: 12px;
+  padding: 1rem .8rem; text-align: center; }}
+.mpb-highlight .value {{ font-size: 1.7rem; font-weight: 700; color: var(--mpb-teal); line-height: 1.1; }}
+.mpb-highlight .label {{ font-size: .9rem; color: #4a5866; margin-top: .25rem; }}
+
+.mpb-theme {{ min-height: 6rem; }}
+.mpb-theme h4 {{ margin: .45rem 0 .2rem; font-size: 1.05rem; color: var(--mpb-navy); }}
+.mpb-theme p {{ margin: 0; font-size: .92rem; color: #4a5866; }}
+.mpb-example {{ display: flex; align-items: baseline; flex-wrap: wrap; gap: .45rem; }}
+.mpb-example .mpb-icon, .mpb-theme .mpb-icon {{ vertical-align: middle; }}
+.mpb-icon {{ display: inline-block; }}
 
 .mpb-card {{ background: white; border: 1px solid #dde3e6; border-radius: 10px; padding: .9rem 1rem;
   margin-bottom: .6rem; }}
@@ -117,9 +151,12 @@ a {{ color: var(--mpb-teal); }}
   font-size: .72rem; margin-right: .25rem; }}
 
 .mpb-steps {{ display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }}
-.mpb-step {{ flex: 1 1 220px; background: white; border: 1px solid #dde3e6; border-radius: 10px; padding: .8rem 1rem; }}
-.mpb-step b {{ color: var(--mpb-navy); }}
-.mpb-brand {{ font-weight: 700; color: var(--mpb-navy); font-size: 1.1rem; margin-bottom: .6rem; }}
+.mpb-step {{ flex: 1 1 220px; background: white; border: 1px solid #dde3e6; border-radius: 12px;
+  padding: .9rem 1rem; }}
+.mpb-step b {{ color: var(--mpb-navy); display: block; margin: .35rem 0 .2rem; }}
+.mpb-step p {{ margin: 0; font-size: .92rem; color: #4a5866; }}
+.mpb-brand {{ font-weight: 700; color: var(--mpb-navy); font-size: 1.1rem; margin-bottom: .6rem;
+  display: flex; align-items: center; gap: .45rem; }}
 
 @media (max-width: 760px) {{
   /* The domains table becomes one card per domain, so nothing is squeezed off a phone. */
@@ -132,9 +169,16 @@ a {{ color: var(--mpb-teal); }}
   .mpb-table td:first-child::before {{ content: none; }}
 }}
 
+@media (max-width: 760px) {{
+  .mpb-hero-art {{ display: none; }}
+  .st-key-mpb_hero {{ padding: 1.4rem 1.1rem 1rem; }}
+  .mpb-hero h1 {{ font-size: 1.7rem; }}
+  .mpb-hero .mpb-hero-lead {{ font-size: 1.08rem; }}
+  .mpb-highlight {{ padding: .8rem .6rem; }}
+}}
+
 @media (max-width: 640px) {{
-  .mpb-hero {{ padding: 1.3rem 1.1rem; }}
-  .mpb-hero h1 {{ font-size: 1.5rem; }}
+  .mpb-hero h1 {{ font-size: 1.55rem; }}
   .block-container {{ padding-left: .8rem; padding-right: .8rem; }}
 }}
 </style>
@@ -149,34 +193,117 @@ def html(snippet: str) -> None:
     st.html(snippet)
 
 
+def markup(snippet: str) -> None:
+    """Like html(), but for snippets that contain SVG, which st.html() strips out."""
+    st.markdown(snippet, unsafe_allow_html=True)
+
+
 def inject_styles() -> None:
     st.html(STYLES)
 
 
 def sidebar_brand() -> str:
-    return '<div class="mpb-brand">🧫 Microbial Protein Brief</div>'
+    return ('<div class="mpb-brand">' + icon("microscope", 20, NAVY)
+            + "<span>Microbial Protein Brief</span></div>")
+
+
+ICONS = {   # original decorative line icons, drawn for this project (no third-party assets)
+    "shield": '<path d="M12 3l7 3v5.5c0 4.2-2.9 7.6-7 8.5-4.1-.9-7-4.3-7-8.5V6l7-3z"/>'
+              '<path d="M9 12.2l2 2 4-4.2"/>',
+    "gear": '<circle cx="12" cy="12" r="3.2"/>'
+            '<path d="M12 3.2v2.1M12 18.7v2.1M3.2 12h2.1M18.7 12h2.1'
+            'M5.9 5.9l1.5 1.5M16.6 16.6l1.5 1.5M18.1 5.9l-1.5 1.5M7.4 16.6l-1.5 1.5"/>',
+    "structure": '<circle cx="12" cy="12" r="2.4"/><circle cx="4.6" cy="7" r="1.8"/>'
+                 '<circle cx="19.4" cy="7" r="1.8"/><circle cx="7" cy="19" r="1.8"/>'
+                 '<circle cx="18" cy="18.4" r="1.8"/>'
+                 '<path d="M6.2 7.9l3.7 2.7M17.8 7.9l-3.7 2.7M8.3 17.6l2.5-3.3M16.6 17l-2.7-3"/>',
+    "flask": '<path d="M9.5 3.5h5M10.5 3.5v5.2L5.8 17a2.4 2.4 0 002.1 3.6h8.2a2.4 2.4 0 002.1-3.6'
+             'l-4.7-8.3V3.5"/><path d="M8 14.4h8"/>',
+    "search": '<circle cx="11" cy="11" r="6.4"/><path d="M15.8 15.8L21 21"/>',
+    "book": '<path d="M4 5.2c2.7-.9 5.3-.9 8 0v13.6c-2.7-.9-5.3-.9-8 0V5.2z"/>'
+            '<path d="M12 5.2c2.7-.9 5.3-.9 8 0v13.6c-2.7-.9-5.3-.9-8 0"/>',
+    "microscope": '<path d="M9.5 4.2l4 2.3-3 5.2-4-2.3z"/><path d="M7.6 11.1l3.4 2"/>'
+                  '<path d="M8.6 20.3a6 6 0 004.2-9.6"/><path d="M5.5 20.3h13"/>'
+                  '<path d="M12.5 16.8h4"/>',
+    "spark": '<path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/>'
+             '<path d="M18.5 16.5l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z"/>',
+}
+
+
+def icon(name: str, size: int = 24, colour: str = TEAL) -> str:
+    """One line icon as inline SVG. Decorative, so it is hidden from screen readers."""
+    body = ICONS.get(name, "")
+    return (f'<svg class="mpb-icon" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" '
+            f'stroke="{colour}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" '
+            f'aria-hidden="true" focusable="false">{body}</svg>')
+
+
+def _hero_illustration() -> str:
+    """A decorative drawing of a folded protein chain: original, drawn with plain SVG."""
+    return (
+        '<svg class="mpb-hero-art" viewBox="0 0 220 180" aria-hidden="true" focusable="false">'
+        '<g fill="none" stroke="#6fd3c7" stroke-width="2" stroke-linecap="round" opacity=".55">'
+        '<path d="M28 150c18-10 10-34-6-42 18-12 44-4 52-22 8-18-8-32 6-44 12-10 32-6 44 6"/>'
+        '<path d="M58 152c22 4 40-6 52-24 12-18 30-24 48-16"/>'
+        '<path d="M96 36c16-6 34 2 40 18"/>'
+        "</g>"
+        '<g fill="#8fe3d8" opacity=".85">'
+        '<circle cx="28" cy="150" r="5"/><circle cx="74" cy="86" r="5"/><circle cx="86" cy="42" r="5"/>'
+        '<circle cx="124" cy="48" r="5"/><circle cx="110" cy="128" r="5"/><circle cx="158" cy="112" r="5"/>'
+        '<circle cx="136" cy="54" r="3"/><circle cx="58" cy="152" r="3"/><circle cx="190" cy="104" r="4"/>'
+        "</g>"
+        '<g fill="none" stroke="#2f7f7a" stroke-width="1.4" opacity=".5">'
+        '<circle cx="186" cy="44" r="16"/><circle cx="186" cy="44" r="7"/>'
+        "</g></svg>"
+    )
 
 
 def hero() -> str:
+    """The welcome panel at the top of the home page. The search box sits under it."""
     return (
-        '<section class="mpb-hero" aria-label="About this tool">'
+        '<section class="mpb-hero" aria-label="Welcome">'
+        + _hero_illustration()
+        + '<div class="mpb-hero-text">'
         "<h1>Microbial Protein Brief</h1>"
-        "<p>Plain-language reports on microbial proteins, assembled from public scientific databases. "
-        "Every fact links to its source, shows how it was produced, and when it was retrieved.</p>"
-        '<span class="mpb-tag">UniProt</span><span class="mpb-tag">InterPro</span>'
-        '<span class="mpb-tag">RCSB PDB</span><span class="mpb-tag">AlphaFold DB</span>'
-        '<span class="mpb-tag">STRING</span>'
-        "</section>"
+        '<p class="mpb-hero-lead">Discover the science behind microbial proteins.</p>'
+        "<p>Explore protein function, molecular structure and biological significance through five "
+        "scientific databases, brought together in one accessible report.</p>"
+        "</div></section>"
     )
+
+
+def hero_tags(names) -> str:
+    tags = "".join(f'<span class="mpb-tag">{esc(n)}</span>' for n in names)
+    return f'<div class="mpb-hero-tags">{tags}</div>'
+
+
+def stat_strip(stats) -> str:
+    """The three platform highlights under the hero. Each value is counted from the data."""
+    cards = "".join(
+        f'<div class="mpb-highlight"><div class="value">{esc(value)}</div>'
+        f'<div class="label">{esc(label)}</div></div>' for value, label in stats)
+    return f'<div class="mpb-highlights">{cards}</div>'
+
+
+def theme_head(theme: dict) -> str:
+    return (f'<div class="mpb-theme">{icon(theme.get("icon", "spark"), 26)}'
+            f'<h4>{esc(theme["name"])}</h4><p>{esc(theme["blurb"])}</p></div>')
+
+
+def example_head(text: str, why: str) -> str:
+    return (f'<div class="mpb-example">{icon("search", 18)}'
+            f'<span class="mpb-row-title">{esc(text)}</span>'
+            f'<span class="mpb-row-sub">{esc(why)}</span></div>')
 
 
 def how_it_works() -> str:
     steps = [
-        ("1. Identify", "Pick the exact UniProt entry. Gene names are shared, so check the organism."),
-        ("2. Collect", "Records are gathered from five public databases, each with a source link and date."),
-        ("3. Read and reuse", "Browse the report by topic, download it, or take it to your own AI assistant."),
+        ("search", "1. Discover", "Find a protein by name, gene or accession."),
+        ("book", "2. Understand", "Read an accessible scientific report, with every claim sourced."),
+        ("spark", "3. Explore", "Investigate the evidence, or carry on learning with your own AI assistant."),
     ]
-    cards = "".join(f'<div class="mpb-step"><b>{esc(t)}</b><br>{esc(d)}</div>' for t, d in steps)
+    cards = "".join(f'<div class="mpb-step">{icon(i, 22)}<b>{esc(t)}</b><p>{esc(d)}</p></div>'
+                    for i, t, d in steps)
     return f'<h3>How it works</h3><div class="mpb-steps">{cards}</div>'
 
 

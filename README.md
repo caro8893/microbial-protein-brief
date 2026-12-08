@@ -53,6 +53,11 @@ stated for each one: the WHO Bacterial Priority Pathogens List 2024, the WHO Fun
 Priority Pathogens List 2022, CARD, or "foundational" (curator choice). It is **not** a
 list of the most searched proteins. See [`library/featured.yaml`](library/featured.yaml).
 
+The home page groups the same proteins into four beginner topics (Antibiotics & Resistance,
+Cellular Machinery, Protein Structure, Biotechnology & Discovery). Topics are navigation
+only, defined under `themes:` in the same file: they point at proteins that are already in
+the categories, and the full technical category list stays on the Featured library page.
+
 ## How the code is organised
 
 ```

@@ -48,3 +48,19 @@ def snapshot_summary(accession: str) -> dict | None:
     """The saved UniProt summary (name, gene, organism, length...) of a featured protein."""
     sheet = load_snapshot(accession)
     return sheet.extras.get("uniprot") if sheet else None
+
+
+def themes() -> list[dict]:
+    """The beginner entry points shown on the home page (navigation only, see featured.yaml)."""
+    return load_catalogue().get("themes", [])
+
+
+def theme_entries(name: str) -> list[dict]:
+    """Featured proteins behind one theme, in library order, without repeats."""
+    theme = next((t for t in themes() if t["name"] == name), None)
+    if theme is None:
+        return []
+    wanted_categories = set(theme.get("categories") or [])
+    wanted_accessions = set(theme.get("accessions") or [])
+    return [e for e in all_entries()
+            if e["category"] in wanted_categories or e["accession"] in wanted_accessions]
