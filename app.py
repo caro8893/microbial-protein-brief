@@ -245,8 +245,7 @@ def show_overview_tab(sheet: FactSheet) -> None:
 
 def show_function_tab(sheet: FactSheet) -> None:
     """How the protein works and where, without repeating the Overview's summary."""
-    ui.html(ui.quick_answer(overview.function_explainer(sheet)).replace(
-        "<h3>Quick answer</h3>", "<h3>How it works</h3>"))
+    ui.html(ui.quick_answer(overview.function_explainer(sheet), title="How it works"))
     with st.expander("Supporting evidence and original database annotations"):
         show_sections(sheet, ["function", "location"], heading_level="####")
 

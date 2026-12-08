@@ -264,7 +264,7 @@ def summary_cards(sheet: FactSheet) -> str:
     return f'<div class="mpb-grid" role="list" aria-label="Protein summary">{cards}</div>'
 
 
-def quick_answer(lines) -> str:
+def quick_answer(lines, title: str = "Quick answer") -> str:
     """The plain-language box at the top of a report: one question and answer per row.
 
     Each row shows its evidence label and source links, and a row with nothing found says
@@ -285,7 +285,7 @@ def quick_answer(lines) -> str:
             body = (f'<p class="qa-answer">{esc(line.text)}</p>'
                     f'<div class="meta">{trust_badge(line.trust)}{ids}{links}{date}{note}</div>')
         rows.append(f'<div class="mpb-qa-row"><h4>{esc(line.question)}</h4>{body}</div>')
-    return ('<section class="mpb-qa" aria-label="Quick answer"><h3>Quick answer</h3>'
+    return (f'<section class="mpb-qa" aria-label="{esc(title)}"><h3>{esc(title)}</h3>'
             + "".join(rows) + "</section>")
 
 

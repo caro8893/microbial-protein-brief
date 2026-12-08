@@ -77,7 +77,9 @@ check(not at.exception, f"page ran without errors {at.exception or ''}")
 text = " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
                 + [h.proto.body for h in at.get("html")])
 check("Q93IC2" in text and "PDB" in text, "report shown with PDB facts")
-check("Quick answer" in text and "What is this organism?" in text, "quick answer shown on the report")
+check("At a glance" in text and "The organism" in text and "Key concepts" in text,
+      "the plain-language overview is shown on the report")
+check("Explore with AI" in text, "the Explore with AI tab is offered")
 check(any(b.label.startswith("\u2190 Back") for b in at.button), "the open report offers a way back")
 check(not any(b.label == "Open" for b in at.button), "the result list is replaced by the report")
 if at.tabs:
