@@ -19,7 +19,7 @@ import html
 
 import streamlit as st
 
-from brief import library, ui
+from brief import library, search as search_rules, ui
 from brief.collect import build_factsheet
 from brief.education import DATABASES, SECTION_INTROS, TRUST_EXPLAINED
 from brief.facts import FactSheet, Trust
@@ -58,6 +58,21 @@ PAGES = ["Home", "Featured library", "Methods & data sources"]
 @st.cache_data(ttl=CACHE_HOURS * 3600, max_entries=500, show_spinner=False)
 def search(query: str, organism: str = "") -> list[dict]:
     return uniprot.find_candidates(query, organism=organism)
+
+
+@st.cache_data(show_spinner=False)
+def featured_summaries() -> dict:
+    """Saved UniProt summaries for every featured protein (read once from the files)."""
+    return {e["accession"]: library.snapshot_summary(e["accession"]) for e in library.all_entries()}
+
+
+def find_matches(query: str, organism: str) -> list[dict]:
+    """Exact accession first; otherwise labelled featured matches, then all UniProt matches."""
+    if uniprot.ACCESSION_PATTERN.match(query.strip().upper()):
+        return [{**c, "origin": search_rules.UNIPROT} for c in search(query, "")]
+    summaries = featured_summaries()
+    featured = search_rules.featured_matches(query, organism, library.all_entries(), summaries.get)
+    return search_rules.combine(query, organism, featured, search(query, organism))
 
 
 @st.cache_data(ttl=CACHE_HOURS * 3600, max_entries=CACHE_MAX_REPORTS, show_spinner=False)
@@ -140,7 +155,7 @@ def show_sections(sheet: FactSheet, keys: list[str]) -> None:
             st.dataframe(
                 [{"Domain": d.get("name"), "InterPro": d.get("ipr"), "Start": d["start"], "End": d["end"],
                   "Length (aa)": d["end"] - d["start"] + 1} for d in sheet.extras["domains"]],
-                hide_index=True, use_container_width=True,
+                hide_index=True, width="stretch",
             )
         if key == "prediction" and sheet.extras.get("plddt"):
             st.markdown("**Prediction confidence along the protein**")
@@ -158,7 +173,7 @@ def show_sources_tab(sheet: FactSheet) -> None:
     st.dataframe(
         [{"ID": f.id, "Section": SECTION_TITLES.get(f.section, f.section), "Evidence": f.trust.value,
           "Source": f.source_name, "Link": f.source_url, "Retrieved": f.retrieved} for f in sheet.facts],
-        hide_index=True, use_container_width=True,
+        hide_index=True, width="stretch",
         column_config={"Link": st.column_config.LinkColumn("Link", display_text="open")},
     )
     if sheet.gaps:
@@ -181,8 +196,8 @@ def show_report(sheet: FactSheet, note: str = "") -> None:
 
     col1, col2 = st.columns(2)
     col1.download_button("Download report (.md)", to_markdown(sheet), file_name=f"{sheet.accession}_brief.md",
-                         mime="text/markdown", use_container_width=True, icon=":material/download:")
-    with col2.popover("Use with your own AI", use_container_width=True, icon=":material/content_copy:"):
+                         mime="text/markdown", width="stretch", icon=":material/download:")
+    with col2.popover("Use with your own AI", width="stretch", icon=":material/content_copy:"):
         st.write("Copy this (button at the top right of the box) into Claude, ChatGPT or another assistant. "
                  "It includes the report and asks the AI to stay within these facts.")
         st.code(suggested_prompt(sheet), language=None)
@@ -209,7 +224,7 @@ def page_home() -> None:
         organism = col2.text_input("Organism (optional)", placeholder="e.g. Staphylococcus aureus",
                                    value=st.session_state.get("organism", ""),
                                    help="Narrows the matches when a name is shared by many organisms.")
-        submitted = st.form_submit_button("Search", type="primary", use_container_width=True,
+        submitted = st.form_submit_button("Search", type="primary", width="stretch",
                                           icon=":material/search:")
     if submitted:
         st.session_state.update(query=query.strip(), organism=organism.strip(), search_accession=None)
@@ -239,26 +254,36 @@ def run_search(query: str, organism: str) -> None:
         st.warning("You've reached this visit's search limit. Please come back later.")
         return
     try:
-        candidates = search(query, organism)
+        candidates = find_matches(query, organism)
         bump("searches")
     except SourceError as error:
         st.error(f"UniProt could not be reached right now ({error}). Please try again in a few minutes.")
         return
     if not candidates:
-        st.warning("UniProt found nothing for that. Check the spelling, remove the organism filter, "
+        st.warning("No matches. Check the spelling, remove the organism filter, "
                    "or paste an accession like P07944.")
         return
 
     st.markdown("### 1. Choose the exact protein")
+    featured = [c for c in candidates if c["origin"] == search_rules.FEATURED]
+    if featured:
+        many = len(featured) != 1
+        st.info(f"**{len(featured)} featured result{'s' if many else ''}** from this site's curated "
+                f"library {'are' if many else 'is'} listed first for convenience. Being featured does not make a protein the right "
+                "match: check the name, organism and length. All UniProt matches follow.")
     if len({c["name"] for c in candidates}) > 1:
-        st.info("These matches are **different proteins**. Gene names are not unique, so check the name, "
-                "organism and length. The organism filter above can narrow the list.")
-    labels = [
-        f'{"★ " if c["reviewed"] else ""}{c["accession"]} · {c["name"]} · {c["gene"] or "no gene name"} '
-        f'· {c["organism"]} · {c["length"]} aa'
-        for c in candidates
-    ]
-    choice = st.radio("Matches from UniProt (★ = reviewed entry)", labels, index=0)
+        st.caption("These matches include **different proteins** that share a name or gene symbol. "
+                   "The organism filter above can narrow the list.")
+
+    def label(c: dict) -> str:
+        tag = "Featured · " if c["origin"] == search_rules.FEATURED else "UniProt · "
+        star = "★ " if c["reviewed"] else ""
+        length = f'{c["length"]} aa' if c.get("length") else "length unknown"
+        return (f'{tag}{star}{c["accession"]} · {c["name"]} · {c["gene"] or "no gene name"} '
+                f'· {c["organism"]} · {length}')
+
+    labels = [label(c) for c in candidates]
+    choice = st.radio("Matches (★ = reviewed UniProt entry)", labels, index=0)
     accession = candidates[labels.index(choice)]["accession"]
     if st.button(f"Build report for {accession}", type="primary"):
         st.session_state["search_accession"] = accession
@@ -290,7 +315,7 @@ def page_library() -> None:
         cols = st.columns([5, 1], vertical_alignment="center")
         with cols[0]:
             ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
-        cols[1].button("Open", key=f"open_{e['accession']}", use_container_width=True,
+        cols[1].button("Open", key=f"open_{e['accession']}", width="stretch",
                        on_click=lambda a=e["accession"]: st.session_state.update(library_accession=a))
 
     chosen = st.session_state.get("library_accession")

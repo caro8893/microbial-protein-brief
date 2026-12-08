@@ -42,3 +42,9 @@ def save_snapshot(sheet: FactSheet) -> Path:
     path = SNAPSHOTS / f"{sheet.accession}.json"
     path.write_text(json.dumps(sheet.to_dict(), indent=1, ensure_ascii=False))
     return path
+
+
+def snapshot_summary(accession: str) -> dict | None:
+    """The saved UniProt summary (name, gene, organism, length...) of a featured protein."""
+    sheet = load_snapshot(accession)
+    return sheet.extras.get("uniprot") if sheet else None

@@ -52,7 +52,7 @@ def test_search_builds_a_tabbed_report(monkeypatch):
     at, searches = setup(monkeypatch)
     search_and_build(at, organism="Staphylococcus aureus")
     assert not at.exception, at.exception
-    assert searches[-1] == ("Q93IC2", "Staphylococcus aureus")
+    assert searches[-1] == ("Q93IC2", "")  # an exact accession is unique, so the organism filter is not needed
     text = page_text(at)
     assert [t.label for t in at.tabs] == ["Overview", "Biological function", "Domains", "Structures",
                                          "Functional associations", "Sources"]
