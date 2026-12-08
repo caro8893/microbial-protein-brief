@@ -89,3 +89,18 @@ def combine(query: str, organism: str, featured: list[dict], live: list[dict]) -
     featured_ids = {c["accession"] for c in featured}
     # UniProt already applied the organism filter on its side, so nothing else is removed here.
     return featured + [c for c in rank_uniprot(query, live) if c["accession"] not in featured_ids]
+
+
+def filter_entries(entries: list[dict], text: str) -> list[dict]:
+    """Narrow a list of featured proteins by a word the reader typed.
+
+    This only filters what is already on the page (label, gene, organism, accession and the
+    curator's note). It never calls a database, so it cannot invent a match.
+    """
+    needle = text.strip().lower()
+    if not needle:
+        return entries
+    def haystack(entry: dict) -> str:
+        parts = [entry.get(k, "") for k in ("label", "gene", "organism", "accession", "why", "category")]
+        return " ".join(str(p) for p in parts).lower()
+    return [e for e in entries if needle in haystack(e)]

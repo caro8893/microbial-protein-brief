@@ -3,13 +3,16 @@
 Streamlit's AppTest "clicks" through the page like a reader would.
 """
 
+import ast
 import html
+from pathlib import Path
 
 import streamlit as st
 from streamlit.testing.v1 import AppTest
 
 import brief.collect
 import brief.library
+import brief.ui as brief_ui
 from brief.sources import uniprot
 from tests.test_report import example_sheet
 from tests.test_sources import UNREVIEWED_ENTRY
@@ -46,7 +49,7 @@ def search_and_build(at, query="Q93IC2", organism=""):
     at.text_input[0].input(query)
     at.text_input[1].input(organism)
     at.button[0].click().run()          # the Search button
-    open_button = [b for b in at.button if b.label == "Open"][0]
+    open_button = [b for b in at.button if b.label == "View report"][0]
     open_button.click().run()
     return at
 
@@ -70,10 +73,10 @@ def test_open_replaces_the_list_with_the_report_and_offers_a_way_back(monkeypatc
     search_and_build(at)
     back = [b for b in at.button if b.label.startswith("← Back")]
     assert back, "the open report must offer a way back"
-    assert not any(b.label == "Open" for b in at.button), "the list should be gone while a report is open"
+    assert not any(b.label == "View report" for b in at.button), "the list should be gone while a report is open"
     back[0].click().run()
     assert not at.exception, at.exception
-    assert any(b.label == "Open" for b in at.button), "going back should show the list again"
+    assert any(b.label == "View report" for b in at.button), "going back should show the list again"
 
 
 def test_report_opens_with_a_plain_language_overview(monkeypatch):
@@ -131,8 +134,10 @@ def test_home_topic_card_opens_that_topic_in_the_library(monkeypatch):
 def test_home_shows_counted_highlights_and_topics(monkeypatch):
     at, _ = setup(monkeypatch)
     text = html.unescape(page_text(at))      # the cards are HTML, so "&" arrives escaped
-    assert "49" in text and "featured protein reports" in text
-    assert "No account" in text
+    assert "49" in text and "featured proteins" in text
+    assert "18" in text and "featured organisms" in text      # counted, not typed in
+    assert "Open access · No account required" in text
+    assert "About the project" in text
     for name in ["Antibiotics & Resistance", "Cellular Machinery",
                  "Protein Structure", "Biotechnology & Discovery"]:
         assert name in text
@@ -141,7 +146,7 @@ def test_home_shows_counted_highlights_and_topics(monkeypatch):
 
 def test_home_example_runs_the_search_it_promises(monkeypatch):
     at, searches = setup(monkeypatch)
-    at.button(key="ex_0").click().run()             # "What makes MRSA resistant to antibiotics?"
+    at.button(key="ex_5").click().run()             # "Why does one gene name mean two proteins?"
     assert not at.exception, at.exception
     assert searches and searches[-1][0] == "mecA"
     assert "match" in page_text(at)
@@ -149,10 +154,37 @@ def test_home_example_runs_the_search_it_promises(monkeypatch):
 
 def test_home_example_can_open_a_saved_report_directly(monkeypatch):
     at, _ = setup(monkeypatch, use_snapshots=True)
-    at.button(key="ex_3").click().run()             # "Show me a finished report" -> P07944
+    at.button(key="ex_1").click().run()             # "How does PCR copy DNA?" -> Taq polymerase
     assert not at.exception, at.exception
     text = page_text(at)
-    assert "P07944" in text and "At a glance" in text
+    assert "P19821" in text and "At a glance" in text
+
+
+def test_every_home_example_points_at_something_that_exists():
+    """A question that opened an empty report would be worse than no question at all."""
+    # app.py is read, not imported: importing it here would disturb the other page tests.
+    tree = ast.parse(Path(__file__).resolve().parent.parent.joinpath("app.py").read_text())
+    examples = next(ast.literal_eval(node.value) for node in ast.walk(tree)
+                    if isinstance(node, ast.Assign)
+                    and getattr(node.targets[0], "id", "") == "EXAMPLES")
+    accessions = {e["accession"] for e in brief.library.all_entries()}
+    for text, icon_name, why, target in examples:
+        if target.startswith("accession:"):
+            assert target.split(":", 1)[1] in accessions, text
+        else:
+            assert target.strip(), text
+        assert icon_name in brief_ui.ICONS, icon_name
+
+
+def test_library_filter_narrows_the_list_without_touching_uniprot(monkeypatch):
+    at, searches = setup(monkeypatch, use_snapshots=True)
+    at.sidebar.radio[0].set_value("Featured library").run()
+    at.selectbox[0].set_value("Category: Tuberculosis drug targets").run()
+    at.text_input[0].input("KatG").run()
+    assert not at.exception, at.exception
+    text = page_text(at)
+    assert "P9WIE5" in text and "P9WGY9" not in text          # only the match is listed
+    assert searches == []                                     # nothing was asked of UniProt
 
 
 def test_library_topic_keeps_every_category_available(monkeypatch):

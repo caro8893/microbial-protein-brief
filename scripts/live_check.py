@@ -68,8 +68,8 @@ from streamlit.testing.v1 import AppTest  # noqa: E402
 at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
 home = " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
                 + [h.proto.body for h in at.get("html")])
-check("Discover the science behind microbial proteins" in home
-      and "featured protein reports" in home, "the home page shows the hero and the live counts")
+check("Discover the proteins behind microbial life" in home
+      and "featured organisms" in home, "the home page shows the hero and the live counts")
 check(all(n in home for n in ("Cellular Machinery", "Protein Structure")),
       "the home page offers the topic entry points")
 at.text_input[0].input("Q93IC2")

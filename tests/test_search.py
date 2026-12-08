@@ -111,7 +111,7 @@ def test_page_labels_featured_results_and_explains_them(monkeypatch):
     assert "Q93IC2" in cards[0] and "Featured in this library" in cards[0]
     assert any("P37958" in c and "Featured in this library" not in c for c in cards)
     assert "not a judgement that they are the right match" in page_text(at)
-    assert len([b for b in at.button if b.label == "Open"]) == len(cards)
+    assert len([b for b in at.button if b.label == "View report"]) == len(cards)
 
 
 def test_page_exact_accession_wins_over_featured_ranking(monkeypatch):

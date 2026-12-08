@@ -64,3 +64,8 @@ def theme_entries(name: str) -> list[dict]:
     wanted_accessions = set(theme.get("accessions") or [])
     return [e for e in all_entries()
             if e["category"] in wanted_categories or e["accession"] in wanted_accessions]
+
+
+def species_count() -> int:
+    """How many species the featured library covers (strains of one species count once)."""
+    return len({" ".join(e["organism"].split()[:2]) for e in all_entries()})

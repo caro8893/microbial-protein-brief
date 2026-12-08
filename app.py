@@ -96,13 +96,22 @@ SECTION_TITLES = {
 }
 PAGES = ["Home", "Featured library", "Methods & data sources"]
 
-# Searches a beginner can try with one click, written as questions rather than gene names.
-# "accession" opens that saved report directly; the others run the search.
+# Questions a beginner can try with one click, across resistance, basic microbiology and
+# biotechnology. "accession:" opens that featured report; the others run a real search.
+# Every accession here is in library/featured.yaml, so none of them is a dead end.
 EXAMPLES = [
-    ("What makes MRSA resistant to antibiotics?", "Searches mecA, the MRSA resistance gene", "mecA"),
-    ("How do bacteria destroy carbapenems?", "Searches KPC-2, a carbapenem-destroying enzyme", "KPC-2"),
-    ("What is the CRISPR enzyme?", "Searches Cas9, the protein behind gene editing", "Cas9"),
-    ("Show me a finished report", "Opens PBP2a from S. aureus, our worked example", "accession:P07944"),
+    ("How do antibiotics stop bacteria?", "shield",
+     "Opens PBP2a, the wall-building target that makes MRSA resistant", "accession:P07944"),
+    ("How does PCR copy DNA?", "dna",
+     "Opens Taq DNA polymerase, the heat-stable enzyme behind PCR", "accession:P19821"),
+    ("How does CRISPR work?", "scissors",
+     "Opens Cas9, a bacterial defence protein turned gene-editing tool", "accession:Q99ZW2"),
+    ("How can microbes use sunlight?", "sun",
+     "Opens bacteriorhodopsin, a light-driven pump from an archaeon", "accession:P02945"),
+    ("How does a bacterium divide?", "cell",
+     "Opens FtsZ, which forms the ring that pinches the cell in two", "accession:P0A9A6"),
+    ("Why does one gene name mean two proteins?", "search",
+     "Searches mecA, where unrelated proteins share the name", "mecA"),
 ]
 
 
@@ -402,13 +411,14 @@ def page_home() -> None:
         return
 
     # Platform highlights. Every number is counted from the data, not written by hand.
-    entries = library.all_entries()
-    ui.html(ui.stat_strip([(len(DATABASES), "scientific databases"),
-                           (len(entries), "featured protein reports"),
-                           ("Free", "public access")]))
-    st.caption("No account, sign-up or subscription is required, and nothing is charged to read a report.")
+    ui.markup(ui.stat_strip([(len(DATABASES), "scientific databases"),
+                             (len(library.all_entries()), "featured proteins"),
+                             (library.species_count(), "featured organisms")],
+                            note="Open access · No account required"))
 
     st.markdown("### Start with a topic")
+    st.caption("Topics overlap: a protein can belong to more than one, and every protein also "
+               "keeps its place in the technical categories.")
     themes = library.themes()
     cols = st.columns(2)
     for i, theme in enumerate(themes):
@@ -421,11 +431,11 @@ def page_home() -> None:
 
     st.markdown("### Not sure where to start?")
     cols = st.columns(2)
-    for i, (text, why, target) in enumerate(EXAMPLES):
+    for i, (text, icon_name, why, target) in enumerate(EXAMPLES):
         with cols[i % 2].container(border=True):
-            ui.markup(ui.example_head(text, why))
+            ui.markup(ui.example_head(text, why, icon_name))
             if target.startswith("accession:"):
-                st.button("Open the report", key=f"ex_{i}", width="stretch",
+                st.button("View report", key=f"ex_{i}", width="stretch",
                           on_click=open_report, args=(target.split(":", 1)[1], "the home page"))
             else:
                 st.button("Run this search", key=f"ex_{i}", width="stretch",
@@ -434,6 +444,7 @@ def page_home() -> None:
     ui.markup(ui.how_it_works())
     st.caption("Browse every featured protein, including all technical categories, "
                "on the Featured library page.")
+    ui.markup(ui.about_project())
 
 
 def run_search(query: str, organism: str) -> None:
@@ -463,7 +474,7 @@ def run_search(query: str, organism: str) -> None:
             cols = st.columns([5, 1], vertical_alignment="center")
             with cols[0]:
                 ui.html(ui.match_card(c, featured=c["origin"] == search_rules.FEATURED))
-            cols[1].button("Open", key=f"hit_{i}_{c['accession']}", width="stretch", type="primary",
+            cols[1].button("View report", key=f"hit_{i}_{c['accession']}", width="stretch", type="primary",
                            on_click=open_report, args=(c["accession"], "search results"))
 
 
@@ -502,11 +513,23 @@ def page_library() -> None:
         shown = [e for e in entries if e["category"] == name]
         st.caption(f"{len(shown)} protein{'s' if len(shown) != 1 else ''} in this category.")
 
+    filter_text = st.text_input("Filter this list", placeholder="e.g. KPC, gyrase, Klebsiella, P07944",
+                                key="library_filter",
+                                help="Filters the proteins shown above by name, gene, organism or "
+                                     "accession. It does not search UniProt; use the home page for that.")
+    if filter_text.strip():
+        shown = search_rules.filter_entries(shown, filter_text)
+        if not shown:
+            st.info(f"No featured protein here matches “{filter_text.strip()}”. "
+                    "Try another word, or search UniProt from the home page.")
+        else:
+            st.caption(f"{len(shown)} match{'es' if len(shown) != 1 else ''} in this list.")
+
     for e in shown:
         cols = st.columns([5, 1], vertical_alignment="center")
         with cols[0]:
             ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
-        cols[1].button("Open", key=f"open_{e['accession']}", width="stretch", type="primary",
+        cols[1].button("View report", key=f"open_{e['accession']}", width="stretch", type="primary",
                        on_click=open_report,
                        args=(e["accession"], "the library",
                              f"Why featured (curator note): {e['why']}"))
@@ -587,6 +610,6 @@ with st.sidebar:
     ui.markup(ui.sidebar_brand())
     page = st.radio("Navigation", PAGES, key="nav", label_visibility="collapsed",
                     on_change=close_report)
-    st.caption("Free and independent. No account needed.\n\n" + DISCLAIMER)
+    st.caption(DISCLAIMER)
 
 {"Home": page_home, "Featured library": page_library, "Methods & data sources": page_methods}[page]()

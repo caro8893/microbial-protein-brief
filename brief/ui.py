@@ -74,6 +74,13 @@ a {{ color: var(--mpb-teal); }}
 .mpb-highlight .value {{ font-size: 1.7rem; font-weight: 700; color: var(--mpb-teal); line-height: 1.1; }}
 .mpb-highlight .label {{ font-size: .9rem; color: #4a5866; margin-top: .25rem; }}
 
+.mpb-access {{ display: flex; align-items: center; justify-content: center; gap: .4rem;
+  margin: .1rem 0 .3rem; font-size: .88rem; color: #5a6670; }}
+.mpb-about {{ background: white; border: 1px solid #e3e8ea; border-radius: 12px;
+  padding: 1rem 1.2rem .9rem; margin: .4rem 0 .2rem; }}
+.mpb-about h3 {{ margin: 0 0 .4rem !important; }}
+.mpb-about p {{ margin: 0 0 .5rem; font-size: .95rem; color: #3b4a59; }}
+.mpb-about p:last-child {{ margin-bottom: 0; }}
 .mpb-theme {{ min-height: 6rem; }}
 .mpb-theme h4 {{ margin: .45rem 0 .2rem; font-size: 1.05rem; color: var(--mpb-navy); }}
 .mpb-theme p {{ margin: 0; font-size: .92rem; color: #4a5866; }}
@@ -170,11 +177,19 @@ a {{ color: var(--mpb-teal); }}
 }}
 
 @media (max-width: 760px) {{
+  /* A phone sees a shorter hero and three metrics side by side, still readable. */
   .mpb-hero-art {{ display: none; }}
-  .st-key-mpb_hero {{ padding: 1.4rem 1.1rem 1rem; }}
-  .mpb-hero h1 {{ font-size: 1.7rem; }}
-  .mpb-hero .mpb-hero-lead {{ font-size: 1.08rem; }}
-  .mpb-highlight {{ padding: .8rem .6rem; }}
+  .st-key-mpb_hero {{ padding: 1.1rem .9rem .8rem; }}
+  .mpb-hero {{ margin-bottom: .7rem; }}
+  .mpb-hero h1 {{ font-size: 1.55rem; margin-bottom: .2rem; }}
+  .mpb-hero .mpb-hero-lead {{ font-size: 1.02rem; margin-bottom: .35rem; }}
+  .mpb-hero p {{ font-size: .95rem; line-height: 1.5; }}
+  .mpb-hero-tags .mpb-tag {{ font-size: .72rem; padding: .12rem .55rem; }}
+  .mpb-highlights {{ gap: .4rem; }}
+  .mpb-highlight {{ flex: 1 1 0; min-width: 0; padding: .55rem .35rem; border-radius: 10px; }}
+  .mpb-highlight .value {{ font-size: 1.25rem; }}
+  .mpb-highlight .label {{ font-size: .72rem; line-height: 1.25; }}
+  .mpb-theme {{ min-height: 0; }}
 }}
 
 @media (max-width: 640px) {{
@@ -222,6 +237,17 @@ ICONS = {   # original decorative line icons, drawn for this project (no third-p
     "search": '<circle cx="11" cy="11" r="6.4"/><path d="M15.8 15.8L21 21"/>',
     "book": '<path d="M4 5.2c2.7-.9 5.3-.9 8 0v13.6c-2.7-.9-5.3-.9-8 0V5.2z"/>'
             '<path d="M12 5.2c2.7-.9 5.3-.9 8 0v13.6c-2.7-.9-5.3-.9-8 0"/>',
+    "dna": '<path d="M8 3.5c0 5 8 5 8 10s-8 5-8 10" transform="translate(0,-.5)"/>'
+           '<path d="M16 3.5c0 5-8 5-8 10s8 5 8 10" transform="translate(0,-.5)"/>'
+           '<path d="M9.2 7.5h5.6M8.3 11h7.4M8.3 14h7.4M9.2 17.5h5.6"/>',
+    "scissors": '<circle cx="6.5" cy="6.5" r="2.4"/><circle cx="6.5" cy="17.5" r="2.4"/>'
+                '<path d="M8.6 8.2L19 19M8.6 15.8L19 5"/>',
+    "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2'
+           'M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/>',
+    "cell": '<circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="3"/>'
+            '<path d="M12 3.6v5.4M12 15v5.4"/>',
+    "globe": '<circle cx="12" cy="12" r="8.4"/><path d="M3.6 12h16.8"/>'
+             '<path d="M12 3.6c2.6 2.6 2.6 14.2 0 16.8-2.6-2.6-2.6-14.2 0-16.8z"/>',
     "microscope": '<path d="M9.5 4.2l4 2.3-3 5.2-4-2.3z"/><path d="M7.6 11.1l3.4 2"/>'
                   '<path d="M8.6 20.3a6 6 0 004.2-9.6"/><path d="M5.5 20.3h13"/>'
                   '<path d="M12.5 16.8h4"/>',
@@ -265,7 +291,7 @@ def hero() -> str:
         + _hero_illustration()
         + '<div class="mpb-hero-text">'
         "<h1>Microbial Protein Brief</h1>"
-        '<p class="mpb-hero-lead">Discover the science behind microbial proteins.</p>'
+        '<p class="mpb-hero-lead">Discover the proteins behind microbial life.</p>'
         "<p>Explore protein function, molecular structure and biological significance through five "
         "scientific databases, brought together in one accessible report.</p>"
         "</div></section>"
@@ -277,12 +303,13 @@ def hero_tags(names) -> str:
     return f'<div class="mpb-hero-tags">{tags}</div>'
 
 
-def stat_strip(stats) -> str:
+def stat_strip(stats, note: str = "") -> str:
     """The three platform highlights under the hero. Each value is counted from the data."""
     cards = "".join(
         f'<div class="mpb-highlight"><div class="value">{esc(value)}</div>'
         f'<div class="label">{esc(label)}</div></div>' for value, label in stats)
-    return f'<div class="mpb-highlights">{cards}</div>'
+    line = (f'<p class="mpb-access">{icon("globe", 16)}<span>{esc(note)}</span></p>' if note else "")
+    return f'<div class="mpb-highlights">{cards}</div>{line}'
 
 
 def theme_head(theme: dict) -> str:
@@ -290,10 +317,29 @@ def theme_head(theme: dict) -> str:
             f'<h4>{esc(theme["name"])}</h4><p>{esc(theme["blurb"])}</p></div>')
 
 
-def example_head(text: str, why: str) -> str:
-    return (f'<div class="mpb-example">{icon("search", 18)}'
+def example_head(text: str, why: str, icon_name: str = "search") -> str:
+    return (f'<div class="mpb-example">{icon(icon_name, 18)}'
             f'<span class="mpb-row-title">{esc(text)}</span>'
             f'<span class="mpb-row-sub">{esc(why)}</span></div>')
+
+
+def about_project() -> str:
+    """A short, plain explanation of why this site exists. No scientific claims here."""
+    return (
+        '<section class="mpb-about" aria-label="About the project">'
+        "<h3>About the project</h3>"
+        "<p>What is known about a single microbial protein is spread across separate databases. "
+        "Its sequence and curated notes sit in UniProt, its families and domains in InterPro, its "
+        "measured structures in the PDB, a predicted structure in AlphaFold DB and its functional "
+        "associations in STRING. Each one is excellent, each has its own vocabulary, and a learner "
+        "meeting the subject for the first time rarely knows which to open, or how far to trust what "
+        "it says.</p>"
+        "<p>Microbial Protein Brief gathers those five records into one readable report, written for "
+        "people who are learning. Every statement keeps its source link, an evidence label saying how "
+        "it was produced, and the date it was retrieved, and anything missing is shown as a gap rather "
+        "than filled in. It is a teaching project, not a clinical or diagnostic tool.</p>"
+        "</section>"
+    )
 
 
 def how_it_works() -> str:
