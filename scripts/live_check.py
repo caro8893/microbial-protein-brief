@@ -69,13 +69,17 @@ at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
 at.text_input[0].input("Q93IC2")
 submit = [b for b in at.button if b.label in ("Search",)]
 (submit[0].click() if submit else at).run()
-build = [b for b in at.button if b.label.startswith(("Build report", "Make the report"))]
-check(bool(build), "the protein picker offered Q93IC2")
-if build:
-    build[0].click().run()
+open_buttons = [b for b in at.button if b.label == "Open"]
+check(bool(open_buttons), "the search results offered an Open button for Q93IC2")
+if open_buttons:
+    open_buttons[0].click().run()
 check(not at.exception, f"page ran without errors {at.exception or ''}")
-text = " ".join([m.value for m in at.markdown] + [h.proto.body for h in at.get("html")])
+text = " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
+                + [h.proto.body for h in at.get("html")])
 check("Q93IC2" in text and "PDB" in text, "report shown with PDB facts")
+check("Quick answer" in text and "What is this organism?" in text, "quick answer shown on the report")
+check(any(b.label.startswith("\u2190 Back") for b in at.button), "the open report offers a way back")
+check(not any(b.label == "Open" for b in at.button), "the result list is replaced by the report")
 if at.tabs:
     print("     tabs:", [t.label for t in at.tabs])
 
