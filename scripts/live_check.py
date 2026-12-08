@@ -75,8 +75,8 @@ check(all(n in home for n in ("Cellular Machinery", "Protein Structure")),
 at.text_input[0].input("Q93IC2")
 submit = [b for b in at.button if b.label in ("Search",)]
 (submit[0].click() if submit else at).run()
-open_buttons = [b for b in at.button if b.label == "Open"]
-check(bool(open_buttons), "the search results offered an Open button for Q93IC2")
+open_buttons = [b for b in at.button if b.label == "View report"]
+check(bool(open_buttons), "the search results offered a View report button for Q93IC2")
 if open_buttons:
     open_buttons[0].click().run()
 check(not at.exception, f"page ran without errors {at.exception or ''}")
@@ -87,7 +87,8 @@ check("At a glance" in text and "The organism" in text and "Key concepts" in tex
       "the plain-language overview is shown on the report")
 check("Explore with AI" in text, "the Explore with AI tab is offered")
 check(any(b.label.startswith("\u2190 Back") for b in at.button), "the open report offers a way back")
-check(not any(b.label == "Open" for b in at.button), "the result list is replaced by the report")
+check(not any(b.label == "View report" for b in at.button),
+      "the result list is replaced by the report")
 if at.tabs:
     print("     tabs:", [t.label for t in at.tabs])
 
