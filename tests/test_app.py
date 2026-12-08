@@ -43,8 +43,8 @@ def search_and_build(at, query="Q93IC2", organism=""):
     at.text_input[0].input(query)
     at.text_input[1].input(organism)
     at.button[0].click().run()          # the Search button
-    build = [b for b in at.button if b.label.startswith("Build report")][0]
-    build.click().run()
+    open_button = [b for b in at.button if b.label == "Open"][0]
+    open_button.click().run()
     return at
 
 
@@ -59,6 +59,27 @@ def test_search_builds_a_tabbed_report(monkeypatch):
     assert "Hand-checked source" in text and "retrieved" in text
     assert "Not available" in text and "STRING" in text
     assert "Sequence length" in text and "InterPro domains" in text
+
+
+def test_open_replaces_the_list_with_the_report_and_offers_a_way_back(monkeypatch):
+    """Caro's point: a reader must see that their click opened something."""
+    at, _ = setup(monkeypatch)
+    search_and_build(at)
+    back = [b for b in at.button if b.label.startswith("← Back")]
+    assert back, "the open report must offer a way back"
+    assert not any(b.label == "Open" for b in at.button), "the list should be gone while a report is open"
+    back[0].click().run()
+    assert not at.exception, at.exception
+    assert any(b.label == "Open" for b in at.button), "going back should show the list again"
+
+
+def test_report_opens_with_a_quick_answer_in_plain_words(monkeypatch):
+    at, _ = setup(monkeypatch)
+    search_and_build(at)
+    text = page_text(at)
+    for question in ["Quick answer", "What is this protein?", "What is this organism?",
+                     "What does it do?", "Why does it matter?", "Do we know its 3D shape?"]:
+        assert question in text, question
 
 
 def test_session_limit_stops_new_lookups(monkeypatch):

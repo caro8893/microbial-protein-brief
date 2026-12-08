@@ -94,23 +94,35 @@ def run_page(monkeypatch, query, organism=""):
     return at
 
 
+def result_cards(at) -> list[str]:
+    """The search result cards, in the order the reader sees them."""
+    return [h.proto.body for h in at.get("html")
+            if "mpb-row-title" in h.proto.body and not h.proto.body.startswith("<style>")]
+
+
+def page_text(at) -> str:
+    return " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
+                    + [h.proto.body for h in at.get("html")])
+
+
 def test_page_labels_featured_results_and_explains_them(monkeypatch):
     at = run_page(monkeypatch, "mecA")
-    options = at.radio[0].options
-    assert options[0].startswith("Featured · ") and "Q93IC2" in options[0]
-    assert any(o.startswith("UniProt · ") and "P37958" in o for o in options)
-    assert any("featured result" in i.value and "does not make a protein the right" in i.value for i in at.info)
+    cards = result_cards(at)
+    assert "Q93IC2" in cards[0] and "Featured in this library" in cards[0]
+    assert any("P37958" in c and "Featured in this library" not in c for c in cards)
+    assert "not a judgement that they are the right match" in page_text(at)
+    assert len([b for b in at.button if b.label == "Open"]) == len(cards)
 
 
 def test_page_exact_accession_wins_over_featured_ranking(monkeypatch):
     at = run_page(monkeypatch, "P37958")
-    options = at.radio[0].options
-    assert len(options) == 1 and "P37958" in options[0] and "Adapter protein MecA 1" in options[0]
-    assert not any("featured result" in i.value for i in at.info)
+    cards = result_cards(at)
+    assert len(cards) == 1 and "P37958" in cards[0] and "Adapter protein MecA 1" in cards[0]
+    assert "Featured in this library" not in cards[0]
 
 
 def test_page_organism_filter_reaches_both_lists(monkeypatch):
     at = run_page(monkeypatch, "mecA", "Staphylococcus aureus")
-    options = at.radio[0].options
-    assert [o.split(" · ")[0] for o in options] == ["Featured", "Featured", "UniProt", "UniProt"]
-    assert all("aureus" in o for o in options)
+    cards = result_cards(at)
+    assert [("Featured in this library" in c) for c in cards] == [True, True, False, False]
+    assert all("aureus" in c for c in cards)

@@ -23,6 +23,8 @@ class Trust(str, Enum):
     HAND_CHECKED = "Hand-checked source"     # e.g. CDC / WHO facts we verified ourselves
     COMPUTER_INFERRED = "Computer-inferred"  # e.g. an unreviewed UniProt entry, domain scans
     AI_PREDICTED = "AI-predicted"            # e.g. an AlphaFold structure
+    CURATED_DRAFT = "Project draft"          # plain-language text written for this project,
+                                             # from the sources shown, not yet curator-checked
     TEXT_MINED = "Mixed evidence"        # e.g. STRING links partly from reading papers
 
 

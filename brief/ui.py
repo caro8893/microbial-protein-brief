@@ -27,6 +27,7 @@ OFF_WHITE = "#f8f7f3"
 TRUST_COLOURS = {  # dark enough for white text (contrast ratio at least 4.5:1)
     Trust.LAB_MEASURED: "#1b6e3a", Trust.EXPERT_REVIEWED: "#1f4f99", Trust.HAND_CHECKED: "#5b3a9e",
     Trust.COMPUTER_INFERRED: "#8a5300", Trust.AI_PREDICTED: "#a83226", Trust.TEXT_MINED: "#5a6670",
+    Trust.CURATED_DRAFT: "#6b5330",
 }
 BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13", "very low": "#ff7d45"}
 
@@ -71,6 +72,19 @@ a {{ color: var(--mpb-teal); }}
   margin-bottom: .5rem; font-size: .9rem; color: #4a4536; }}
 .mpb-note {{ background: #e6f0ef; border-left: 4px solid var(--mpb-teal); border-radius: 8px;
   padding: .6rem .9rem; margin: .4rem 0 .8rem; color: #1a2433; }}
+
+.mpb-qa {{ background: white; border: 1px solid #dde3e6; border-top: 3px solid var(--mpb-teal);
+  border-radius: 12px; padding: 1rem 1.1rem .6rem; margin: .4rem 0 1rem; }}
+.mpb-qa h3 {{ margin: 0 0 .6rem !important; }}
+.mpb-qa-row {{ border-top: 1px solid #eef1f3; padding: .6rem 0; }}
+.mpb-qa-row:first-of-type {{ border-top: none; padding-top: 0; }}
+.mpb-qa-row h4 {{ margin: 0 0 .2rem; font-size: .92rem; color: var(--mpb-teal);
+  text-transform: uppercase; letter-spacing: .04em; }}
+.mpb-qa .qa-answer {{ margin: 0 0 .35rem; color: #1a2433; font-size: 1.02rem; line-height: 1.6; }}
+.mpb-qa .qa-none {{ color: #5a6670; font-size: .95rem; }}
+.mpb-qa .meta {{ font-size: .8rem; color: #5a6670; display: flex; flex-wrap: wrap;
+  gap: .3rem .6rem; align-items: center; }}
+.mpb-qa .fid {{ font-weight: 600; color: var(--mpb-navy); }}
 
 .mpb-badge {{ color: white; border-radius: 4px; padding: .05rem .45rem; font-size: .72rem; font-weight: 600;
   white-space: nowrap; }}
@@ -141,6 +155,46 @@ def library_row(entry: dict, ready: bool) -> str:
             f'<br>{pills}<span class="mpb-row-sub">{esc(entry["why"])}</span></div>')
 
 
+def match_card(candidate: dict, featured: bool) -> str:
+    """One search result, written so a beginner can tell the matches apart."""
+    tag = ('<span class="mpb-pill">Featured in this library</span>' if featured else "")
+    review = ("Reviewed entry (checked by UniProt curators)" if candidate.get("reviewed")
+              else "Unreviewed entry (annotated automatically)")
+    length = f'{candidate["length"]} amino acids' if candidate.get("length") else "length unknown"
+    gene = f'gene <i>{esc(candidate["gene"])}</i>' if candidate.get("gene") else "no gene name"
+    return (f'<div><span class="mpb-row-title">{esc(candidate["name"])}</span> {tag}'
+            f'<br><span class="mpb-row-sub">From <i>{esc(candidate["organism"])}</i> · {gene} · '
+            f'{esc(length)}</span>'
+            f'<br><span class="mpb-row-sub">UniProt {esc(candidate["accession"])} · {esc(review)}</span></div>')
+
+
+def summary_provenance(sheet: FactSheet) -> str:
+    """Where this page's plain-language summaries came from, for the Sources tab."""
+    from . import overview            # imported here to keep this module import-light
+
+    rows = []
+    for line in overview.quick_answer(sheet) + overview.function_explainer(sheet):
+        if line.missing or not line.note:
+            continue
+        links = " · ".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a>'
+                           for s in line.sources if s.get("url"))
+        rows.append(f'<div class="mpb-fact"><p class="text"><b>{esc(line.question)}</b> '
+                    f"{esc(line.note)}</p>"
+                    f'<div class="meta">{trust_badge(line.trust)}{links}'
+                    f"<span>{esc(line.retrieved)}</span></div></div>")
+    drafted = [r for r in overview.domain_table(sheet) if r["plain"]]
+    if drafted:
+        verified = sum(1 for r in drafted if r["plain_status"] == "verified")
+        rows.append(f'<div class="mpb-fact"><p class="text"><b>Domain explanations</b> '
+                    f"{len(drafted)} domain sentence(s) on this page were written for this project "
+                    f"from the InterPro entries linked in the Domains tab; {verified} of them have "
+                    f"been checked by the curator.</p></div>")
+    if not rows:
+        return '<div class="mpb-gap">This report uses no plain-language summaries: every line comes ' \
+               "straight from a database record.</div>"
+    return "".join(rows)
+
+
 def trust_badge(trust: Trust) -> str:
     meaning = esc(TRUST_EXPLAINED[trust.name])
     return (f'<span class="mpb-badge" title="{meaning}" style="background:{TRUST_COLOURS[trust]}">'
@@ -171,6 +225,49 @@ def summary_cards(sheet: FactSheet) -> str:
     cards = "".join(f'<div class="mpb-stat"><div class="label">{label}</div><div class="value">{value}</div>'
                     f'<div class="sub">{sub}</div></div>' for label, value, sub in stats)
     return f'<div class="mpb-grid" role="list" aria-label="Protein summary">{cards}</div>'
+
+
+def quick_answer(lines) -> str:
+    """The plain-language box at the top of a report: one question and answer per row.
+
+    Each row shows its evidence label and source links, and a row with nothing found says
+    so plainly, so the box can never look more certain than the material behind it.
+    """
+    rows = []
+    for line in lines:
+        if line.missing:
+            body = (f'<p class="qa-answer qa-none">{esc(line.text)}</p>'
+                    '<div class="meta"><span class="mpb-badge" style="background:#5a6670">'
+                    "Not available</span></div>")
+        else:
+            links = " · ".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">'
+                               f'{esc(s["name"])}</a>' for s in line.sources if s.get("url"))
+            ids = f'<span class="fid">{esc(" ".join(line.fact_ids))}</span>' if line.fact_ids else ""
+            date = f"<span>retrieved {esc(line.retrieved)}</span>" if line.retrieved else ""
+            note = f'<span title="{esc(line.note)}">ⓘ</span>' if line.note else ""
+            body = (f'<p class="qa-answer">{esc(line.text)}</p>'
+                    f'<div class="meta">{trust_badge(line.trust)}{ids}{links}{date}{note}</div>')
+        rows.append(f'<div class="mpb-qa-row"><h4>{esc(line.question)}</h4>{body}</div>')
+    return ('<section class="mpb-qa" aria-label="Quick answer"><h3>Quick answer</h3>'
+            + "".join(rows) + "</section>")
+
+
+def domain_summary_row(row: dict) -> str:
+    """One row of the domains table: position, plain-language role and the InterPro link."""
+    if row["plain"]:
+        plain = esc(row["plain"])
+        tag = ("" if row["plain_status"] == "verified"
+               else '<span class="mpb-pill" title="Written for this project, not yet checked '
+                    'by the curator">project draft</span>')
+    else:
+        plain = ("<i>No plain-language summary written yet. InterPro's own description is below.</i>")
+        tag = ""
+    return (f'<div class="mpb-fact"><p class="text"><b>{esc(row["name"])}</b> '
+            f'<span class="mpb-row-sub">· amino acids {row["start"]}–{row["end"]} '
+            f'({row["length"]} aa)</span></p>'
+            f'<p class="text">{plain} {tag}</p>'
+            f'<div class="meta"><a href="{esc(row["url"])}" target="_blank" rel="noopener">'
+            f'{esc(row["ipr"])} on InterPro</a></div></div>')
 
 
 def note_box(text: str) -> str:

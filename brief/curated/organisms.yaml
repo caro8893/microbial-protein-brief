@@ -1,0 +1,273 @@
+# Plain-language organism summaries, indexed by NCBI taxonomy ID.
+#
+# Drafted by Claude during development (no AI runs in the app). Each summary only
+# restates what its listed sources say. A summary stays "draft" until Caro checks it
+# against the sources and sets status: verified and checked_on: <date>.
+#
+# taxon_ids: the species ID plus the strain IDs UniProt uses for featured proteins.
+# names: organism names as UniProt writes them, used only when the taxon ID is unknown.
+
+- name: Klebsiella pneumoniae
+  taxon_ids: [573]
+  names: [Klebsiella pneumoniae]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Klebsiella pneumoniae is a Gram-negative bacterium normally found in human stool. In
+    healthcare settings it can cause pneumonia, bloodstream and wound infections and
+    meningitis, mostly in patients with devices such as ventilators or IV catheters; healthy
+    people rarely get these infections. It is becoming increasingly resistant to
+    antibiotics, including carbapenems.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/klebsiella/about/index.html"}
+    - {name: NCBI Taxonomy 573, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573"}
+
+- name: Acinetobacter baumannii
+  taxon_ids: [470]
+  names: [Acinetobacter baumannii]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Acinetobacter bacteria are common in the environment, such as soil and water.
+    Acinetobacter baumannii can cause blood, urinary tract, lung and wound infections, which
+    rarely occur outside healthcare settings. Many strains resist several antibiotics, and
+    the WHO lists carbapenem-resistant A. baumannii as a critical-priority pathogen.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/acinetobacter/about/index.html"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Pseudomonas aeruginosa
+  taxon_ids: [287, 208964]
+  names: [Pseudomonas aeruginosa]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Pseudomonas aeruginosa is a bacterium commonly found in soil and water. It can cause
+    blood, lung, urinary tract and post-surgical infections, with hospital patients at
+    highest risk. Some strains resist nearly all antibiotics, including carbapenems, and the
+    WHO lists carbapenem-resistant P. aeruginosa as a high-priority pathogen.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/pseudomonas-aeruginosa/about/index.html"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Serratia marcescens
+  taxon_ids: [615]
+  names: [Serratia marcescens]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Serratia marcescens is a Gram-negative bacterium in the same order (Enterobacterales) as
+    E. coli and Klebsiella. It has been linked to outbreaks in healthcare settings, including
+    outbreaks of strains that make carbapenem-destroying enzymes.
+  sources:
+    - {name: "CDC Emerging Infectious Diseases (2020)", url: "https://wwwnc.cdc.gov/eid/article/26/11/20-2203_article"}
+    - {name: "CDC Stacks: KPC-3-producing S. marcescens outbreak, Florida", url: "https://stacks.cdc.gov/view/cdc/96915"}
+    - {name: NCBI Taxonomy 615, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=615"}
+
+- name: Escherichia coli
+  taxon_ids: [562, 83333]
+  names: [Escherichia coli]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Escherichia coli is a bacterium that lives in the intestines; most kinds are harmless
+    and part of a healthy gut, but some cause diarrhoea and other illness. The laboratory
+    strain K-12, first isolated in 1922, became the "workhorse" of molecular biology, so many
+    basic facts about how bacterial proteins work were first learned in E. coli.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/ecoli/about/kinds-of-ecoli.html"}
+    - {name: "Hayes et al. (Lab K-12 strains), Microbial Genomics 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9997739/"}
+
+- name: Staphylococcus aureus
+  taxon_ids: [1280, 93061]
+  names: [Staphylococcus aureus]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Staphylococcus aureus (staph) lives on the skin and in the nose of about one in three
+    people, usually without harm, but it can cause skin, bloodstream, lung, heart-valve and
+    bone infections. MRSA is staph that resists several antibiotics, and the WHO lists
+    methicillin-resistant S. aureus as a high-priority pathogen.
+  sources:
+    - {name: CDC (MRSA), url: "https://www.cdc.gov/mrsa/about/"}
+    - {name: CDC (staph), url: "https://www.cdc.gov/staphylococcus-aureus/about"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Neisseria gonorrhoeae
+  taxon_ids: [485]
+  names: [Neisseria gonorrhoeae]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Neisseria gonorrhoeae is the bacterium that causes the sexually transmitted infection
+    gonorrhoea, which can lead to pelvic inflammatory disease, ectopic pregnancy and
+    infertility. It has developed resistance to nearly all antibiotics used to treat it, and
+    the WHO lists resistant N. gonorrhoeae as a high-priority pathogen.
+  sources:
+    - {name: CDC AR & Patient Safety Portal, url: "https://arpsp.cdc.gov/artr/gonorrhea"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Streptococcus pneumoniae
+  taxon_ids: [1313, 170187]
+  names: [Streptococcus pneumoniae]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Streptococcus pneumoniae (pneumococcus) causes pneumococcal disease, including
+    pneumonia, meningitis, bloodstream infections, and ear and sinus infections. Vaccination
+    is the best way to prevent it. The WHO lists macrolide-resistant S. pneumoniae as a
+    medium-priority pathogen.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/pneumococcal/about/index.html"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Enterococcus faecium
+  taxon_ids: [1352]
+  names: [Enterococcus faecium]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Enterococci are bacteria normally found in the human intestines and in the environment.
+    Vancomycin-resistant enterococci (VRE) mostly cause infections in hospitals, especially
+    in patients with weakened immune systems or long antibiotic courses. The WHO lists
+    vancomycin-resistant E. faecium as a high-priority pathogen.
+  sources:
+    - {name: CDC (VRE), url: "https://www.cdc.gov/vre/about/index.html"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Enterococcus faecalis
+  taxon_ids: [1351, 226185]
+  names: [Enterococcus faecalis]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Enterococci are bacteria normally found in the human intestines and in the environment.
+    Vancomycin-resistant enterococci (VRE) mostly cause infections in hospitals, especially
+    in patients with weakened immune systems or long antibiotic courses.
+  sources:
+    - {name: CDC (VRE), url: "https://www.cdc.gov/vre/about/index.html"}
+    - {name: NCBI Taxonomy 1351, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"}
+
+- name: Mycobacterium tuberculosis
+  taxon_ids: [1773, 83332]
+  names: [Mycobacterium tuberculosis]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Mycobacterium tuberculosis is the bacterium that causes tuberculosis (TB). It usually
+    affects the lungs and spreads through the air. It can live in the body without causing
+    illness (inactive TB) or grow and cause active TB disease, which is treated with
+    medicines. The WHO lists rifampicin-resistant M. tuberculosis as a critical-priority
+    pathogen.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/tb/about/index.html"}
+    - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+- name: Candida albicans
+  taxon_ids: [5476, 237561]
+  names: [Candida albicans]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Candida is a fungal yeast that everyone carries on the skin and in places such as the
+    mouth, throat and vagina. It can cause thrush, vaginal yeast infections and, more
+    seriously, invasive candidiasis.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/candidiasis/about/index.html"}
+    - {name: WHO Fungal Priority Pathogens List 2022, url: "https://www.who.int/news/item/25-10-2022-who-releases-first-ever-list-of-health-threatening-fungi"}
+
+- name: Salmonella enterica serovar Typhimurium
+  taxon_ids: [90371, 99287]
+  names: [Salmonella typhimurium]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Salmonella are bacteria that cause the illness salmonellosis, mostly through
+    contaminated food or water or contact with animals; the CDC estimates about 1.35 million
+    US infections a year. Serovar Typhimurium is a leading cause of human gastroenteritis,
+    and its strain LT2 is the main laboratory strain for Salmonella research.
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/salmonella/about/index.html"}
+    - {name: "McClelland et al., Nature 2001", url: "https://www.nature.com/articles/35101614"}
+
+- name: Streptococcus pyogenes
+  taxon_ids: [1314, 301447]
+  names: [Streptococcus pyogenes]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Streptococcus pyogenes is group A strep, a bacterium that often lives in the nose and
+    throat. It causes infections from minor (strep throat, impetigo, scarlet fever) to
+    serious (cellulitis, necrotizing fasciitis, toxic shock syndrome).
+  sources:
+    - {name: CDC, url: "https://www.cdc.gov/group-a-strep/about/index.html"}
+    - {name: NCBI Taxonomy 1314, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1314"}
+
+- name: Thermus aquaticus
+  taxon_ids: [271]
+  names: [Thermus aquaticus]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Thermus aquaticus is a heat-loving bacterium that Thomas Brock discovered in Yellowstone's
+    hot springs during fieldwork from 1965 to 1971. Its heat-resistant DNA polymerase (Taq)
+    made it possible to copy genes quickly and cheaply by PCR.
+  sources:
+    - {name: US National Park Service, url: "https://www.nps.gov/articles/thermophile-yell.htm"}
+    - {name: NCBI Taxonomy 271, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=271"}
+
+- name: Azotobacter vinelandii
+  taxon_ids: [354]
+  names: [Azotobacter vinelandii]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Azotobacter vinelandii is a free-living soil bacterium that needs oxygen yet fixes
+    nitrogen gas into ammonia. It has long been the model organism for studying how
+    nitrogenase, the nitrogen-fixing enzyme, works.
+  sources:
+    - {name: "Setubal et al., Journal of Bacteriology 2009", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2704721"}
+    - {name: NCBI Taxonomy 354, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=354"}
+
+- name: Halobacterium salinarum
+  taxon_ids: [2242, 64091]
+  names: [Halobacterium salinarum]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Halobacterium salinarum is an archaeon (not a bacterium) that lives in extremely salty
+    water. It can use light as its only energy source thanks to the protein
+    bacteriorhodopsin, and it is a model organism for salt-loving archaea.
+  sources:
+    - {name: Max Planck Institute of Biochemistry, url: "https://www.biochem.mpg.de/6522059/Org_Hasal"}
+    - {name: NCBI Taxonomy 2242, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2242"}
+
+- name: Streptomyces avidinii
+  taxon_ids: [1895]
+  names: [Streptomyces avidinii]
+  status: draft
+  drafted_on: 2026-12-08
+  checked_on:
+  summary: >-
+    Streptomyces avidinii is a soil bacterium. Its type strain produces streptavidin, a
+    protein first described as an antibiotic complex.
+  sources:
+    - {name: DSMZ culture collection (DSM 40526), url: "https://www.dsmz.de/de/kataloge/catalogue/culture/DSM-40526.html"}
+    - {name: NCBI Taxonomy 1895, url: "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1895"}

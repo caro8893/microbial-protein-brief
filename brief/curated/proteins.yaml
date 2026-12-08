@@ -1,0 +1,661 @@
+# Plain-language summaries of featured proteins, indexed by UniProt accession.
+#
+# Drafted by Claude during development. No AI runs inside the app: these are stored text.
+# Every summary only restates the protein's UniProt entry (cited automatically in the
+# report) plus the extra sources listed here. A summary stays "draft" until Caro has
+# checked it against those sources and set status: verified with a checked_on date.
+#
+#   what_it_does   - one or two sentences for the Overview "quick answer"
+#   how_it_works   - mechanism and cellular role, for the Biological function tab
+#   why_it_matters - why biologists, clinicians or biotech care
+#   sources        - extra sources beyond the UniProt entry (CDC, WHO, papers, InterPro)
+
+status: draft
+drafted_on: 2026-12-08
+checked_on:
+
+proteins:
+  Q9F663:
+    what_it_does: >-
+      KPC-2 is an enzyme that destroys beta-lactam antibiotics, including penicillins,
+      cephalosporins and carbapenems.
+    how_it_works: >-
+      KPC-2 is a class A beta-lactamase. Beta-lactam antibiotics all share a four-membered
+      beta-lactam ring. KPC-2 cuts (hydrolyses) that ring, so the drug is inactivated before
+      it can block the cell-wall building enzymes it was meant to hit.
+    why_it_matters: >-
+      Carbapenems are among the last antibiotics that still work against many resistant
+      infections. The WHO lists carbapenem-resistant Enterobacterales, which include
+      Klebsiella pneumoniae, as critical priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  C7C422:
+    what_it_does: >-
+      NDM-1 is an enzyme that destroys penicillins, cephalosporins and carbapenems. It does
+      not affect colistin or ciprofloxacin.
+    how_it_works: >-
+      NDM-1 is a metallo-beta-lactamase: it uses zinc in its active site to cut the
+      beta-lactam ring these antibiotics share. It works in the periplasm, the space between
+      a Gram-negative bacterium's two membranes, where arriving antibiotics must pass.
+    why_it_matters: >-
+      Bacteria carrying the NDM-1 gene have been found in many countries and in several
+      species, so one gene can spread carbapenem resistance widely. The WHO lists
+      carbapenem-resistant Enterobacterales as critical priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  Q6XEC0:
+    what_it_does: >-
+      OXA-48 is an enzyme that breaks down penicillins such as amoxicillin and, more weakly,
+      cephalosporins and carbapenems.
+    how_it_works: >-
+      OXA-48 is a class D (oxacillinase) beta-lactamase. It cuts the beta-lactam ring of the
+      antibiotic. Its gene is switched on by a promoter inside a mobile insertion sequence
+      (IS1999), which is part of how it spreads.
+    why_it_matters: >-
+      Because its carbapenem-destroying activity is only moderate, OXA-48 producers can be
+      missed in routine testing. The WHO lists carbapenem-resistant Enterobacterales as
+      critical priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  Q9L4P2:
+    what_it_does: >-
+      OXA-23 is an enzyme that destroys penicillins, cephalosporins and carbapenems such as
+      imipenem and meropenem.
+    how_it_works: >-
+      OXA-23 is a class D beta-lactamase that works in the periplasm, cutting the
+      beta-lactam ring of the antibiotic. Its gene is often switched on by promoters in
+      nearby mobile insertion elements such as ISAba1.
+    why_it_matters: >-
+      OXA-23 is a major reason Acinetobacter baumannii resists carbapenems. The WHO lists
+      carbapenem-resistant A. baumannii as critical priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  Q9K2N0:
+    what_it_does: >-
+      VIM-2 is an enzyme that destroys penicillins, cephalosporins and carbapenems.
+    how_it_works: >-
+      VIM-2 is a class B (metallo) beta-lactamase: it uses metal ions in its active site to
+      cut the beta-lactam ring. It works in the periplasm. This UniProt entry is unreviewed,
+      so its description was assigned automatically rather than by a curator.
+    why_it_matters: >-
+      VIM enzymes give Pseudomonas aeruginosa carbapenem resistance. The WHO lists
+      carbapenem-resistant P. aeruginosa as high priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  P52699:
+    what_it_does: >-
+      IMP-1 is an enzyme that destroys penicillins, cephalosporins and carbapenems.
+    how_it_works: >-
+      IMP-1 is a class B (metallo) beta-lactamase in the periplasm. It uses metal ions in its
+      active site to cut the beta-lactam ring that all these antibiotics share.
+    why_it_matters: >-
+      IMP-1 was one of the first metallo-beta-lactamases found on mobile DNA, showing that
+      carbapenem resistance can move between bacteria.
+    sources: []
+
+  Q9L5C7:
+    what_it_does: >-
+      CTX-M-14 is an extended-spectrum beta-lactamase (ESBL): an enzyme that breaks down
+      penicillins and many cephalosporins.
+    how_it_works: >-
+      This unreviewed UniProt entry has no written function. InterPro places the protein in
+      the CTX-M family of class A beta-lactamases, enzymes that cut the beta-lactam ring of
+      the antibiotic.
+    why_it_matters: >-
+      CTX-M enzymes are a common cause of resistance to third-generation cephalosporins. The
+      WHO lists third-generation cephalosporin-resistant Enterobacterales as critical
+      priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+      - {name: InterPro IPR058131, url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR058131/"}
+
+  P62593:
+    what_it_does: >-
+      TEM-1 is a beta-lactamase that breaks down penicillins and some cephalosporins.
+    how_it_works: >-
+      TEM-1 is a class A beta-lactamase. It cuts the beta-lactam bond in the antibiotic,
+      inactivating it. Small sequence changes produced many later variants (TEM-3, TEM-5 and
+      others) that can also break down newer cephalosporins.
+    why_it_matters: >-
+      TEM-type beta-lactamases are the most common beta-lactamases in enterobacteria, and the
+      gene is carried on the classic cloning plasmid pBR322.
+    sources: []
+
+  P0AD64:
+    what_it_does: >-
+      SHV-1 is a beta-lactamase that gives resistance to penicillins and to first- and
+      third-generation cephalosporins.
+    how_it_works: >-
+      SHV-1 is a class A beta-lactamase that cuts the beta-lactam ring of the antibiotic. It
+      does not break down carbapenems. In one clinical strain, making more SHV-1 while making
+      less of an outer-membrane protein increased resistance to ceftazidime.
+    why_it_matters: >-
+      SHV-1 is common in Klebsiella pneumoniae and is the ancestor of many extended-spectrum
+      (ESBL) variants.
+    sources: []
+
+  P00811:
+    what_it_does: >-
+      AmpC is E. coli's own beta-lactamase, which breaks down penicillins and cephalosporins.
+    how_it_works: >-
+      AmpC is a class C beta-lactamase in the periplasm. It cuts the beta-lactam ring of the
+      antibiotic, and beta-lactams themselves can increase how much of it the cell makes.
+    why_it_matters: >-
+      Because the gene sits on the chromosome, bacteria that overproduce AmpC can become
+      resistant to cephalosporins without acquiring any new gene.
+    sources: []
+
+  P07944:
+    what_it_does: >-
+      PBP2a is a replacement cell-wall building enzyme that keeps working when beta-lactam
+      antibiotics have shut down the normal ones. It is why MRSA resists methicillin.
+    how_it_works: >-
+      Bacteria build their cell wall with penicillin-binding proteins (PBPs). Beta-lactams
+      block normal PBPs, but PBP2a binds penicillin and most other beta-lactams only very
+      weakly. With the antibiotic present, MRSA makes large amounts of PBP2a and keeps
+      building its wall. PBP2a is anchored in the cell membrane.
+    why_it_matters: >-
+      The WHO lists methicillin-resistant Staphylococcus aureus as high priority. Labs detect
+      the mecA gene, which encodes PBP2a, to confirm MRSA.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+      - {name: CARD (mecA), url: "https://card.mcmaster.ca/ontology/36911"}
+
+  Q93IC2:
+    what_it_does: >-
+      This unreviewed entry describes PBP2a, the protein encoded by mecA: the replacement
+      cell-wall enzyme behind MRSA's resistance to methicillin.
+    how_it_works: >-
+      This unreviewed UniProt entry has no written function. The reviewed entry for the same
+      protein (P07944) explains that PBP2a binds beta-lactam antibiotics only very weakly, so
+      it keeps building the cell wall when the antibiotic has blocked the normal
+      penicillin-binding proteins.
+    why_it_matters: >-
+      Comparing this entry with P07944 shows what expert review adds. The WHO lists
+      methicillin-resistant S. aureus as high priority.
+    sources:
+      - {name: UniProt P07944, url: "https://www.uniprot.org/uniprotkb/P07944/entry"}
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  P08149:
+    what_it_does: >-
+      PenA (PBP2) is a cell-wall building enzyme of Neisseria gonorrhoeae and a target of
+      penicillins and cephalosporins.
+    how_it_works: >-
+      PenA cross-links the peptidoglycan cell wall at the division septum, where the cell
+      splits in two. Beta-lactam antibiotics block it. It is anchored in the inner membrane.
+    why_it_matters: >-
+      Changes in penA are linked to reduced susceptibility to cephalosporins, the main
+      remaining gonorrhoea treatment. The WHO lists resistant N. gonorrhoeae as high
+      priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+      - {name: CDC AR & Patient Safety Portal, url: "https://arpsp.cdc.gov/artr/gonorrhea"}
+
+  P14677:
+    what_it_does: >-
+      PBP2x is a cell-wall building enzyme of Streptococcus pneumoniae and a target of
+      penicillin.
+    how_it_works: >-
+      PBP2x is a transpeptidase: it links neighbouring strands of the peptidoglycan cell wall
+      together, as part of the machinery that builds the wall between dividing cells.
+      Beta-lactams inactivate it by attaching to an essential serine in its active site.
+    why_it_matters: >-
+      Altered forms of PBP2x are one route to penicillin resistance in S. pneumoniae.
+    sources: []
+
+  P25051:
+    what_it_does: >-
+      VanA rebuilds the end of the cell-wall building block so vancomycin can no longer grip
+      it.
+    how_it_works: >-
+      Vancomycin works by binding the D-Ala-D-Ala end of cell-wall building blocks. VanA is a
+      ligase that joins D-Ala to D-lactate instead, so the blocks end in D-Ala-D-Lac, which
+      vancomycin and teicoplanin cannot bind. Vancomycin itself switches the gene on, through
+      the VanS/VanR sensor system.
+    why_it_matters: >-
+      VanA gives high-level glycopeptide resistance. The WHO lists vancomycin-resistant
+      Enterococcus faecium as high priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  Q06893:
+    what_it_does: >-
+      VanB rebuilds the end of the cell-wall building block so vancomycin can no longer grip
+      it.
+    how_it_works: >-
+      Like VanA, VanB is a ligase that joins D-Ala to D-lactate rather than D-Ala, so the
+      cell-wall building blocks end in D-Ala-D-Lac, which vancomycin cannot bind. Vancomycin
+      switches the gene on.
+    why_it_matters: >-
+      VanB gives vancomycin resistance in enterococci. Name trap: "vanB" also names unrelated
+      vanillate enzymes in other bacteria, so always check the organism.
+    sources: []
+
+  A0A0R6L508:
+    what_it_does: >-
+      MCR-1 changes the bacterial outer membrane so the last-resort antibiotic colistin binds
+      less well.
+    how_it_works: >-
+      MCR-1 is an enzyme in the inner membrane that adds a phosphoethanolamine group to lipid
+      A, a component of the outer membrane. That modification makes the membrane less
+      attractive to polymyxin antibiotics such as colistin.
+    why_it_matters: >-
+      Reported in November 2015, MCR-1 was the first colistin resistance gene found on a
+      plasmid, so it can move between bacteria. Colistin is a last-resort drug for
+      multidrug-resistant Gram-negative infections.
+    sources: []
+
+  P21598:
+    what_it_does: >-
+      Tet(M) protects the ribosome so tetracycline cannot stop protein production.
+    how_it_works: >-
+      Tetracycline blocks the ribosome, the cell's protein-making machine. Tet(M) is a
+      ribosome protection protein, built like the translation factor EF-G; it alters the
+      ribosome without permanently modifying it, and tetracycline loses its effect.
+    why_it_matters: >-
+      The tetM gene travels on the mobile element Tn916, so this resistance spreads between
+      many bacterial species.
+    sources: []
+
+  P20173:
+    what_it_does: >-
+      Erm(B) chemically marks the ribosome so macrolide antibiotics such as erythromycin can
+      no longer bind.
+    how_it_works: >-
+      Erm(B) adds two methyl groups to one adenine (position 2085) of the 23S ribosomal RNA.
+      That lowers the ribosome's affinity for macrolide, lincosamide and streptogramin B
+      antibiotics, which all bind nearby.
+    why_it_matters: >-
+      One modification blocks three antibiotic classes at once, the pattern clinicians call
+      the MLSB phenotype.
+    sources: []
+
+  A5HBL2:
+    what_it_does: >-
+      Cfr chemically marks the ribosome and makes bacteria resistant to several antibiotic
+      classes at once, including linezolid.
+    how_it_works: >-
+      Cfr is a radical SAM enzyme in the cytoplasm. It adds a methyl group to adenine 2503 of
+      the 23S ribosomal RNA, exactly where chloramphenicol, florfenicol, clindamycin and
+      linezolid bind.
+    why_it_matters: >-
+      A single gene protects against several drug classes, including linezolid, which is often
+      used against MRSA.
+    sources: []
+
+  P0C002:
+    what_it_does: >-
+      Sul1 is a drug-insensitive version of the enzyme that sulfonamide antibiotics block.
+    how_it_works: >-
+      Dihydropteroate synthase makes a building block of folate, which bacteria need in order
+      to make DNA. Sulfonamides block the normal enzyme; Sul1 does the same job while
+      resisting sulfamethoxazole, sulfadiazine and sulfisoxazole.
+    why_it_matters: >-
+      The sul1 gene sits on large transmissible plasmids and transposons, so this resistance
+      spreads easily.
+    sources: []
+
+  P31224:
+    what_it_does: >-
+      AcrB is the engine of the AcrAB-TolC pump, which pushes many different antibiotics out
+      of E. coli.
+    how_it_works: >-
+      AcrB sits in the inner membrane and works with AcrA and the outer-membrane channel
+      TolC. It swaps a proton coming into the cell for a drug going out, using the proton
+      gradient as its energy source, and it accepts a very wide range of substances.
+    why_it_matters: >-
+      Pumps like AcrAB-TolC cause multidrug resistance: making more of the pump makes a
+      bacterium less sensitive to many antibiotics at once.
+    sources: []
+
+  P52002:
+    what_it_does: >-
+      MexB is the engine of the MexAB-OprM pump, which pushes many antibiotics out of
+      Pseudomonas aeruginosa.
+    how_it_works: >-
+      MexB sits in the inner membrane and works with MexA and the outer-membrane channel
+      OprM to export antibiotics and other substances, including solvents, out of the cell.
+    why_it_matters: >-
+      This pump is a main contributor to P. aeruginosa's natural multidrug resistance.
+    sources: []
+
+  P32722:
+    what_it_does: >-
+      OprD is a channel (porin) in the outer membrane of Pseudomonas aeruginosa that lets
+      basic amino acids and carbapenem antibiotics into the cell.
+    how_it_works: >-
+      Porins are water-filled channels through the outer membrane. OprD prefers basic amino
+      acids, and carbapenems such as imipenem and meropenem use it to get in.
+    why_it_matters: >-
+      Losing OprD closes a door the drug needs, which is one way P. aeruginosa resists
+      carbapenems. The WHO lists carbapenem-resistant P. aeruginosa as high priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  P0A0J7:
+    what_it_does: >-
+      NorA is a membrane pump in Staphylococcus aureus linked to quinolone resistance.
+    how_it_works: >-
+      NorA belongs to the major facilitator superfamily of transporters. UniProt says it may
+      form a pump that pushes hydrophilic quinolones out of the cell; the entry marks this
+      mechanism as possible rather than proven.
+    why_it_matters: >-
+      Pumping the drug out lowers its concentration inside the cell, which contributes to
+      fluoroquinolone resistance in S. aureus.
+    sources: []
+
+  P0AES4:
+    what_it_does: >-
+      GyrA is one half of DNA gyrase, the enzyme that keeps bacterial DNA wound correctly, and
+      the main target of fluoroquinolone antibiotics.
+    how_it_works: >-
+      DNA gyrase cuts both DNA strands, passes another stretch of DNA through the break and
+      reseals it, using ATP. This adds negative supercoils, which makes the strands easier to
+      separate for copying and reading. Fluoroquinolones trap gyrase while the DNA is cut,
+      which is toxic to the cell.
+    why_it_matters: >-
+      Mutations in gyrA are a common cause of fluoroquinolone resistance. The WHO lists
+      fluoroquinolone-resistant Salmonella and Shigella as high priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  P0AES6:
+    what_it_does: >-
+      GyrB is the ATP-powered half of DNA gyrase, the enzyme that keeps bacterial DNA wound
+      correctly.
+    how_it_works: >-
+      GyrB binds and uses ATP to drive gyrase's cut-pass-reseal cycle, which adds negative
+      supercoils to DNA. It works together with GyrA, and quinolones can trap the cut DNA
+      intermediate the pair creates.
+    why_it_matters: >-
+      Gyrase has no counterpart in human cells, which is what makes it a good antibiotic
+      target.
+    sources: []
+
+  P0AFI2:
+    what_it_does: >-
+      ParC is part of topoisomerase IV, the enzyme that untangles newly copied chromosomes so
+      they can separate into the two daughter cells.
+    how_it_works: >-
+      Topoisomerase IV cuts both DNA strands to unlink interlocked chromosomes after DNA has
+      been copied, and it also relaxes supercoiled DNA.
+    why_it_matters: >-
+      Topoisomerase IV is a second fluoroquinolone target; mutations in parC often add to
+      gyrA mutations in resistant bacteria.
+    sources: []
+
+  P9WGY9:
+    what_it_does: >-
+      RpoB is the beta subunit of RNA polymerase, the machine that copies DNA into RNA in
+      Mycobacterium tuberculosis.
+    how_it_works: >-
+      RNA polymerase reads DNA and builds a matching RNA from the four ribonucleotides. The
+      beta subunit forms much of the active site and the channel the new RNA travels through.
+    why_it_matters: >-
+      RpoB is the target of rifampicin, a key TB drug. The WHO lists rifampicin-resistant
+      M. tuberculosis as critical priority.
+    sources:
+      - {name: WHO Bacterial Priority Pathogens List 2024, url: "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health"}
+
+  P9WIE5:
+    what_it_does: >-
+      KatG is an enzyme that destroys hydrogen peroxide, and it also switches on the TB drug
+      isoniazid.
+    how_it_works: >-
+      KatG has both catalase and peroxidase activity, which protects M. tuberculosis from the
+      toxic oxygen molecules immune cells produce. It also converts the inactive pro-drug
+      isoniazid into an active form, which then blocks the enzyme InhA.
+    why_it_matters: >-
+      Many isoniazid-resistant TB strains carry katG mutations, so the drug is never
+      activated in the first place.
+    sources: []
+
+  P9WGR1:
+    what_it_does: >-
+      InhA is an enzyme in the pathway that builds mycolic acids, the waxy fats of the
+      mycobacterial cell wall.
+    how_it_works: >-
+      InhA is an enoyl-ACP reductase in the FAS-II fatty-acid pathway. It uses NADH to reduce
+      a double bond in the growing fatty-acid chain, an essential step in making the long
+      mycolic acids.
+    why_it_matters: >-
+      InhA is the main target of isoniazid and of the second-line drug ethionamide; mutations
+      at the inhA locus can cause resistance to both.
+    sources: []
+
+  I6XD65:
+    what_it_does: >-
+      PncA is an enzyme that turns the TB drug pyrazinamide into its active form.
+    how_it_works: >-
+      PncA's normal job is converting nicotinamide into nicotinate, probably as part of
+      recycling NAD. It performs the same chemistry on pyrazinamide, producing the active
+      drug, pyrazinoic acid.
+    why_it_matters: >-
+      Most pyrazinamide-resistant TB isolates carry mutations in pncA, so the drug is never
+      activated.
+    sources: []
+
+  P9WNL7:
+    what_it_does: >-
+      EmbB builds arabinan, a sugar chain in the mycobacterial cell wall, and is a target of
+      the TB drug ethambutol.
+    how_it_works: >-
+      EmbB is a membrane arabinosyltransferase: it links arabinose sugars into the arabinan
+      part of arabinogalactan, the layer that connects the cell wall to the outer mycolic
+      acids. Ethambutol blocks this step.
+    why_it_matters: >-
+      Ethambutol is a first-line TB drug, and EmbB is one of the proteins it acts on.
+    sources: []
+
+  P10613:
+    what_it_does: >-
+      ERG11 makes ergosterol, the fungal counterpart of cholesterol, and is the target of
+      azole antifungals.
+    how_it_works: >-
+      ERG11 is a cytochrome P450 enzyme in the endoplasmic reticulum membrane. It removes a
+      methyl group from a sterol precursor, a key step in making the ergosterol that fungal
+      membranes need. Azole drugs block this step.
+    why_it_matters: >-
+      Azoles such as fluconazole are widely used antifungals; changes in ERG11, or making more
+      of it, can reduce how well they work.
+    sources:
+      - {name: CDC (drug-resistant candidiasis), url: "https://www.cdc.gov/candidiasis/antimicrobial-resistance/index.html"}
+
+  P00722:
+    what_it_does: >-
+      Beta-galactosidase (LacZ) splits the milk sugar lactose so E. coli can use it as food.
+    how_it_works: >-
+      LacZ is a glycoside hydrolase: it breaks the bond between the two sugars that make up
+      lactose. Its gene belongs to the lac operon and is switched on by allolactose, a
+      by-product of lactose, which is the only function note this UniProt entry carries.
+    why_it_matters: >-
+      The lac operon was the first gene-regulation system to be explained, and lacZ is still
+      used every day in cloning, where it turns colonies blue or white.
+    sources: []
+
+  P0A7G6:
+    what_it_does: >-
+      RecA repairs broken DNA by matching it against an intact copy, and it switches on the
+      SOS damage response.
+    how_it_works: >-
+      RecA coats single-stranded DNA, then uses ATP to search a double-stranded DNA for a
+      matching sequence and swap the strands, which is the core of homologous recombination.
+      DNA damage switches its gene on, under the control of the repressor LexA.
+    why_it_matters: >-
+      RecA is central to DNA repair and to the SOS response, which can raise mutation rates
+      when bacteria are under stress.
+    sources: []
+
+  P0A9A6:
+    what_it_does: >-
+      FtsZ forms the ring that pinches a bacterium in two when it divides.
+    how_it_works: >-
+      FtsZ binds and breaks down GTP and forms polymers that assemble into the Z ring at the
+      future division site. The ring then recruits the other division proteins that build the
+      new wall between the daughter cells.
+    why_it_matters: >-
+      FtsZ is related to tubulin, the protein of our own cytoskeleton, and is studied as a
+      possible new antibiotic target.
+    sources: []
+
+  P0A6Y8:
+    what_it_does: >-
+      DnaK is a chaperone: it helps other proteins fold and protects them under stress.
+    how_it_works: >-
+      DnaK is the bacterial Hsp70. It binds and releases unfolded stretches of other proteins
+      in ATP-driven cycles, working with its partner DnaJ, which keeps proteins from clumping
+      together. It also helps start phage lambda DNA replication and responds to osmotic
+      shock.
+    why_it_matters: >-
+      Hsp70 chaperones exist in almost all living things, so DnaK is a model for how cells
+      keep their proteins folded.
+    sources:
+      - {name: InterPro IPR012725, url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012725/"}
+
+  P0CE47:
+    what_it_does: >-
+      EF-Tu delivers amino acids, carried on transfer RNAs, to the ribosome while a protein is
+      being built.
+    how_it_works: >-
+      EF-Tu binds GTP and an amino-acid-loaded tRNA and places it into the ribosome's A-site.
+      Breaking down GTP releases EF-Tu so the next round can start. With about 70,000
+      molecules per cell, it is one of E. coli's most abundant proteins.
+    why_it_matters: >-
+      EF-Tu is essential for protein synthesis and is the target of the antibiotics kirromycin
+      and pulvomycin.
+    sources: []
+
+  P0A8V2:
+    what_it_does: >-
+      RpoB is the beta subunit of E. coli's RNA polymerase, the machine that copies DNA into
+      RNA.
+    how_it_works: >-
+      RNA polymerase reads DNA and builds a matching RNA from the four ribonucleotides. The
+      beta subunit forms much of the active site and the channel the new RNA travels through.
+    why_it_matters: >-
+      Mutations in this protein can cause resistance to rifampicin and several other
+      antibiotics. Compare it with the M. tuberculosis version (P9WGY9).
+    sources: []
+
+  P0A749:
+    what_it_does: >-
+      MurA carries out the first committed step in building the bacterial cell wall.
+    how_it_works: >-
+      MurA attaches an enolpyruvyl group to UDP-N-acetylglucosamine in the cytoplasm, starting
+      the pathway that makes peptidoglycan building blocks.
+    why_it_matters: >-
+      MurA is the target of the antibiotic fosfomycin.
+    sources: []
+
+  P02931:
+    what_it_does: >-
+      OmpF is a channel (porin) in E. coli's outer membrane that lets small molecules,
+      including some antibiotics, pass through.
+    how_it_works: >-
+      OmpF forms water-filled pores that small molecules cross by passive diffusion. The cell
+      makes more OmpF when salt and sugar are low. Some phages and colicin toxins use it to
+      get in.
+    why_it_matters: >-
+      Changes in porins such as OmpF affect how easily antibiotics reach the inside of a
+      Gram-negative bacterium.
+    sources: []
+
+  P06179:
+    what_it_does: >-
+      Flagellin is the building block of the flagellum, the whip-like tail Salmonella uses to
+      swim.
+    how_it_works: >-
+      Thousands of flagellin subunits stack into a long filament, which a motor at its base
+      rotates. Salmonella alternates between two forms of flagellin (FliC and FljB), which
+      changes how it looks to the immune system.
+    why_it_matters: >-
+      Flagella let bacteria swim towards nutrients, and our immune system recognises flagellin
+      strongly, so it is also a classic model antigen.
+    sources:
+      - {name: InterPro IPR001029, url: "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001029/"}
+
+  Q99ZW2:
+    what_it_does: >-
+      Cas9 is a DNA-cutting enzyme from a bacterial immune system (CRISPR) that defends against
+      viruses and plasmids.
+    how_it_works: >-
+      Small RNAs copied from the CRISPR region guide Cas9. When the guide RNA matches invading
+      DNA next to a short PAM sequence, Cas9 cuts both DNA strands using its two nuclease
+      parts, the HNH and RuvC domains.
+    why_it_matters: >-
+      Because Cas9 can be aimed with a guide RNA, it became the basis of CRISPR gene editing.
+    sources: []
+
+  P19821:
+    what_it_does: >-
+      Taq polymerase copies DNA and keeps working at near-boiling temperatures.
+    how_it_works: >-
+      Taq builds a new DNA strand matching a template. It also has a 5'-3' exonuclease
+      activity, but it lacks the 3'-5' proofreading activity, so it cannot correct its own
+      copying mistakes.
+    why_it_matters: >-
+      Its heat resistance is what made the polymerase chain reaction (PCR) fast and cheap, so
+      DNA could be copied in a tube.
+    sources:
+      - {name: US National Park Service, url: "https://www.nps.gov/articles/thermophile-yell.htm"}
+
+  P00459:
+    what_it_does: >-
+      NifH is the iron protein of nitrogenase, the enzyme that turns nitrogen gas into
+      ammonia.
+    how_it_works: >-
+      Nitrogenase has two parts: the iron protein (NifH) and a second, metal-containing
+      protein, in this case a molybdenum-iron protein, where nitrogen is actually reduced.
+      NifH feeds electrons to that second part.
+    why_it_matters: >-
+      Biological nitrogen fixation supplies usable nitrogen to living things, and Azotobacter
+      vinelandii nitrogenase is a classic model for studying how it works.
+    sources:
+      - {name: "Setubal et al., Journal of Bacteriology 2009", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2704721"}
+
+  P02945:
+    what_it_does: >-
+      Bacteriorhodopsin is a light-driven proton pump in the membrane of Halobacterium
+      salinarum.
+    how_it_works: >-
+      It holds a light-sensitive retinal molecule. Each time retinal absorbs light, the protein
+      moves a proton out of the cell, and the resulting difference in protons across the
+      membrane powers the cell.
+    why_it_matters: >-
+      It lets this archaeon live on light as its only energy source, and it is a classic model
+      for membrane proteins.
+    sources:
+      - {name: Max Planck Institute of Biochemistry, url: "https://www.biochem.mpg.de/6522059/Org_Hasal"}
+
+  P02976:
+    what_it_does: >-
+      Protein A is a Staphylococcus aureus surface protein that grabs antibodies and blunts the
+      immune response.
+    how_it_works: >-
+      Protein A has five immunoglobulin-binding domains that capture both ends of antibodies,
+      the Fc region and the Fab region. Holding the Fc region hides the bacterium from immune
+      cells that would otherwise swallow it, and binding the Fab region interferes with the
+      antibody response.
+    why_it_matters: >-
+      It helps S. aureus evade the immune system, and because it binds antibodies so tightly,
+      labs use it to purify them.
+    sources: []
+
+  P22629:
+    what_it_does: >-
+      Streptavidin binds the vitamin biotin extremely tightly. Its own biological role is not
+      known.
+    how_it_works: >-
+      Each streptavidin subunit forms a strong non-covalent complex with one biotin molecule.
+      UniProt states that the protein's biological function is unknown.
+    why_it_matters: >-
+      The streptavidin-biotin pair is one of the strongest non-covalent bonds known, so it is
+      used throughout molecular biology to attach, capture and detect molecules.
+    sources:
+      - {name: DSMZ culture collection (DSM 40526), url: "https://www.dsmz.de/de/kataloge/catalogue/culture/DSM-40526.html"}

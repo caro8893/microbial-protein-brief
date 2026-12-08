@@ -91,6 +91,8 @@ TRUST_EXPLAINED = {
     "COMPUTER_INFERRED": "Assigned automatically (by annotation rules or sequence-signature matching), "
                          "not individually reviewed by a curator for this protein.",
     "AI_PREDICTED": "Predicted by AI (AlphaFold), not measured.",
+    "CURATED_DRAFT": "A plain-language explanation written for this project from the sources shown, "
+                     "not yet checked by this project's curator. Read the sources before relying on it.",
     "TEXT_MINED": "A STRING association supported mainly by non-experimental evidence (co-expression, genomic "
                   "context, curated databases or text mining); treat it as a lead to check.",
 }

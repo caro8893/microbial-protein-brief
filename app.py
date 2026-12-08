@@ -9,6 +9,13 @@ The page has three parts (chosen in the sidebar):
   2. Featured library: curated proteins with ready-made reports (instant).
   3. Methods & data sources: how the tool works, its limits, and data licences.
 
+Opening a report replaces the page you were on, with a "Back" button, so you always know
+a report opened (st.session_state["open_report"] holds which one, and where you came from).
+
+Every report starts with a "Quick answer": a few plain sentences built from the collected
+facts and from curated text stored in this repository (brief/curated/). Details sit under
+"Show the evidence" so a beginner is not met with everything at once.
+
 There is no AI here and nothing that costs money per use. Reports are laid out from the
 fetched database records with fixed templates (brief/report.py). The look (colours,
 spacing, cards) lives in brief/ui.py so this file can focus on what the page does.
@@ -19,7 +26,7 @@ import html
 
 import streamlit as st
 
-from brief import library, search as search_rules, ui
+from brief import curated, library, overview, search as search_rules, ui
 from brief.collect import build_factsheet
 from brief.education import DATABASES, SECTION_INTROS, TRUST_EXPLAINED
 from brief.facts import FactSheet, Trust
@@ -49,6 +56,14 @@ SECTION_TITLES = {
     "prediction": "AI-predicted structure (AlphaFold)", "partners": "Functional associations (STRING)",
 }
 PAGES = ["Home", "Featured library", "Methods & data sources"]
+
+# Searches a beginner can try with one click, and why each one is interesting.
+EXAMPLES = [
+    ("mecA", "the MRSA resistance gene"),
+    ("KPC-2", "a carbapenem-destroying enzyme"),
+    ("P07944", "a UniProt accession"),
+    ("Cas9", "the CRISPR enzyme"),
+]
 
 
 # ---------------------------------------------------------------------------
@@ -136,11 +151,25 @@ def go_to(page: str, **state) -> None:
     st.session_state.update(state)
 
 
+def open_report(accession: str, came_from: str, note: str = "") -> None:
+    """Show a report on its own, instead of the page the reader was browsing."""
+    st.session_state["open_report"] = {"accession": accession, "from": came_from, "note": note}
+
+
+def close_report() -> None:
+    st.session_state["open_report"] = None
+
+
+def set_query(text: str) -> None:
+    """Used by the example buttons under the search box."""
+    st.session_state.update(query=text, organism="", open_report=None)
+
+
 # ---------------------------------------------------------------------------
 # The report
 # ---------------------------------------------------------------------------
 
-def show_sections(sheet: FactSheet, keys: list[str]) -> None:
+def show_sections(sheet: FactSheet, keys: list[str], heading_level: str = "###") -> None:
     shown = False
     for key in keys:
         facts = sheet.by_section(key)
@@ -148,15 +177,9 @@ def show_sections(sheet: FactSheet, keys: list[str]) -> None:
         if not (facts or gaps):
             continue
         shown = True
-        st.markdown(f"### {SECTION_TITLES[key]}")
+        st.markdown(f"{heading_level} {SECTION_TITLES[key]}")
         st.caption(SECTION_INTROS.get(key, ""))
         ui.html("".join(ui.fact_card(f) for f in facts) + "".join(ui.gap_card(g) for g in gaps))
-        if key == "domains" and sheet.extras.get("domains"):
-            st.dataframe(
-                [{"Domain": d.get("name"), "InterPro": d.get("ipr"), "Start": d["start"], "End": d["end"],
-                  "Length (aa)": d["end"] - d["start"] + 1} for d in sheet.extras["domains"]],
-                hide_index=True, width="stretch",
-            )
         if key == "prediction" and sheet.extras.get("plddt"):
             st.markdown("**Prediction confidence along the protein**")
             st.markdown(ui.confidence_picture(sheet.extras["plddt"], sheet.extras.get("domains", [])),
@@ -168,6 +191,53 @@ def show_sections(sheet: FactSheet, keys: list[str]) -> None:
         st.info("None of the databases returned information for this part of the report.")
 
 
+def show_overview_tab(sheet: FactSheet) -> None:
+    """Plain answers first, with the database cards underneath for anyone who wants them."""
+    ui.html(ui.quick_answer(overview.quick_answer(sheet)))
+    st.caption("Each line shows how it was produced and links to its source. Lines marked "
+               "\"Project draft\" were written for this site from the sources shown and are "
+               "waiting for the curator's check.")
+    with st.expander("Show the evidence behind this (every database record)"):
+        show_sections(sheet, ["identity", "organism", "society", "detect"], heading_level="####")
+
+
+def show_function_tab(sheet: FactSheet) -> None:
+    for line in overview.function_explainer(sheet):
+        ui.html(ui.quick_answer([line]).replace("<h3>Quick answer</h3>", ""))
+    with st.expander("Show the evidence behind this (UniProt's own wording)"):
+        show_sections(sheet, ["function", "location"], heading_level="####")
+
+
+def show_domains_tab(sheet: FactSheet) -> None:
+    rows = overview.domain_table(sheet)
+    family_facts = [f for f in sheet.by_section("domains") if "places this protein in the family" in f.text]
+    if family_facts:
+        st.markdown("#### Protein family")
+        ui.html("".join(ui.fact_card(f) for f in family_facts))
+    if not rows:
+        st.markdown("#### Domains")
+        gaps = [g for g in sheet.gaps if g.section == "domains"]
+        ui.html("".join(ui.gap_card(g) for g in gaps) if gaps else "")
+        if not gaps:
+            st.info("InterPro listed no separate domains for this protein.")
+        return
+    st.markdown("#### What each domain does")
+    st.caption("A domain is a working part of a protein. The plain sentence is this site's "
+               "summary of the InterPro entry; InterPro's own description is underneath each row.")
+    for row in rows:
+        ui.html(ui.domain_summary_row(row))
+        if row["original"]:
+            with st.expander(f"InterPro's full description of {row['name']}"):
+                st.write(row["original"])
+                st.caption(f"Source: InterPro {row['ipr']} · {row['url']}")
+    st.markdown("#### Domain positions")
+    st.dataframe(
+        [{"Domain": r["name"], "InterPro": r["ipr"], "Start": r["start"], "End": r["end"],
+          "Length (aa)": r["length"]} for r in rows],
+        hide_index=True, width="stretch",
+    )
+
+
 def show_sources_tab(sheet: FactSheet) -> None:
     st.markdown("### Every fact and its source")
     st.dataframe(
@@ -176,6 +246,8 @@ def show_sources_tab(sheet: FactSheet) -> None:
         hide_index=True, width="stretch",
         column_config={"Link": st.column_config.LinkColumn("Link", display_text="open")},
     )
+    st.markdown("### Plain-language summaries on this page")
+    ui.html(ui.summary_provenance(sheet))
     if sheet.gaps:
         st.markdown("### Not available")
         ui.html("".join(ui.gap_card(g, show_section=SECTION_TITLES.get(g.section, g.section)) for g in sheet.gaps))
@@ -187,7 +259,9 @@ def show_sources_tab(sheet: FactSheet) -> None:
                           for name, d in DATABASES.items()))
 
 
-def show_report(sheet: FactSheet, note: str = "") -> None:
+def show_report(sheet: FactSheet, note: str = "", back_label: str = "") -> None:
+    if back_label:
+        st.button(f"← Back to {back_label}", key="back", on_click=close_report)
     info = sheet.extras.get("uniprot", {})
     ui.html(ui.report_header(title_of(sheet), info, sheet.accession, sheet.retrieved_on))
     ui.html(ui.summary_cards(sheet))
@@ -203,7 +277,13 @@ def show_report(sheet: FactSheet, note: str = "") -> None:
         st.code(suggested_prompt(sheet), language=None)
 
     tabs = st.tabs([name for name, _ in TABS] + ["Sources"])
-    for tab, (_name, keys) in zip(tabs, TABS):
+    with tabs[0]:
+        show_overview_tab(sheet)
+    with tabs[1]:
+        show_function_tab(sheet)
+    with tabs[2]:
+        show_domains_tab(sheet)
+    for tab, (_name, keys) in zip(tabs[3:-1], TABS[3:]):
         with tab:
             show_sections(sheet, keys)
     with tabs[-1]:
@@ -211,23 +291,45 @@ def show_report(sheet: FactSheet, note: str = "") -> None:
     st.caption(DISCLAIMER)
 
 
+def show_open_report() -> bool:
+    """If a report is open, show only that. Returns True when it took over the page."""
+    state = st.session_state.get("open_report")
+    if not state:
+        return False
+    sheet = get_report(state["accession"])
+    if not sheet:
+        st.button("← Back", key="back_failed", on_click=close_report)
+        return True
+    show_report(sheet, note=state.get("note", ""), back_label=state.get("from", "the list"))
+    return True
+
+
 # ---------------------------------------------------------------------------
 # Pages
 # ---------------------------------------------------------------------------
 
 def page_home() -> None:
+    if show_open_report():
+        return
     ui.html(ui.hero())
     with st.form("search"):
-        col1, col2 = st.columns([3, 2])
-        query = col1.text_input("Protein, gene or UniProt accession", placeholder="e.g. mecA, KPC-2 or P07944",
-                                value=st.session_state.get("query", ""))
-        organism = col2.text_input("Organism (optional)", placeholder="e.g. Staphylococcus aureus",
-                                   value=st.session_state.get("organism", ""),
-                                   help="Narrows the matches when a name is shared by many organisms.")
+        query = st.text_input("Search for a protein", placeholder="e.g. mecA, KPC-2 or P07944",
+                              value=st.session_state.get("query", ""),
+                              help="A gene name, a protein name, or a UniProt accession like P07944.")
+        with st.expander("More options"):
+            organism = st.text_input("Only this organism (optional)",
+                                     placeholder="e.g. Staphylococcus aureus",
+                                     value=st.session_state.get("organism", ""),
+                                     help="Useful when a gene name is shared by several organisms.")
         submitted = st.form_submit_button("Search", type="primary", width="stretch",
                                           icon=":material/search:")
     if submitted:
-        st.session_state.update(query=query.strip(), organism=organism.strip(), search_accession=None)
+        st.session_state.update(query=query.strip(), organism=organism.strip(), open_report=None)
+
+    st.caption("New here? Try one of these:")
+    cols = st.columns(len(EXAMPLES))
+    for col, (text, why) in zip(cols, EXAMPLES):
+        col.button(text, key=f"ex_{text}", width="stretch", help=why, on_click=set_query, args=(text,))
 
     query = st.session_state.get("query", "")
     if query:
@@ -264,39 +366,25 @@ def run_search(query: str, organism: str) -> None:
                    "or paste an accession like P07944.")
         return
 
-    st.markdown("### 1. Choose the exact protein")
     featured = [c for c in candidates if c["origin"] == search_rules.FEATURED]
-    if featured:
-        many = len(featured) != 1
-        st.info(f"**{len(featured)} featured result{'s' if many else ''}** from this site's curated "
-                f"library {'are' if many else 'is'} listed first for convenience. Being featured does not make a protein the right "
-                "match: check the name, organism and length. All UniProt matches follow.")
-    if len({c["name"] for c in candidates}) > 1:
-        st.caption("These matches include **different proteins** that share a name or gene symbol. "
-                   "The organism filter above can narrow the list.")
-
-    def label(c: dict) -> str:
-        tag = "Featured · " if c["origin"] == search_rules.FEATURED else "UniProt · "
-        star = "★ " if c["reviewed"] else ""
-        length = f'{c["length"]} aa' if c.get("length") else "length unknown"
-        return (f'{tag}{star}{c["accession"]} · {c["name"]} · {c["gene"] or "no gene name"} '
-                f'· {c["organism"]} · {length}')
-
-    labels = [label(c) for c in candidates]
-    choice = st.radio("Matches (★ = reviewed UniProt entry)", labels, index=0)
-    accession = candidates[labels.index(choice)]["accession"]
-    if st.button(f"Build report for {accession}", type="primary"):
-        st.session_state["search_accession"] = accession
-
-    chosen = st.session_state.get("search_accession")
-    if chosen:
-        st.markdown("### 2. Report")
-        sheet = get_report(chosen)
-        if sheet:
-            show_report(sheet)
+    st.markdown(f"### {len(candidates)} match{'es' if len(candidates) != 1 else ''} for “{query}”")
+    st.caption("Gene and protein names are shared between unrelated proteins, so check the "
+               "organism before you open a report."
+               + (f" The first {len(featured)} {'are' if len(featured) != 1 else 'is'} from this "
+                  "site's curated library, which is a convenience, not a judgement that they are "
+                  "the right match." if featured else ""))
+    for i, c in enumerate(candidates):
+        with st.container(border=True):
+            cols = st.columns([5, 1], vertical_alignment="center")
+            with cols[0]:
+                ui.html(ui.match_card(c, featured=c["origin"] == search_rules.FEATURED))
+            cols[1].button("Open", key=f"hit_{i}_{c['accession']}", width="stretch", type="primary",
+                           on_click=open_report, args=(c["accession"], "search results"))
 
 
 def page_library() -> None:
+    if show_open_report():
+        return
     catalogue = library.load_catalogue()
     st.title("Featured Microbial Protein Library")
     sources = catalogue["selection_sources"]
@@ -315,21 +403,16 @@ def page_library() -> None:
         cols = st.columns([5, 1], vertical_alignment="center")
         with cols[0]:
             ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
-        cols[1].button("Open", key=f"open_{e['accession']}", width="stretch",
-                       on_click=lambda a=e["accession"]: st.session_state.update(library_accession=a))
-
-    chosen = st.session_state.get("library_accession")
-    if chosen:
-        st.divider()
-        entry = next((e for e in entries if e["accession"] == chosen), None)
-        sheet = get_report(chosen)
-        if sheet:
-            show_report(sheet, note=f"Why featured (curator note): {entry['why']}" if entry else "")
+        cols[1].button("Open", key=f"open_{e['accession']}", width="stretch", type="primary",
+                       on_click=open_report,
+                       args=(e["accession"], "the library",
+                             f"Why featured (curator note): {e['why']}"))
 
 
 def page_methods() -> None:
+    counts = curated.counts()
     st.title("Methods & data sources")
-    st.markdown("""
+    st.markdown(f"""
 **What this tool is.** A free, independent educational tool that gathers database records about one
 protein and lays them out as a plain-language report. It is not affiliated with or endorsed by any of
 the databases, the WHO, the CDC or CARD.
@@ -344,6 +427,14 @@ the databases, the WHO, the CDC or CARD.
 4. **Lay out the report with fixed templates.** No AI writes the text. The report only repeats what the
    databases say, so it is as reliable as those records; errors in a database will appear here too.
    Missing or unreachable data is shown as "not available" instead of being filled in.
+
+**The "Quick answer" and the plain-language summaries.** Every report opens with a few plain
+sentences. They are assembled by fixed rules from the facts above plus short explanations written for
+this project and stored in its code ({counts['organisms']} organisms, {counts['proteins']} proteins,
+{counts['domains']} InterPro domains). Those explanations were drafted from the sources listed beside
+each one, are reviewed by this project's curator, and show their review status: "Hand-checked source"
+once checked, "Project draft" until then. No AI runs when you use this site, and nothing is generated
+on the fly. Where no summary exists, the database's own wording is shown and labelled as such.
 
 **Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates,
 so they load instantly. Saved reports can become out of date; check the date on each fact.
@@ -366,7 +457,8 @@ assistant to stay within the report's facts. What your AI writes is outside this
   data (STRING uses one reference genome per species, so genes absent from that strain, such as *mecA*
   in MRSA, are missing).
 - **Automatically assigned and AI-predicted facts can be wrong.** They are labelled so you can weigh them.
-- **Hand-checked context exists only for some proteins.** Elsewhere that part is shown as not available.
+- **Plain-language summaries exist only for part of the library.** Elsewhere the database wording is
+  shown instead, and summaries still waiting for the curator's check are labelled "Project draft".
 - **Not for clinical use.** For learning and research, not for treatment decisions.
 
 #### Fair use and limits
@@ -386,7 +478,8 @@ st.set_page_config(page_title="Microbial Protein Brief", page_icon="🧫", layou
 ui.inject_styles()
 with st.sidebar:
     ui.html(ui.sidebar_brand())
-    page = st.radio("Navigation", PAGES, key="nav", label_visibility="collapsed")
+    page = st.radio("Navigation", PAGES, key="nav", label_visibility="collapsed",
+                    on_change=close_report)
     st.caption("Free and independent. No account needed.\n\n" + DISCLAIMER)
 
 {"Home": page_home, "Featured library": page_library, "Methods & data sources": page_methods}[page]()

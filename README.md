@@ -32,6 +32,12 @@ guesses as facts. This tool sits in between:
    Plus **hand-checked big-picture notes** (CDC, WHO, CARD): the organism, why society
    cares, and what labs test for. These exist only where a person has checked them.
 3. **It lays the facts out with fixed templates**, with short teaching notes for each section.
+   Each report opens with a **Quick answer**: what the protein is, what organism it comes
+   from, what it does, why it matters, where it sits and whether its 3D shape is known. Those
+   plain sentences come from the facts above plus short explanations written for this project
+   and stored in [`brief/curated/`](brief/curated/) (organisms, proteins and InterPro domains).
+   They cite their sources and show whether the curator has checked them yet
+   ("Hand-checked source") or not ("Project draft"). No AI runs when you use the site.
 4. **You can take it further with your own AI.** Download the report, or copy it with a
    suggested prompt that asks your AI to use only these facts and to say when something
    isn't covered.
@@ -51,6 +57,8 @@ app.py                     the web page: Search, Featured library, Methods & dat
 brief/facts.py             what a "fact", a "gap" and an "evidence label" are
 brief/sources/             one file per database: uniprot, interpro, pdb, alphafold, string_db
 brief/big_picture/         hand-checked notes about each organism (mecA.yaml)
+brief/curated/             plain-language summaries: organisms.yaml, proteins.yaml, domains.yaml
+brief/overview.py          builds the Quick answer and the domains table from facts + summaries
 brief/collect.py           runs every database and gathers the facts
 brief/report.py            lays out the report and the suggested AI prompt (no AI used)
 brief/education.py         plain-language teaching text

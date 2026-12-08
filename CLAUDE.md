@@ -27,6 +27,12 @@ Before merging or deploying, use the `validate-brief` skill (`/validate-brief`).
   unless the check was actually run. When a check is skipped, say so.
 - Hand-checked notes (`brief/big_picture/*.yaml`) are written and checked by Caro.
   Claude may draft them, but they need Caro's review and a `checked_on` date before merging.
+- Curated plain-language summaries (`brief/curated/*.yaml`: organisms by taxon ID, proteins by
+  accession, domains by InterPro ID) are drafted during development, never generated at run
+  time. Each one lists its sources and only restates them. They stay `status: draft` and are
+  labelled `Project draft` in the app until Caro checks them and sets `status: verified` with a
+  `checked_on` date; "verified" without a date still counts as a draft. Where no summary exists,
+  show the database's own wording, labelled as such, and never invent one.
 
 ## Evidence labels (current mapping; change only on purpose, and update tests)
 
@@ -40,6 +46,8 @@ Before merging or deploying, use the `validate-brief` skill (`/validate-brief`).
 | AlphaFold DB | `AI_PREDICTED` |
 | STRING, experimental score >= 0.7 | `LAB_MEASURED`, otherwise `TEXT_MINED` |
 | CDC/WHO/CARD notes in `big_picture/` | `HAND_CHECKED` |
+| Curated summaries in `curated/`, checked by Caro | `HAND_CHECKED` |
+| Curated summaries in `curated/`, not yet checked | `CURATED_DRAFT` |
 
 An unreviewed entry is never promoted to expert-reviewed.
 
