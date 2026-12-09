@@ -18,7 +18,7 @@ python -m pytest -q
 
 Record the pass/fail count. A failing test blocks release.
 
-## 2. Snapshot and hand-checked note integrity (offline)
+## 2. Snapshot and curator-checked note integrity (offline)
 
 ```bash
 python .claude/skills/validate-brief/scripts/check_snapshots.py
@@ -35,7 +35,7 @@ This read-only script checks every file in `library/snapshots/` and `brief/big_p
 - **No promotion of evidence:** an unreviewed (TrEMBL) UniProt entry is never labelled
   Expert-reviewed.
 - **Gaps** always have a reason.
-- **Hand-checked notes** list accessions, a `checked_on` date, and a source link for every line.
+- **Curator-checked notes** list accessions, a `checked_on` date, and a source link for every line.
 
 Errors block release. Warnings need a one-line explanation in the report.
 
@@ -49,7 +49,7 @@ protein touched by the current change. For each:
 1. Open `https://rest.uniprot.org/uniprotkb/<ACCESSION>.json` and confirm protein name,
    gene, organism and taxon ID match `extras.uniprot` in the snapshot.
 2. Open two fact `source_url`s and confirm each statement says what the source says.
-3. Confirm each evidence label matches `CLAUDE.md` (for example AlphaFold is AI-predicted,
+3. Confirm each evidence label matches the table in `CLAUDE.md` (for example AlphaFold is AI-predicted,
    PDB is lab-measured, InterPro member-database hits are computer-inferred).
 4. Confirm nothing in the rendered report states a clinical or treatment recommendation.
 

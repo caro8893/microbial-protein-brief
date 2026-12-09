@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: Avidin/Streptavidin-related (IPR051764); Avidin/streptavidin (IPR005468); Avidin (IPR005469).",
    "source_name": "InterPro P22629",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P22629/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -63,50 +63,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1DF8 (2000) is a lab-measured structure by x-ray diffraction at 1.51 Å resolution: \"S45A MUTANT OF STREPTAVIDIN IN COMPLEX WITH BIOTIN\".",
+   "text": "PDB 1DF8 (2000) is an experimentally determined structure by x-ray diffraction at 1.51 Å resolution: \"S45A MUTANT OF STREPTAVIDIN IN COMPLEX WITH BIOTIN\".",
    "source_name": "PDB 1DF8",
    "source_url": "https://www.rcsb.org/structure/1DF8",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1HQQ (2003) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"MINIPROTEIN MP-2 (M9A) COMPLEX WITH STREPTAVIDIN\".",
+   "text": "PDB 1HQQ (2003) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"MINIPROTEIN MP-2 (M9A) COMPLEX WITH STREPTAVIDIN\".",
    "source_name": "PDB 1HQQ",
    "source_url": "https://www.rcsb.org/structure/1HQQ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1HXL (2003) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"MINIPROTEIN MP-2 (V10A) COMPLEX WITH STREPTAVIDIN\".",
+   "text": "PDB 1HXL (2003) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"MINIPROTEIN MP-2 (V10A) COMPLEX WITH STREPTAVIDIN\".",
    "source_name": "PDB 1HXL",
    "source_url": "https://www.rcsb.org/structure/1HXL",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1HXZ (2003) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"MINIPROTEIN MP-2 COMPLEX WITH STREPTAVIDIN\".",
+   "text": "PDB 1HXZ (2003) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"MINIPROTEIN MP-2 COMPLEX WITH STREPTAVIDIN\".",
    "source_name": "PDB 1HXZ",
    "source_url": "https://www.rcsb.org/structure/1HXZ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1HY2 (2003) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"MINIPROTEIN MP-1 COMPLEX WITH STREPTAVIDIN\".",
+   "text": "PDB 1HY2 (2003) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"MINIPROTEIN MP-1 COMPLEX WITH STREPTAVIDIN\".",
    "source_name": "PDB 1HY2",
    "source_url": "https://www.rcsb.org/structure/1HY2",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "315 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P22629/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -165,8 +165,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

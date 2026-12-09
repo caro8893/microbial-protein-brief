@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: Beta-lactamase AmpC, escherichia-type (IPR058140); Beta-lactamase AmpC-like (IPR050491); Beta-lactamase AmpC (IPR058136).",
    "source_name": "InterPro P00811",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00811/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Beta-lactamase-related (amino acids 29-376).",
    "source_name": "InterPro P00811",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00811/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -93,50 +93,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1C3B (1999) is a lab-measured structure by x-ray diffraction at 2.25 Å resolution: \"AMPC BETA-LACTAMASE FROM E. COLI COMPLEXED WITH INHIBITOR, BENZO(B)THIOPHENE-2-BORONIC ACID (BZB)\". Bound small molecules: BZB.",
+   "text": "PDB 1C3B (1999) is an experimentally determined structure by x-ray diffraction at 2.25 Å resolution: \"AMPC BETA-LACTAMASE FROM E. COLI COMPLEXED WITH INHIBITOR, BENZO(B)THIOPHENE-2-BORONIC ACID (BZB)\". Bound small molecules: BZB.",
    "source_name": "PDB 1C3B",
    "source_url": "https://www.rcsb.org/structure/1C3B",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1FCM (2000) is a lab-measured structure by x-ray diffraction at 2.46 Å resolution: \"CRYSTAL STRUCTURE OF THE E.COLI AMPC BETA-LACTAMASE MUTANT Q120L/Y150E COVALENTLY ACYLATED WITH THE INHIBITORY BETA-LACTAM, CLOXACILLIN\". Bound small molecules: CXU.",
+   "text": "PDB 1FCM (2000) is an experimentally determined structure by x-ray diffraction at 2.46 Å resolution: \"CRYSTAL STRUCTURE OF THE E.COLI AMPC BETA-LACTAMASE MUTANT Q120L/Y150E COVALENTLY ACYLATED WITH THE INHIBITORY BETA-LACTAM, CLOXACILLIN\". Bound small molecules: CXU.",
    "source_name": "PDB 1FCM",
    "source_url": "https://www.rcsb.org/structure/1FCM",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1FCN (2000) is a lab-measured structure by x-ray diffraction at 2.35 Å resolution: \"Crystal Structure of the E. Coli AMPC Beta-Lactamase Mutant Q120L/Y150E Covalently Acylated with the Substrate Beta-Lactam LORACARBEF\". Bound small molecules: LOR.",
+   "text": "PDB 1FCN (2000) is an experimentally determined structure by x-ray diffraction at 2.35 Å resolution: \"Crystal Structure of the E. Coli AMPC Beta-Lactamase Mutant Q120L/Y150E Covalently Acylated with the Substrate Beta-Lactam LORACARBEF\". Bound small molecules: LOR.",
    "source_name": "PDB 1FCN",
    "source_url": "https://www.rcsb.org/structure/1FCN",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1FCO (2000) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"CRYSTAL STRUCTURE OF THE E. COLI AMPC BETA-LACTAMASE COVALENTLY ACYLATED WITH THE INHIBITORY BETA-LACTAM, MOXALACTAM\". Bound small molecules: MOX.",
+   "text": "PDB 1FCO (2000) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"CRYSTAL STRUCTURE OF THE E. COLI AMPC BETA-LACTAMASE COVALENTLY ACYLATED WITH THE INHIBITORY BETA-LACTAM, MOXALACTAM\". Bound small molecules: MOX.",
    "source_name": "PDB 1FCO",
    "source_url": "https://www.rcsb.org/structure/1FCO",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1FSW (2001) is a lab-measured structure by x-ray diffraction at 1.90 Å resolution: \"AMPC BETA-LACTAMASE FROM E. COLI COMPLEXED WITH INHIBITOR CEPHALOTHINBORONIC ACID\". Bound small molecules: CTB.",
+   "text": "PDB 1FSW (2001) is an experimentally determined structure by x-ray diffraction at 1.90 Å resolution: \"AMPC BETA-LACTAMASE FROM E. COLI COMPLEXED WITH INHIBITOR CEPHALOTHINBORONIC ACID\". Bound small molecules: CTB.",
    "source_name": "PDB 1FSW",
    "source_url": "https://www.rcsb.org/structure/1FSW",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "123 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P00811/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "STRING reports a functional association with blc (combined score 0.95 on a 0-1 scale), based mainly on gene neighbourhood, gene fusion, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -196,7 +196,7 @@
    "text": "STRING reports a functional association with ftsI (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -206,7 +206,7 @@
    "text": "STRING reports a functional association with ampD (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F21",
    "retrieved": "2026-12-07"
@@ -216,7 +216,7 @@
    "text": "STRING reports a functional association with gyrA (combined score 0.91 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F22",
    "retrieved": "2026-12-07"
@@ -226,7 +226,7 @@
    "text": "STRING reports a functional association with dacB (combined score 0.90 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b4150",
    "source_url": "https://string-db.org/network/511145.b4150",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
@@ -235,8 +235,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

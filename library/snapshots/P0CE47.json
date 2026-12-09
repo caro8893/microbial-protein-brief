@@ -146,7 +146,7 @@
    "text": "InterPro places this protein in the family: Translation elongation factor EFTu/EF1A, bacterial/organelle (IPR004541); Elongation factor Tu GTPase (IPR050055).",
    "source_name": "InterPro P0CE47",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0CE47/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "InterPro finds 6 domain(s) in this protein: Translational (tr)-type GTP-binding domain (amino acids 10-204); Elongation factor Tu (EF-Tu), GTP-binding domain (amino acids 11-203); Small GTP-binding domain (amino acids 13-148); Translation elongation factor EFTu-like, domain 2 (amino acids 207-296); Elongation factor Tu, domain 2 (amino acids 211-297); Translation elongation factor EFTu/EF1A, C-terminal (amino acids 298-392).",
    "source_name": "InterPro P0CE47",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0CE47/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -223,50 +223,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1D8T (2000) is a lab-measured structure by x-ray diffraction at 2.35 Å resolution: \"CRYSTAL STRUCTURE OF ELONGATION FACTOR, TU (EF-TU-MGGDP) COMPLEXED WITH GE2270A, A THIAZOLYL PEPTIDE ANTIBIOTIC\". Bound small molecules: GDP.",
+   "text": "PDB 1D8T (2000) is an experimentally determined structure by x-ray diffraction at 2.35 Å resolution: \"CRYSTAL STRUCTURE OF ELONGATION FACTOR, TU (EF-TU-MGGDP) COMPLEXED WITH GE2270A, A THIAZOLYL PEPTIDE ANTIBIOTIC\". Bound small molecules: GDP.",
    "source_name": "PDB 1D8T",
    "source_url": "https://www.rcsb.org/structure/1D8T",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1EFC (1999) is a lab-measured structure by x-ray diffraction at 2.05 Å resolution: \"INTACT ELONGATION FACTOR FROM E.COLI\". Bound small molecules: GDP.",
+   "text": "PDB 1EFC (1999) is an experimentally determined structure by x-ray diffraction at 2.05 Å resolution: \"INTACT ELONGATION FACTOR FROM E.COLI\". Bound small molecules: GDP.",
    "source_name": "PDB 1EFC",
    "source_url": "https://www.rcsb.org/structure/1EFC",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ETU (1988) is a lab-measured structure by x-ray diffraction at 2.90 Å resolution: \"STRUCTURAL DETAILS OF THE BINDING OF GUANOSINE DIPHOSPHATE TO ELONGATION FACTOR TU FROM E. COLI AS STUDIED BY X-RAY CRYSTALLOGRAPHY\". Bound small molecules: GDP.",
+   "text": "PDB 1ETU (1988) is an experimentally determined structure by x-ray diffraction at 2.90 Å resolution: \"STRUCTURAL DETAILS OF THE BINDING OF GUANOSINE DIPHOSPHATE TO ELONGATION FACTOR TU FROM E. COLI AS STUDIED BY X-RAY CRYSTALLOGRAPHY\". Bound small molecules: GDP.",
    "source_name": "PDB 1ETU",
    "source_url": "https://www.rcsb.org/structure/1ETU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1MJ1 (2002) is a lab-measured structure by electron microscopy at 13.00 Å resolution: \"FITTING THE TERNARY COMPLEX OF EF-Tu/tRNA/GTP AND RIBOSOMAL PROTEINS INTO A 13 A CRYO-EM MAP OF THE COLI 70S RIBOSOME\".",
+   "text": "PDB 1MJ1 (2002) is an experimentally determined structure by electron microscopy at 13.00 Å resolution: \"FITTING THE TERNARY COMPLEX OF EF-Tu/tRNA/GTP AND RIBOSOMAL PROTEINS INTO A 13 A CRYO-EM MAP OF THE COLI 70S RIBOSOME\".",
    "source_name": "PDB 1MJ1",
    "source_url": "https://www.rcsb.org/structure/1MJ1",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2FX3 (2006) is a lab-measured structure by x-ray diffraction at 3.40 Å resolution: \"Crystal Structure Determination of E. coli Elongation Factor, Tu using a Twinned Data Set\". Bound small molecules: GDP.",
+   "text": "PDB 2FX3 (2006) is an experimentally determined structure by x-ray diffraction at 3.40 Å resolution: \"Crystal Structure Determination of E. coli Elongation Factor, Tu using a Twinned Data Set\". Bound small molecules: GDP.",
    "source_name": "PDB 2FX3",
    "source_url": "https://www.rcsb.org/structure/2FX3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -276,7 +276,7 @@
    "text": "43 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0CE47/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F28",
    "retrieved": "2026-12-07"
@@ -306,7 +306,7 @@
    "text": "STRING reports a functional association with rpsT (combined score 1.00 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3339",
    "source_url": "https://string-db.org/network/511145.b3339",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F31",
    "retrieved": "2026-12-07"
@@ -316,7 +316,7 @@
    "text": "STRING reports a functional association with rpsB (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3339",
    "source_url": "https://string-db.org/network/511145.b3339",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F32",
    "retrieved": "2026-12-07"
@@ -326,7 +326,7 @@
    "text": "STRING reports a functional association with tsf (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3339",
    "source_url": "https://string-db.org/network/511145.b3339",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F33",
    "retrieved": "2026-12-07"
@@ -336,7 +336,7 @@
    "text": "STRING reports a functional association with rpmF (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3339",
    "source_url": "https://string-db.org/network/511145.b3339",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F34",
    "retrieved": "2026-12-07"
@@ -346,7 +346,7 @@
    "text": "STRING reports a functional association with rplT (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3339",
    "source_url": "https://string-db.org/network/511145.b3339",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F35",
    "retrieved": "2026-12-07"
@@ -355,8 +355,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

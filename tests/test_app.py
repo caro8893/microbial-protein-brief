@@ -62,7 +62,7 @@ def test_search_builds_a_tabbed_report(monkeypatch):
     text = page_text(at)
     assert [t.label for t in at.tabs] == ["Overview", "Biological function", "Domains", "Structures",
                                          "Functional associations", "Explore with AI", "Sources"]
-    assert "Hand-checked source" in text and "retrieved" in text
+    assert "Source-reviewed" in text and "retrieved" in text
     assert "Not available" in text and "STRING" in text
     assert "Sequence length" in text and "InterPro matches" in text
 

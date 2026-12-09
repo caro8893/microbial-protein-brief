@@ -63,7 +63,7 @@ DATABASES = {
 # One or two sentences at the top of each report section: what it tells you and how to read it.
 SECTION_INTROS = {
     "organism": "Who the microbe is, where it lives and what illness it can cause. These notes are "
-                "hand-checked against public-health sources.",
+                "checked against public-health sources by this project's curator.",
     "society": "Why this matters beyond the lab: who is affected and how public-health agencies rank the threat.",
     "detect": "What a lab test looks for, and why that gene or protein is the target.",
     "identity": "Which exact protein this report is about. Gene names are not unique, so always check "
@@ -83,16 +83,23 @@ SECTION_INTROS = {
 }
 
 TRUST_EXPLAINED = {
-    "LAB_MEASURED": "Based on lab experiments: a measured structure (PDB), or a STRING association with "
-                    "strong experimental evidence.",
-    "EXPERT_REVIEWED": "From a manually curated record (reviewed UniProt / Swiss-Prot entry, or a curated "
-                       "InterPro description). Curated does not always mean experimentally proven.",
-    "HAND_CHECKED": "From a public-health or reference source (CDC, WHO, CARD), checked by hand by this project.",
-    "COMPUTER_INFERRED": "Assigned automatically (by annotation rules or sequence-signature matching), "
-                         "not individually reviewed by a curator for this protein.",
-    "AI_PREDICTED": "Predicted by AI (AlphaFold), not measured.",
-    "CURATED_DRAFT": "A plain-language explanation written for this project from the sources shown, "
-                     "not yet checked by this project's curator. Read the sources before relying on it.",
-    "TEXT_MINED": "A STRING association supported mainly by non-experimental evidence (co-expression, genomic "
-                  "context, curated databases or text mining); treat it as a lead to check.",
+    "EXPERIMENTAL": "Information supported by documented laboratory experiments or experimental "
+                    "measurements, including experimentally determined protein structures.",
+    "EXPERT_REVIEWED": "Information from a manually curated scientific database record, such as a "
+                       "UniProt Swiss-Prot entry or a curated InterPro description. Expert review does "
+                       "not necessarily mean the statement was confirmed experimentally.",
+    "SOURCE_REVIEWED": "An educational explanation that this project's curator has checked against the "
+                       "scientific literature, databases or authoritative reference sources cited beside it.",
+    "COMPUTATIONAL": "Information assigned by computational analysis: sequence similarity, annotation "
+                     "rules or protein signature matching, without individual curator review.",
+    "AI_PREDICTED": "Information produced by an AI prediction method, such as an AlphaFold structure, "
+                    "rather than by experimental measurement.",
+    "PENDING_REVIEW": "An educational explanation written for this project that is waiting to be checked "
+                      "against its supporting scientific sources. Read the sources before relying on it.",
+    "MIXED": "Information supported by several kinds of evidence together, which may include experiments, "
+             "computational analysis, curated databases, co-expression, genomic context or literature "
+             "mining. For STRING, a functional association does not necessarily mean the two proteins "
+             "physically bind.",
+    "UNSPECIFIED": "The kind of evidence behind this statement could not be determined from what the "
+                   "source gives us, so none is claimed.",
 }

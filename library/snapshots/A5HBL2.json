@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Ribosomal RNA large subunit methyltransferase, Cfr (IPR022881); Methylthiotransferase (IPR005839); Methyltransferase (Class A) (IPR040072); Ribosomal RNA large subunit methyltransferase RlmN/Cfr (IPR004383).",
    "source_name": "InterPro A5HBL2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A5HBL2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Radical SAM (amino acids 3-347).",
    "source_name": "InterPro A5HBL2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A5HBL2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,10 +83,10 @@
   },
   {
    "section": "structure",
-   "text": "PDB 9P0P (2025) is a lab-measured structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of 23S rRNA methyltransferase Cfr, apoenzyme\".",
+   "text": "PDB 9P0P (2025) is an experimentally determined structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of 23S rRNA methyltransferase Cfr, apoenzyme\".",
    "source_name": "PDB 9P0P",
    "source_url": "https://www.rcsb.org/structure/9P0P",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -145,8 +145,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

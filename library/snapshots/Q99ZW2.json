@@ -36,7 +36,7 @@
    "text": "InterPro places this protein in the family: CRISPR-associated endonuclease Cas9 (IPR028629).",
    "source_name": "InterPro Q99ZW2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q99ZW2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -46,7 +46,7 @@
    "text": "InterPro finds 6 domain(s) in this protein: CRISPR-associated endonuclease Cas9, bridge helix (amino acids 62-94); CRISPR-associated endonuclease Cas9, REC lobe (amino acids 182-712); Cas9-type HNH domain (amino acids 770-921); HNH nuclease (amino acids 821-871); Cas9, RuvC domain (amino acids 925-1099); CRISPR-associated endonuclease Cas9, PAM-interacting domain (amino acids 1102-1358).",
    "source_name": "InterPro Q99ZW2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q99ZW2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -113,50 +113,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 4CMP (2014) is a lab-measured structure by x-ray diffraction at 2.62 Å resolution: \"Crystal structure of S. pyogenes Cas9\".",
+   "text": "PDB 4CMP (2014) is an experimentally determined structure by x-ray diffraction at 2.62 Å resolution: \"Crystal structure of S. pyogenes Cas9\".",
    "source_name": "PDB 4CMP",
    "source_url": "https://www.rcsb.org/structure/4CMP",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4CMQ (2014) is a lab-measured structure by x-ray diffraction at 3.09 Å resolution: \"Crystal structure of Mn-bound S.pyogenes Cas9\". Bound small molecules: MN.",
+   "text": "PDB 4CMQ (2014) is an experimentally determined structure by x-ray diffraction at 3.09 Å resolution: \"Crystal structure of Mn-bound S.pyogenes Cas9\". Bound small molecules: MN.",
    "source_name": "PDB 4CMQ",
    "source_url": "https://www.rcsb.org/structure/4CMQ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4OO8 (2014) is a lab-measured structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of Streptococcus pyogenes Cas9 in complex with guide RNA and target DNA\".",
+   "text": "PDB 4OO8 (2014) is an experimentally determined structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of Streptococcus pyogenes Cas9 in complex with guide RNA and target DNA\".",
    "source_name": "PDB 4OO8",
    "source_url": "https://www.rcsb.org/structure/4OO8",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4UN3 (2014) is a lab-measured structure by x-ray diffraction at 2.59 Å resolution: \"Crystal structure of Cas9 bound to PAM-containing DNA target\".",
+   "text": "PDB 4UN3 (2014) is an experimentally determined structure by x-ray diffraction at 2.59 Å resolution: \"Crystal structure of Cas9 bound to PAM-containing DNA target\".",
    "source_name": "PDB 4UN3",
    "source_url": "https://www.rcsb.org/structure/4UN3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4UN4 (2014) is a lab-measured structure by x-ray diffraction at 2.37 Å resolution: \"Crystal structure of Cas9 bound to PAM-containing DNA target with mismatches at positions 1-2\".",
+   "text": "PDB 4UN4 (2014) is an experimentally determined structure by x-ray diffraction at 2.37 Å resolution: \"Crystal structure of Cas9 bound to PAM-containing DNA target with mismatches at positions 1-2\".",
    "source_name": "PDB 4UN4",
    "source_url": "https://www.rcsb.org/structure/4UN4",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "139 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/Q99ZW2/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -255,8 +255,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

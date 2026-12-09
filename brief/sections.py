@@ -13,7 +13,7 @@ SECTIONS = [
     ("function", "What it does", "The protein's job, in plain words."),
     ("location", "Where it sits in the cell", "Membrane, cytoplasm, outside the cell..."),
     ("domains", "Its working parts (domains)", "The building blocks and what each one does."),
-    ("structure", "Lab-measured 3D structures", "Shapes solved in a lab, and what was bound to them."),
+    ("structure", "Experimentally determined 3D structures", "Shapes solved in a lab, and what was bound to them."),
     ("prediction", "AI-predicted shape (AlphaFold)", "How confident the AI is, and where it is unsure."),
     ("partners", "Proteins it works with (STRING)", "Known or predicted partner proteins."),
 ]

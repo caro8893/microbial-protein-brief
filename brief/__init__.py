@@ -5,7 +5,7 @@ How the pieces fit together (read this first):
     sources/     -> one file per database. Each one fetches data and turns it into Facts.
     facts.py     -> what a Fact is: one statement + where it came from + how much to trust it + date.
     collect.py   -> runs every source for one protein and gathers all the Facts in one place.
-    big_picture/ -> hand-checked "organism / why society cares / what we detect" notes.
+    big_picture/ -> curator-checked "organism / why society cares / what we detect" notes.
     report.py    -> lays the Facts out as a report with fixed templates (no AI).
     education.py -> plain-language teaching text about each database and section.
     library.py   -> the Featured Microbial Protein Library and its saved reports.

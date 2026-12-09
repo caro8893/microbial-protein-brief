@@ -91,7 +91,7 @@ TABS = [
 SECTION_TITLES = {
     "identity": "Identity", "organism": "The organism", "society": "Why it matters",
     "detect": "What labs look for", "function": "Function", "location": "Location in the cell",
-    "domains": "Families and domains (InterPro)", "structure": "Lab-measured structures (PDB)",
+    "domains": "Families and domains (InterPro)", "structure": "Experimentally determined structures (PDB)",
     "prediction": "AI-predicted structure (AlphaFold)", "partners": "Functional associations (STRING)",
 }
 PAGES = ["Home", "Featured library", "Methods & data sources"]
@@ -244,7 +244,7 @@ def show_overview_tab(sheet: FactSheet) -> None:
     """At a glance, the organism, why it matters and the key words. Evidence underneath."""
     panel = overview.overview_panel(sheet)
     ui.html(ui.glance_panel(panel))
-    st.caption('Summaries marked "Project draft" were written for this site from the sources '
+    st.caption('Summaries marked "Pending scientific review" were written for this site from the sources '
                "linked beside them and are waiting for the curator's check.")
     if panel["concepts"]:
         with st.expander("What these key concepts mean"):
@@ -557,7 +557,7 @@ the databases, the WHO, the CDC or CARD.
    all matches, optionally filtered by organism.
 2. **Collect records** from UniProt, InterPro, RCSB PDB, AlphaFold DB and STRING. Each fact keeps its
    source link, an evidence label and its retrieval date.
-3. **Add hand-checked context** (organism, public-health importance, lab testing) only where a person
+3. **Add curator-checked context** (organism, public-health importance, lab testing) only where a person
    has checked it against sources such as the CDC, WHO or CARD.
 4. **Lay out the report with fixed templates.** No AI writes the text. The report only repeats what the
    databases say, so it is as reliable as those records; errors in a database will appear here too.
@@ -567,8 +567,8 @@ the databases, the WHO, the CDC or CARD.
 sentences. They are assembled by fixed rules from the facts above plus short explanations written for
 this project and stored in its code ({counts['organisms']} organisms, {counts['proteins']} proteins,
 {counts['domains']} InterPro domains and a {counts['concepts']}-term glossary). Those explanations were drafted from the sources listed beside
-each one, are reviewed by this project's curator, and show their review status: "Hand-checked source"
-once checked, "Project draft" until then. No AI runs when you use this site, and nothing is generated
+each one, are reviewed by this project's curator, and show their review status: "Source-reviewed"
+once checked, "Pending scientific review" until then. No AI runs when you use this site, and nothing is generated
 on the fly. Where no summary exists, the database's own wording is shown and labelled as such.
 
 **Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates,
@@ -597,7 +597,7 @@ assistant then writes is outside this tool's checks.
   in MRSA, are missing).
 - **Automatically assigned and AI-predicted facts can be wrong.** They are labelled so you can weigh them.
 - **Plain-language summaries exist only for part of the library.** Elsewhere the database wording is
-  shown instead, and summaries still waiting for the curator's check are labelled "Project draft".
+  shown instead, and summaries still waiting for the curator's check are labelled "Pending scientific review".
 - **Not for clinical use.** For learning and research, not for treatment decisions.
 
 #### Fair use and limits

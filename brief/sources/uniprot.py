@@ -9,7 +9,7 @@ UniProt is the main catalogue of proteins. We use it twice:
 
 Reviewed entries (Swiss-Prot) were checked by a human curator, so their facts get the
 EXPERT_REVIEWED label. Unreviewed entries (TrEMBL) were filled in by computer rules, so
-their facts get COMPUTER_INFERRED.
+their facts get COMPUTATIONAL.
 """
 
 import re
@@ -170,7 +170,7 @@ def collect(sheet: FactSheet, entry: dict) -> None:
     accession = entry["primaryAccession"]
     url = entry_page(accession)
     source = f"UniProt {accession}"
-    trust = Trust.EXPERT_REVIEWED if is_reviewed(entry) else Trust.COMPUTER_INFERRED
+    trust = Trust.EXPERT_REVIEWED if is_reviewed(entry) else Trust.COMPUTATIONAL
     review_word = ("reviewed (Swiss-Prot): it has been manually annotated by UniProt curators" if is_reviewed(entry)
                    else "unreviewed (TrEMBL): it was annotated automatically and has not been manually reviewed")
 
@@ -201,7 +201,7 @@ def collect(sheet: FactSheet, entry: dict) -> None:
     for start, end in transmembrane_regions(entry):
         sheet.add(Fact("location",
                        f"A short stretch from amino acid {start} to {end} is predicted to cross the membrane, anchoring the protein.",
-                       source, url, Trust.COMPUTER_INFERRED, hint="See 'Topology' under Subcellular location."))
+                       source, url, Trust.COMPUTATIONAL, hint="See 'Topology' under Subcellular location."))
 
     # Remember what the other sources need. These are IDs, not facts for the reader.
     sheet.extras["uniprot"] = {

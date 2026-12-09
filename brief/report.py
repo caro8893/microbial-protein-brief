@@ -62,7 +62,7 @@ def to_markdown(sheet: FactSheet) -> str:
     lines += [f"- **{Trust[name].value}:** {meaning}" for name, meaning in TRUST_EXPLAINED.items()]
     lines += ["", "## Data sources and licences", ""]
     lines += [f"- **{name}** ({d['url']}): {d['license']}" for name, d in DATABASES.items()]
-    lines += ["- Hand-checked notes cite CDC, WHO and CARD pages directly; follow each link for their terms.", ""]
+    lines += ["- Curator-checked notes cite CDC, WHO and CARD pages directly; follow each link for their terms.", ""]
     return "\n".join(lines)
 
 
@@ -78,10 +78,11 @@ PROMPT_CHOICES = [
      "what the records state from what is inferred, and name the evidence for each step."),
     ("Interpret its structure and domains",
      "Explain this protein's domains and 3D structure: what each domain does, how the parts fit "
-     "together, and how much weight a lab-measured structure deserves next to an AI prediction."),
+     "together, and how much weight an experimentally determined structure deserves next to an AI prediction."),
     ("Evaluate its scientific evidence and limitations",
-     "Assess the evidence in this report. Which statements are lab-measured, which are expert-"
-     "reviewed, which are computer-inferred or AI-predicted, and what is missing? Tell me where "
+     "Assess the evidence in this report. Which statements rest on experimental evidence, which "
+     "are expert-reviewed, which are computational annotation or AI-predicted, and what is "
+     "missing? Tell me where "
      "the report is weakest and what I would need to check it."),
     ("Create a study guide and review questions",
      "Turn this report into a study guide: the key points in order, a short glossary, and eight "
@@ -111,7 +112,7 @@ def prompt_for(sheet: FactSheet, choice: str = "") -> str:
         "1. Use only these facts. If my question is not covered by them, say so clearly "
         "instead of guessing.\n"
         "2. Cite the fact ids you use, and keep each fact's evidence label in mind: "
-        "lab-measured and expert-reviewed carry more weight than computer-inferred, "
+        "experimental evidence and expert-reviewed carry more weight than computational annotation, "
         "AI-predicted or project-draft text.\n"
         "3. Keep the retrieval dates in view: database records change.\n"
         "4. End with two or three questions I could explore next, and which database I would "
@@ -129,8 +130,8 @@ def suggested_prompt(sheet: FactSheet) -> str:
         "Please:\n"
         "1. Explain this protein to me in plain language, citing the fact ids you use.\n"
         "2. Use only these facts. If my question is not covered by them, say so clearly instead of guessing.\n"
-        "3. Point out which facts are lab-measured or expert-reviewed, and which are predicted or "
-        "computer-inferred, and what that means for how much to trust them.\n"
+        "3. Point out which facts rest on experimental evidence or expert review, and which are "
+        "predicted or computational annotation, and what that means for how much to trust them.\n"
         "4. Suggest two or three questions I could explore next, and which database I would check for each.\n\n"
         "---\n\n"
         + to_markdown(sheet)

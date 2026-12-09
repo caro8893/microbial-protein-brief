@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Beta-lactamase OXA-48-like (IPR058218); Class D beta-lactamase/transpeptidase (IPR050515).",
    "source_name": "InterPro Q6XEC0",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q6XEC0/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Penicillin-binding protein, transpeptidase (amino acids 48-259).",
    "source_name": "InterPro Q6XEC0",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q6XEC0/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 3HBR (2009) is a lab-measured structure by x-ray diffraction at 1.90 Å resolution: \"Crystal structure of OXA-48 beta-lactamase\".",
+   "text": "PDB 3HBR (2009) is an experimentally determined structure by x-ray diffraction at 1.90 Å resolution: \"Crystal structure of OXA-48 beta-lactamase\".",
    "source_name": "PDB 3HBR",
    "source_url": "https://www.rcsb.org/structure/3HBR",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4S2J (2015) is a lab-measured structure by x-ray diffraction at 2.54 Å resolution: \"OXA-48 in complex with Avibactam at pH 6.5\". Bound small molecules: NXL.",
+   "text": "PDB 4S2J (2015) is an experimentally determined structure by x-ray diffraction at 2.54 Å resolution: \"OXA-48 in complex with Avibactam at pH 6.5\". Bound small molecules: NXL.",
    "source_name": "PDB 4S2J",
    "source_url": "https://www.rcsb.org/structure/4S2J",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4S2K (2015) is a lab-measured structure by x-ray diffraction at 2.10 Å resolution: \"OXA-48 in complex with Avibactam at pH 7.5\". Bound small molecules: NXL.",
+   "text": "PDB 4S2K (2015) is an experimentally determined structure by x-ray diffraction at 2.10 Å resolution: \"OXA-48 in complex with Avibactam at pH 7.5\". Bound small molecules: NXL.",
    "source_name": "PDB 4S2K",
    "source_url": "https://www.rcsb.org/structure/4S2K",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4S2N (2015) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"OXA-48 in complex with Avibactam at pH 8.5\". Bound small molecules: NXL.",
+   "text": "PDB 4S2N (2015) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"OXA-48 in complex with Avibactam at pH 8.5\". Bound small molecules: NXL.",
    "source_name": "PDB 4S2N",
    "source_url": "https://www.rcsb.org/structure/4S2N",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4S2P (2015) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"Crystal structure of unbound OXA-48\".",
+   "text": "PDB 4S2P (2015) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"Crystal structure of unbound OXA-48\".",
    "source_name": "PDB 4S2P",
    "source_url": "https://www.rcsb.org/structure/4S2P",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "110 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/Q6XEC0/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

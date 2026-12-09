@@ -2,7 +2,7 @@
 
 A free, independent educational tool. Type a microbial protein or gene and get a short,
 plain-language report **built only from public science databases**. Every line shows its
-source link, an evidence label (lab-measured, expert-reviewed, AI-predicted...) and the
+source link, an evidence label (experimental evidence, expert-reviewed, AI-predicted...) and the
 date it was retrieved. The text comes from the database records, not from AI. Databases can
 contain errors, so the labels show how each fact was produced. When data is missing, the
 report says so.
@@ -29,7 +29,7 @@ guesses as facts. This tool sits in between:
    | AlphaFold DB | 3D shape predicted by AI, and how confident it is | CC BY 4.0 |
    | STRING | Partner proteins | CC BY 4.0 |
 
-   Plus **hand-checked big-picture notes** (CDC, WHO, CARD): the organism, why society
+   Plus **curator-checked big-picture notes** (CDC, WHO, CARD): the organism, why society
    cares, and what labs test for. These exist only where a person has checked them.
 3. **It lays the facts out with fixed templates**, with short teaching notes for each section.
    Each report opens with a **Quick answer**: what the protein is, what organism it comes
@@ -37,7 +37,7 @@ guesses as facts. This tool sits in between:
    plain sentences come from the facts above plus short explanations written for this project
    and stored in [`brief/curated/`](brief/curated/) (organisms, proteins and InterPro domains).
    They cite their sources and show whether the curator has checked them yet
-   ("Hand-checked source") or not ("Project draft"). No AI runs when you use the site.
+   ("Source-reviewed") or not ("Pending scientific review"). No AI runs when you use the site.
 4. **You can take it further with your own AI.** Download the report, or open the
    "Explore with AI" tab and pick one of five prompts (explain it to a beginner, its
    function, its structure and domains, its evidence and limits, a study guide). The prompt
@@ -65,7 +65,7 @@ the categories, and the full technical category list stays on the Featured libra
 app.py                     the web page: Search, Featured library, Methods & data sources
 brief/facts.py             what a "fact", a "gap" and an "evidence label" are
 brief/sources/             one file per database: uniprot, interpro, pdb, alphafold, string_db
-brief/big_picture/         hand-checked notes about each organism (mecA.yaml)
+brief/big_picture/         curator-checked notes about each organism (mecA.yaml)
 brief/curated/             plain-language summaries: organisms, proteins, domains, concepts
 brief/overview.py          builds the Quick answer and the domains table from facts + summaries
 brief/collect.py           runs every database and gathers the facts

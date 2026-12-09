@@ -56,7 +56,7 @@
    "text": "A short stretch from amino acid 28 to 48 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P08149",
    "source_url": "https://www.uniprot.org/uniprotkb/P08149/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: Peptidoglycan D,D-transpeptidase FtsI (IPR037532); Class D beta-lactamase/transpeptidase (IPR050515).",
    "source_name": "InterPro P08149",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P08149/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "InterPro finds 2 domain(s) in this protein: Penicillin-binding protein, dimerisation domain (amino acids 71-237); Penicillin-binding protein, transpeptidase (amino acids 263-557).",
    "source_name": "InterPro P08149",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P08149/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -103,50 +103,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 3EQU (2008) is a lab-measured structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae\".",
+   "text": "PDB 3EQU (2008) is an experimentally determined structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae\".",
    "source_name": "PDB 3EQU",
    "source_url": "https://www.rcsb.org/structure/3EQU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3EQV (2008) is a lab-measured structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae containing four mutations associated with penicillin resistance\".",
+   "text": "PDB 3EQV (2008) is an experimentally determined structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae containing four mutations associated with penicillin resistance\".",
    "source_name": "PDB 3EQV",
    "source_url": "https://www.rcsb.org/structure/3EQV",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4U3T (2014) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"Crystal structure of the transpeptidase domain of Neisseria gonorrhoeae penicillin-binding protein 2 derived from the penicillin-resistant strain 6140\".",
+   "text": "PDB 4U3T (2014) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"Crystal structure of the transpeptidase domain of Neisseria gonorrhoeae penicillin-binding protein 2 derived from the penicillin-resistant strain 6140\".",
    "source_name": "PDB 4U3T",
    "source_url": "https://www.rcsb.org/structure/4U3T",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5KSH (2017) is a lab-measured structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae containing an A501T mutation associated with cephalosporin resistance\".",
+   "text": "PDB 5KSH (2017) is an experimentally determined structure by x-ray diffraction at 2.40 Å resolution: \"Crystal structure of penicillin-binding protein 2 from Neisseria gonorrhoeae containing an A501T mutation associated with cephalosporin resistance\".",
    "source_name": "PDB 5KSH",
    "source_url": "https://www.rcsb.org/structure/5KSH",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 6HZJ (2019) is a lab-measured structure by x-ray diffraction at 1.43 Å resolution: \"Apo structure of TP domain from clinical penicillin-resistant mutant Neisseria gonorrhoea strain 6140 Penicillin-Binding Protein 2 (PBP2)\".",
+   "text": "PDB 6HZJ (2019) is an experimentally determined structure by x-ray diffraction at 1.43 Å resolution: \"Apo structure of TP domain from clinical penicillin-resistant mutant Neisseria gonorrhoea strain 6140 Penicillin-Binding Protein 2 (PBP2)\".",
    "source_name": "PDB 6HZJ",
    "source_url": "https://www.rcsb.org/structure/6HZJ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "16 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P08149/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -205,8 +205,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

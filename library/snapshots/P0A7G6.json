@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: DNA recombination and repair protein RecA (IPR013765).",
    "source_name": "InterPro P0A7G6",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A7G6/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "InterPro finds 5 domain(s) in this protein: RecA-like, N-terminal (amino acids 9-270); DNA recombination and repair protein RecA-like, ATP-binding domain (amino acids 37-196); AAA+ ATPase domain (amino acids 59-230); DNA recombination and repair protein RecA, monomer-monomer interface (amino acids 201-274); RecA-like, C-terminal (amino acids 273-328).",
    "source_name": "InterPro P0A7G6",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A7G6/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -133,50 +133,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1AA3 (1997) is a lab-measured structure by solution nmr: \"C-TERMINAL DOMAIN OF THE E. COLI RECA, NMR, MINIMIZED AVERAGE STRUCTURE\".",
+   "text": "PDB 1AA3 (1997) is an experimentally determined structure by solution nmr: \"C-TERMINAL DOMAIN OF THE E. COLI RECA, NMR, MINIMIZED AVERAGE STRUCTURE\".",
    "source_name": "PDB 1AA3",
    "source_url": "https://www.rcsb.org/structure/1AA3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1N03 (2003) is a lab-measured structure by electron microscopy at 20.00 Å resolution: \"Model for Active RecA Filament\".",
+   "text": "PDB 1N03 (2003) is an experimentally determined structure by electron microscopy at 20.00 Å resolution: \"Model for Active RecA Filament\".",
    "source_name": "PDB 1N03",
    "source_url": "https://www.rcsb.org/structure/1N03",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1REA (1993) is a lab-measured structure by x-ray diffraction at 2.70 Å resolution: \"STRUCTURE OF THE RECA PROTEIN-ADP COMPLEX\".",
+   "text": "PDB 1REA (1993) is an experimentally determined structure by x-ray diffraction at 2.70 Å resolution: \"STRUCTURE OF THE RECA PROTEIN-ADP COMPLEX\".",
    "source_name": "PDB 1REA",
    "source_url": "https://www.rcsb.org/structure/1REA",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1U94 (2004) is a lab-measured structure by x-ray diffraction at 1.90 Å resolution: \"Crystal Structure of E. Coli RecA in a Compressed Helical Filament Form 2\".",
+   "text": "PDB 1U94 (2004) is an experimentally determined structure by x-ray diffraction at 1.90 Å resolution: \"Crystal Structure of E. Coli RecA in a Compressed Helical Filament Form 2\".",
    "source_name": "PDB 1U94",
    "source_url": "https://www.rcsb.org/structure/1U94",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1U98 (2004) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"Crystal Structure of E. coli RecA in a Compressed Helical Filament Form3\".",
+   "text": "PDB 1U98 (2004) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"Crystal Structure of E. coli RecA in a Compressed Helical Filament Form3\".",
    "source_name": "PDB 1U98",
    "source_url": "https://www.rcsb.org/structure/1U98",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "24 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A7G6/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -226,7 +226,7 @@
    "text": "STRING reports a functional association with umuD (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
@@ -236,7 +236,7 @@
    "text": "STRING reports a functional association with lexA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -246,7 +246,7 @@
    "text": "STRING reports a functional association with recX (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "STRING reports a functional association with umuC (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -266,7 +266,7 @@
    "text": "STRING reports a functional association with polA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2699",
    "source_url": "https://string-db.org/network/511145.b2699",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -275,8 +275,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

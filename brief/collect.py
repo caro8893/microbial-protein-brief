@@ -25,7 +25,7 @@ def build_factsheet(accession: str, progress=lambda message: None) -> FactSheet:
     info = sheet.extras["uniprot"]
 
     steps = [  # (what we tell the reader, which section, database name, the work itself)
-        ("Checking hand-checked big-picture notes...", "organism", "Hand-checked notes",
+        ("Checking curator-checked big-picture notes...", "organism", "Curator-checked notes",
          lambda: big_picture.collect(sheet, accession, info["gene"])),
         ("Reading InterPro (domains)...", "domains", "InterPro", lambda: interpro.collect(sheet, accession)),
         ("Reading PDB (measured structures)...", "structure", "RCSB PDB", lambda: pdb.collect(sheet, info["pdb_ids"])),

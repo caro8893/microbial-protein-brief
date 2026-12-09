@@ -46,7 +46,7 @@
    "text": "A short stretch from amino acid 23 to 42 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -56,7 +56,7 @@
    "text": "A short stretch from amino acid 57 to 75 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "A short stretch from amino acid 93 to 109 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "A short stretch from amino acid 121 to 140 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 148 to 167 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 186 to 204 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "A short stretch from amino acid 217 to 236 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02945",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "InterPro places this protein in the family: Archaeal/bacterial/fungal rhodopsins (IPR001425).",
    "source_name": "InterPro P02945",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P02945/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -133,50 +133,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1AP9 (1998) is a lab-measured structure by x-ray diffraction at 2.35 Å resolution: \"X-RAY STRUCTURE OF BACTERIORHODOPSIN FROM MICROCRYSTALS GROWN IN LIPIDIC CUBIC PHASES\". Bound small molecules: RET.",
+   "text": "PDB 1AP9 (1998) is an experimentally determined structure by x-ray diffraction at 2.35 Å resolution: \"X-RAY STRUCTURE OF BACTERIORHODOPSIN FROM MICROCRYSTALS GROWN IN LIPIDIC CUBIC PHASES\". Bound small molecules: RET.",
    "source_name": "PDB 1AP9",
    "source_url": "https://www.rcsb.org/structure/1AP9",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1AT9 (1998) is a lab-measured structure by electron crystallography at 2.80 Å resolution: \"STRUCTURE OF BACTERIORHODOPSIN AT 3.0 ANGSTROM DETERMINED BY ELECTRON CRYSTALLOGRAPHY\". Bound small molecules: RET.",
+   "text": "PDB 1AT9 (1998) is an experimentally determined structure by electron crystallography at 2.80 Å resolution: \"STRUCTURE OF BACTERIORHODOPSIN AT 3.0 ANGSTROM DETERMINED BY ELECTRON CRYSTALLOGRAPHY\". Bound small molecules: RET.",
    "source_name": "PDB 1AT9",
    "source_url": "https://www.rcsb.org/structure/1AT9",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1BCT (1994) is a lab-measured structure by solution nmr: \"THREE-DIMENSIONAL STRUCTURE OF PROTEOLYTIC FRAGMENT 163-231 OF BACTERIOOPSIN DETERMINED FROM NUCLEAR MAGNETIC RESONANCE DATA IN SOLUTION\".",
+   "text": "PDB 1BCT (1994) is an experimentally determined structure by solution nmr: \"THREE-DIMENSIONAL STRUCTURE OF PROTEOLYTIC FRAGMENT 163-231 OF BACTERIOOPSIN DETERMINED FROM NUCLEAR MAGNETIC RESONANCE DATA IN SOLUTION\".",
    "source_name": "PDB 1BCT",
    "source_url": "https://www.rcsb.org/structure/1BCT",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1BHA (1994) is a lab-measured structure by solution nmr: \"THREE-DIMENSIONAL STRUCTURE OF (1-71) BACTERIOOPSIN SOLUBILIZED IN METHANOL-CHLOROFORM AND SDS MICELLES DETERMINED BY 15N-1H HETERONUCLEAR NMR SPECTROSCOPY\".",
+   "text": "PDB 1BHA (1994) is an experimentally determined structure by solution nmr: \"THREE-DIMENSIONAL STRUCTURE OF (1-71) BACTERIOOPSIN SOLUBILIZED IN METHANOL-CHLOROFORM AND SDS MICELLES DETERMINED BY 15N-1H HETERONUCLEAR NMR SPECTROSCOPY\".",
    "source_name": "PDB 1BHA",
    "source_url": "https://www.rcsb.org/structure/1BHA",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1BHB (1994) is a lab-measured structure by solution nmr: \"Three-dimensional structure of (1-71) bacterioopsin solubilized in methanol-chloroform and SDS micelles determined by 15N-1H heteronuclear NMR spectroscopy\".",
+   "text": "PDB 1BHB (1994) is an experimentally determined structure by solution nmr: \"Three-dimensional structure of (1-71) bacterioopsin solubilized in methanol-chloroform and SDS micelles determined by 15N-1H heteronuclear NMR spectroscopy\".",
    "source_name": "PDB 1BHB",
    "source_url": "https://www.rcsb.org/structure/1BHB",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "174 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P02945/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -236,7 +236,7 @@
    "text": "STRING reports a functional association with ggt (combined score 0.89 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 64091.VNG_1467G",
    "source_url": "https://string-db.org/network/64091.VNG_1467G",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -246,7 +246,7 @@
    "text": "STRING reports a functional association with brp (combined score 0.85 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 64091.VNG_1467G",
    "source_url": "https://string-db.org/network/64091.VNG_1467G",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "STRING reports a functional association with bat (combined score 0.85 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 64091.VNG_1467G",
    "source_url": "https://string-db.org/network/64091.VNG_1467G",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -266,7 +266,7 @@
    "text": "STRING reports a functional association with brz (combined score 0.84 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 64091.VNG_1467G",
    "source_url": "https://string-db.org/network/64091.VNG_1467G",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -276,7 +276,7 @@
    "text": "STRING reports a functional association with htr1 (combined score 0.75 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 64091.VNG_1467G",
    "source_url": "https://string-db.org/network/64091.VNG_1467G",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F28",
    "retrieved": "2026-12-07"
@@ -285,8 +285,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

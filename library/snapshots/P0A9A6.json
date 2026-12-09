@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Cell division protein FtsZ (IPR000158); Tubulin-like protein FtsZ/CetZ (IPR045061).",
    "source_name": "InterPro P0A9A6",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A9A6/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 3 domain(s) in this protein: Tubulin/FtsZ, GTPase domain (amino acids 12-232); Tubulin/FtsZ, 2-layer sandwich domain (amino acids 206-324); Cell division protein FtsZ, C-terminal (amino acids 221-315).",
    "source_name": "InterPro P0A9A6",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A9A6/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -103,50 +103,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1F47 (2001) is a lab-measured structure by x-ray diffraction at 1.95 Å resolution: \"THE BACTERIAL CELL-DIVISION PROTEIN ZIPA AND ITS INTERACTION WITH AN FTSZ FRAGMENT REVEALED BY X-RAY CRYSTALLOGRAPHY\".",
+   "text": "PDB 1F47 (2001) is an experimentally determined structure by x-ray diffraction at 1.95 Å resolution: \"THE BACTERIAL CELL-DIVISION PROTEIN ZIPA AND ITS INTERACTION WITH AN FTSZ FRAGMENT REVEALED BY X-RAY CRYSTALLOGRAPHY\".",
    "source_name": "PDB 1F47",
    "source_url": "https://www.rcsb.org/structure/1F47",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5HAW (2016) is a lab-measured structure by x-ray diffraction at 1.89 Å resolution: \"structures of the NO factor SlmA bound to DNA and the cytoskeletal cell division protein FtsZ\".",
+   "text": "PDB 5HAW (2016) is an experimentally determined structure by x-ray diffraction at 1.89 Å resolution: \"structures of the NO factor SlmA bound to DNA and the cytoskeletal cell division protein FtsZ\".",
    "source_name": "PDB 5HAW",
    "source_url": "https://www.rcsb.org/structure/5HAW",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5HBU (2016) is a lab-measured structure by x-ray diffraction at 2.60 Å resolution: \"Structure of the E. coli nucleoid occlusion protein SlmA bound to DNA and the C-terminal tail of the cytoskeletal cell division protein FtsZ\".",
+   "text": "PDB 5HBU (2016) is an experimentally determined structure by x-ray diffraction at 2.60 Å resolution: \"Structure of the E. coli nucleoid occlusion protein SlmA bound to DNA and the C-terminal tail of the cytoskeletal cell division protein FtsZ\".",
    "source_name": "PDB 5HBU",
    "source_url": "https://www.rcsb.org/structure/5HBU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5HSZ (2016) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"Structure of the K. pneumonia SlmA protein bound to the C-terminal tail of the cytoskeletal cell division protein FtsZ\".",
+   "text": "PDB 5HSZ (2016) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"Structure of the K. pneumonia SlmA protein bound to the C-terminal tail of the cytoskeletal cell division protein FtsZ\".",
    "source_name": "PDB 5HSZ",
    "source_url": "https://www.rcsb.org/structure/5HSZ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5K58 (2016) is a lab-measured structure by x-ray diffraction at 2.77 Å resolution: \"Structure of the K. pneumonia SlmA-DNA complex bound to the C-terminal of the cell division protein FtsZ\".",
+   "text": "PDB 5K58 (2016) is an experimentally determined structure by x-ray diffraction at 2.77 Å resolution: \"Structure of the K. pneumonia SlmA-DNA complex bound to the C-terminal of the cell division protein FtsZ\".",
    "source_name": "PDB 5K58",
    "source_url": "https://www.rcsb.org/structure/5K58",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "11 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A9A6/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -216,7 +216,7 @@
    "text": "STRING reports a functional association with ftsQ (combined score 1.00 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0095",
    "source_url": "https://string-db.org/network/511145.b0095",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F22",
    "retrieved": "2026-12-07"
@@ -226,7 +226,7 @@
    "text": "STRING reports a functional association with ftsA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0095",
    "source_url": "https://string-db.org/network/511145.b0095",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
@@ -236,7 +236,7 @@
    "text": "STRING reports a functional association with zipA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0095",
    "source_url": "https://string-db.org/network/511145.b0095",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -246,7 +246,7 @@
    "text": "STRING reports a functional association with ftsI (combined score 1.00 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0095",
    "source_url": "https://string-db.org/network/511145.b0095",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "STRING reports a functional association with ftsW (combined score 1.00 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0095",
    "source_url": "https://string-db.org/network/511145.b0095",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -265,8 +265,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

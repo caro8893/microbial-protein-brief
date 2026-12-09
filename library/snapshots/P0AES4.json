@@ -76,7 +76,7 @@
    "text": "InterPro places this protein in the family: DNA gyrase, subunit A (IPR005743); Type II DNA Topoisomerases (IPR050220).",
    "source_name": "InterPro P0AES4",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AES4/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: DNA topoisomerase, type IIA, domain A (amino acids 11-533).",
    "source_name": "InterPro P0AES4",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AES4/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -103,50 +103,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1AB4 (1998) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"59KDA FRAGMENT OF GYRASE A FROM E. COLI\".",
+   "text": "PDB 1AB4 (1998) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"59KDA FRAGMENT OF GYRASE A FROM E. COLI\".",
    "source_name": "PDB 1AB4",
    "source_url": "https://www.rcsb.org/structure/1AB4",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1X75 (2005) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"CcdB:GyrA14 complex\".",
+   "text": "PDB 1X75 (2005) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"CcdB:GyrA14 complex\".",
    "source_name": "PDB 1X75",
    "source_url": "https://www.rcsb.org/structure/1X75",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ZI0 (2005) is a lab-measured structure by x-ray diffraction at 2.60 Å resolution: \"A Superhelical Spiral in Escherichia coli DNA Gyrase A C-terminal Domain Imparts Unidirectional Supercoiling Bias\".",
+   "text": "PDB 1ZI0 (2005) is an experimentally determined structure by x-ray diffraction at 2.60 Å resolution: \"A Superhelical Spiral in Escherichia coli DNA Gyrase A C-terminal Domain Imparts Unidirectional Supercoiling Bias\".",
    "source_name": "PDB 1ZI0",
    "source_url": "https://www.rcsb.org/structure/1ZI0",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2Y3P (2010) is a lab-measured structure by x-ray diffraction at 2.62 Å resolution: \"Crystal structure of N-terminal domain of GyrA with the antibiotic simocyclinone D8\". Bound small molecules: SM8.",
+   "text": "PDB 2Y3P (2010) is an experimentally determined structure by x-ray diffraction at 2.62 Å resolution: \"Crystal structure of N-terminal domain of GyrA with the antibiotic simocyclinone D8\". Bound small molecules: SM8.",
    "source_name": "PDB 2Y3P",
    "source_url": "https://www.rcsb.org/structure/2Y3P",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3NUH (2010) is a lab-measured structure by x-ray diffraction at 3.10 Å resolution: \"A domain insertion in E. coli GyrB adopts a novel fold that plays a critical role in gyrase function\".",
+   "text": "PDB 3NUH (2010) is an experimentally determined structure by x-ray diffraction at 3.10 Å resolution: \"A domain insertion in E. coli GyrB adopts a novel fold that plays a critical role in gyrase function\".",
    "source_name": "PDB 3NUH",
    "source_url": "https://www.rcsb.org/structure/3NUH",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "20 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AES4/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -236,7 +236,7 @@
    "text": "STRING reports a functional association with parE (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2231",
    "source_url": "https://string-db.org/network/511145.b2231",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -246,7 +246,7 @@
    "text": "STRING reports a functional association with gyrB (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2231",
    "source_url": "https://string-db.org/network/511145.b2231",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "STRING reports a functional association with parC (combined score 0.98 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2231",
    "source_url": "https://string-db.org/network/511145.b2231",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -266,7 +266,7 @@
    "text": "STRING reports a functional association with rpoB (combined score 0.97 on a 0-1 scale), based mainly on co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2231",
    "source_url": "https://string-db.org/network/511145.b2231",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -276,7 +276,7 @@
    "text": "STRING reports a functional association with recA (combined score 0.97 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b2231",
    "source_url": "https://string-db.org/network/511145.b2231",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F28",
    "retrieved": "2026-12-07"
@@ -285,8 +285,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

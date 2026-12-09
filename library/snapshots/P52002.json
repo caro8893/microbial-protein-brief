@@ -66,7 +66,7 @@
    "text": "A short stretch from amino acid 10 to 28 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "A short stretch from amino acid 340 to 359 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 366 to 385 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 392 to 413 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "A short stretch from amino acid 442 to 460 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "A short stretch from amino acid 474 to 496 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "A short stretch from amino acid 539 to 557 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "A short stretch from amino acid 872 to 891 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "A short stretch from amino acid 898 to 917 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "A short stretch from amino acid 924 to 945 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "A short stretch from amino acid 973 to 991 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "A short stretch from amino acid 1005 to 1027 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P52002",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "InterPro places this protein in the family: Multidrug resistance protein MdtF-like (IPR004764); Acriflavin resistance protein (IPR001036).",
    "source_name": "InterPro P52002",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P52002/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -203,50 +203,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 21FO (2026) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"CYMAL-7-bound MexB\".",
+   "text": "PDB 21FO (2026) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"CYMAL-7-bound MexB\".",
    "source_name": "PDB 21FO",
    "source_url": "https://www.rcsb.org/structure/21FO",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 21FP (2026) is a lab-measured structure by x-ray diffraction at 2.89 Å resolution: \"Chloramphenicol-bound MexB\".",
+   "text": "PDB 21FP (2026) is an experimentally determined structure by x-ray diffraction at 2.89 Å resolution: \"Chloramphenicol-bound MexB\".",
    "source_name": "PDB 21FP",
    "source_url": "https://www.rcsb.org/structure/21FP",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 22XK (2026) is a lab-measured structure by electron microscopy at 3.60 Å resolution: \"MexBYB-Ka asymmetry\".",
+   "text": "PDB 22XK (2026) is an experimentally determined structure by electron microscopy at 3.60 Å resolution: \"MexBYB-Ka asymmetry\".",
    "source_name": "PDB 22XK",
    "source_url": "https://www.rcsb.org/structure/22XK",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 22XM (2026) is a lab-measured structure by electron microscopy at 3.55 Å resolution: \"MexBYB-Ka symmetry-like\".",
+   "text": "PDB 22XM (2026) is an experimentally determined structure by electron microscopy at 3.55 Å resolution: \"MexBYB-Ka symmetry-like\".",
    "source_name": "PDB 22XM",
    "source_url": "https://www.rcsb.org/structure/22XM",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2V50 (2009) is a lab-measured structure by x-ray diffraction at 3.00 Å resolution: \"The Missing Part of the Bacterial MexAB-OprM System: Structural determination of the Multidrug Exporter MexB\".",
+   "text": "PDB 2V50 (2009) is an experimentally determined structure by x-ray diffraction at 3.00 Å resolution: \"The Missing Part of the Bacterial MexAB-OprM System: Structural determination of the Multidrug Exporter MexB\".",
    "source_name": "PDB 2V50",
    "source_url": "https://www.rcsb.org/structure/2V50",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "13 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P52002/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -316,7 +316,7 @@
    "text": "STRING reports a functional association with mexA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F32",
    "retrieved": "2026-12-07"
@@ -326,7 +326,7 @@
    "text": "STRING reports a functional association with oprM (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F33",
    "retrieved": "2026-12-07"
@@ -336,7 +336,7 @@
    "text": "STRING reports a functional association with opmQ (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F34",
    "retrieved": "2026-12-07"
@@ -346,7 +346,7 @@
    "text": "STRING reports a functional association with oprJ (combined score 0.99 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F35",
    "retrieved": "2026-12-07"
@@ -356,7 +356,7 @@
    "text": "STRING reports a functional association with PA4974 (combined score 0.99 on a 0-1 scale), based mainly on curated databases. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0426",
    "source_url": "https://string-db.org/network/208964.PA0426",
-   "trust": "TEXT_MINED",
+   "trust": "EXPERT_REVIEWED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F36",
    "retrieved": "2026-12-07"
@@ -365,8 +365,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

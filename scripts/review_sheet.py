@@ -65,7 +65,7 @@ def flagged_section() -> list[str]:
         if words:
             found = True
             lines.append(f"- **{ipr}** (domain): strong wording ({', '.join(words)}) for a "
-                         "computer-inferred match.")
+                         "computational annotation.")
     if not found:
         lines.append("- Nothing flagged by the word check.")
     lines += ["", "Known limits of this check: it looks at wording only. It cannot tell whether a",
@@ -80,8 +80,8 @@ def main() -> None:
         "",
         "Everything below was drafted for this project from the sources listed. Nothing here",
         "is shown as checked until you say so. While a file's status is `draft`, the app",
-        "labels its text **Project draft**; once a file says `status: verified` with a",
-        "`checked_on` date, the same text is labelled **Hand-checked source**.",
+        "labels its text **Pending scientific review**; once a file says `status: verified` with a",
+        "`checked_on` date, the same text is labelled **Source-reviewed**.",
         "",
         f"Counts: {counts['organisms']} organisms, {counts['proteins']} proteins, "
         f"{counts['domains']} InterPro domains.",

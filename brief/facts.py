@@ -16,16 +16,41 @@ from enum import Enum
 
 
 class Trust(str, Enum):
-    """How a fact was produced. Shown to readers so they know how much to rely on it."""
+    """How a fact was produced. Shown to readers so they know how much to rely on it.
 
-    LAB_MEASURED = "Lab-measured"            # e.g. an X-ray structure in the PDB
-    EXPERT_REVIEWED = "Expert-reviewed"      # e.g. a reviewed (Swiss-Prot) UniProt entry
-    HAND_CHECKED = "Hand-checked source"     # e.g. CDC / WHO facts we verified ourselves
-    COMPUTER_INFERRED = "Computer-inferred"  # e.g. an unreviewed UniProt entry, domain scans
-    AI_PREDICTED = "AI-predicted"            # e.g. an AlphaFold structure
-    CURATED_DRAFT = "Project draft"          # plain-language text written for this project,
-                                             # from the sources shown, not yet curator-checked
-    TEXT_MINED = "Mixed evidence"        # e.g. STRING links partly from reading papers
+    These seven labels are the project's agreed vocabulary, plus one honest escape hatch:
+    where the kind of evidence cannot be worked out from what the source gives us, the fact
+    says so (UNSPECIFIED) instead of being filed under a label it has not earned.
+
+    Evidence type (how something was found out) is separate from database curation (who
+    checked the record) and from this project's own editorial review. A fact can be, for
+    example, computational in origin and still sit in an expert-reviewed database; the
+    label names the strongest thing that can honestly be said about this statement.
+    """
+
+    EXPERIMENTAL = "Experimental evidence"       # e.g. a measured structure in the PDB
+    EXPERT_REVIEWED = "Expert-reviewed"          # e.g. a reviewed (Swiss-Prot) UniProt entry
+    SOURCE_REVIEWED = "Source-reviewed"          # checked by the curator against its sources
+    COMPUTATIONAL = "Computational annotation"   # annotation rules, signature matches
+    AI_PREDICTED = "AI-predicted"                # e.g. an AlphaFold structure
+    PENDING_REVIEW = "Pending scientific review"  # project text awaiting the curator's check
+    MIXED = "Mixed evidence"                     # several kinds of evidence together
+    UNSPECIFIED = "Evidence type unspecified"    # not a classification: we could not tell
+
+
+# Labels used by snapshots saved before the vocabulary was agreed, so old files still load.
+LEGACY_TRUST_NAMES = {
+    "LAB_MEASURED": Trust.EXPERIMENTAL,
+    "HAND_CHECKED": Trust.SOURCE_REVIEWED,
+    "COMPUTER_INFERRED": Trust.COMPUTATIONAL,
+    "CURATED_DRAFT": Trust.PENDING_REVIEW,
+    "TEXT_MINED": Trust.MIXED,
+}
+
+
+def read_trust(name: str) -> Trust:
+    """The Trust a saved file names, old spellings included."""
+    return LEGACY_TRUST_NAMES.get(name) or Trust[name]
 
 
 @dataclass
@@ -39,7 +64,7 @@ class Fact:
     trust: Trust       # how it was produced
     hint: str = ""     # optional "where to look" tip for readers who click the link
     id: str = ""       # filled in later (F1, F2, ...) so a reader can point to it
-    retrieved: str = ""  # the date we fetched it (or hand-checked it), e.g. "2026-12-07"
+    retrieved: str = ""  # the date we fetched it (or checked it by hand), e.g. "2026-12-07"
 
 
 @dataclass
@@ -83,14 +108,14 @@ class FactSheet:
     @classmethod
     def from_dict(cls, data: dict) -> "FactSheet":
         sheet = cls(data["accession"], extras=data.get("extras", {}))
-        sheet.facts = [Fact(**{**f, "trust": Trust[f["trust"]]}) for f in data["facts"]]
+        sheet.facts = [Fact(**{**f, "trust": read_trust(f["trust"])}) for f in data["facts"]]
         sheet.gaps = [Gap(**g) for g in data["gaps"]]
         return sheet
 
     @property
     def retrieved_on(self) -> str:
         """The date the database facts were fetched (the newest date on any fact)."""
-        dates = [f.retrieved for f in self.facts if f.trust != Trust.HAND_CHECKED]
+        dates = [f.retrieved for f in self.facts if f.trust != Trust.SOURCE_REVIEWED]
         return max(dates) if dates else today()
 
 

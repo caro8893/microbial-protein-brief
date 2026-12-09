@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: NifH/frxC family (IPR000392); Nitrogenase iron protein NifH (IPR005977).",
    "source_name": "InterPro P00459",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00459/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -73,50 +73,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1DE0 (2000) is a lab-measured structure by x-ray diffraction at 2.40 Å resolution: \"MODULATING THE MIDPOINT POTENTIAL OF THE [4FE-4S] CLUSTER OF THE NITROGENASE FE PROTEIN\". Bound small molecules: SF4.",
+   "text": "PDB 1DE0 (2000) is an experimentally determined structure by x-ray diffraction at 2.40 Å resolution: \"MODULATING THE MIDPOINT POTENTIAL OF THE [4FE-4S] CLUSTER OF THE NITROGENASE FE PROTEIN\". Bound small molecules: SF4.",
    "source_name": "PDB 1DE0",
    "source_url": "https://www.rcsb.org/structure/1DE0",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1FP6 (2001) is a lab-measured structure by x-ray diffraction at 2.15 Å resolution: \"THE NITROGENASE FE PROTEIN FROM AZOTOBACTER VINELANDII COMPLEXED WITH MGADP\". Bound small molecules: ADP, SF4.",
+   "text": "PDB 1FP6 (2001) is an experimentally determined structure by x-ray diffraction at 2.15 Å resolution: \"THE NITROGENASE FE PROTEIN FROM AZOTOBACTER VINELANDII COMPLEXED WITH MGADP\". Bound small molecules: ADP, SF4.",
    "source_name": "PDB 1FP6",
    "source_url": "https://www.rcsb.org/structure/1FP6",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1G1M (2001) is a lab-measured structure by x-ray diffraction at 2.25 Å resolution: \"ALL-FERROUS NITROGENASE IRON PROTEIN FROM AZOTOBACTER VINELANDII\". Bound small molecules: SF4.",
+   "text": "PDB 1G1M (2001) is an experimentally determined structure by x-ray diffraction at 2.25 Å resolution: \"ALL-FERROUS NITROGENASE IRON PROTEIN FROM AZOTOBACTER VINELANDII\". Bound small molecules: SF4.",
    "source_name": "PDB 1G1M",
    "source_url": "https://www.rcsb.org/structure/1G1M",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1G20 (2001) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"MGATP-BOUND AND NUCLEOTIDE-FREE STRUCTURES OF A NITROGENASE PROTEIN COMPLEX BETWEEN LEU127DEL-FE PROTEIN AND THE MOFE PROTEIN\". Bound small molecules: 1CL, CFM, HCA, SF4.",
+   "text": "PDB 1G20 (2001) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"MGATP-BOUND AND NUCLEOTIDE-FREE STRUCTURES OF A NITROGENASE PROTEIN COMPLEX BETWEEN LEU127DEL-FE PROTEIN AND THE MOFE PROTEIN\". Bound small molecules: 1CL, CFM, HCA, SF4.",
    "source_name": "PDB 1G20",
    "source_url": "https://www.rcsb.org/structure/1G20",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1G21 (2001) is a lab-measured structure by x-ray diffraction at 3.00 Å resolution: \"MGATP-BOUND AND NUCLEOTIDE-FREE STRUCTURES OF A NITROGENASE PROTEIN COMPLEX BETWEEN LEU127DEL-FE PROTEIN AND THE MOFE PROTEIN\". Bound small molecules: 1CL, ATP, CFM, HCA, SF4.",
+   "text": "PDB 1G21 (2001) is an experimentally determined structure by x-ray diffraction at 3.00 Å resolution: \"MGATP-BOUND AND NUCLEOTIDE-FREE STRUCTURES OF A NITROGENASE PROTEIN COMPLEX BETWEEN LEU127DEL-FE PROTEIN AND THE MOFE PROTEIN\". Bound small molecules: 1CL, ATP, CFM, HCA, SF4.",
    "source_name": "PDB 1G21",
    "source_url": "https://www.rcsb.org/structure/1G21",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "54 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P00459/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -165,8 +165,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

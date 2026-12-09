@@ -56,7 +56,7 @@
    "text": "A short stretch from amino acid 4 to 24 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P07944",
    "source_url": "https://www.uniprot.org/uniprotkb/P07944/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "Staphylococcus aureus (staph) lives on the skin and in the nose of about one in three people, usually without harm.",
    "source_name": "CDC",
    "source_url": "https://www.cdc.gov/mrsa/about/",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F7",
    "retrieved": "2026-12-06"
@@ -76,7 +76,7 @@
    "text": "Staph can cause skin infections, bloodstream infections, pneumonia, heart-valve infections and bone infections.",
    "source_name": "CDC",
    "source_url": "https://www.cdc.gov/staphylococcus-aureus/about",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F8",
    "retrieved": "2026-12-06"
@@ -86,7 +86,7 @@
    "text": "MRSA is a type of staph that is resistant to several antibiotics, and anyone can carry it.",
    "source_name": "CDC",
    "source_url": "https://www.cdc.gov/mrsa/about/",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F9",
    "retrieved": "2026-12-06"
@@ -96,7 +96,7 @@
    "text": "The WHO lists methicillin-resistant Staphylococcus aureus as a high-priority drug-resistant bacterium on its 2024 Bacterial Priority Pathogens List.",
    "source_name": "WHO",
    "source_url": "https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F10",
    "retrieved": "2026-12-06"
@@ -106,7 +106,7 @@
    "text": "MRSA spreads in hospitals and in the community; people at higher risk include athletes, students, military personnel, hospital patients, people with surgery or implanted devices, and people who inject drugs.",
    "source_name": "CDC",
    "source_url": "https://www.cdc.gov/mrsa/about/",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F11",
    "retrieved": "2026-12-06"
@@ -116,7 +116,7 @@
    "text": "The mecA gene encodes a replacement penicillin-binding protein that lets Staphylococcus build its cell wall in the presence of beta-lactam antibiotics; it spreads by horizontal gene transfer and is commonly associated with MRSA.",
    "source_name": "CARD (mecA)",
    "source_url": "https://card.mcmaster.ca/ontology/36911",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F12",
    "retrieved": "2026-12-06"
@@ -126,7 +126,7 @@
    "text": "You cannot tell whether an infection is MRSA by looking at it; a lab must test a sample.",
    "source_name": "CDC",
    "source_url": "https://www.cdc.gov/mrsa/about/",
-   "trust": "HAND_CHECKED",
+   "trust": "SOURCE_REVIEWED",
    "hint": "",
    "id": "F13",
    "retrieved": "2026-12-06"
@@ -136,7 +136,7 @@
    "text": "InterPro places this protein in the family: Class D beta-lactamase/transpeptidase (IPR050515).",
    "source_name": "InterPro P07944",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P07944/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "InterPro finds 3 domain(s) in this protein: Penicillin-binding protein 3-like, N-terminal domain (amino acids 34-140); Penicillin-binding protein, dimerisation domain (amino acids 148-328); Penicillin-binding protein, transpeptidase (amino acids 347-659).",
    "source_name": "InterPro P07944",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P07944/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -241,7 +241,7 @@
   {
    "section": "structure",
    "source_name": "PDB",
-   "reason": "No lab-measured 3D structure is linked to this UniProt entry."
+   "reason": "No experimentally determined 3D structure is linked to this UniProt entry."
   },
   {
    "section": "partners",

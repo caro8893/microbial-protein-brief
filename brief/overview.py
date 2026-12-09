@@ -39,8 +39,8 @@ class Line:
 
 
 def _curated_trust(summary: curated.Summary) -> Trust:
-    """Checked text counts as hand-checked; an unchecked draft gets its own label."""
-    return Trust.HAND_CHECKED if summary.verified else Trust.CURATED_DRAFT
+    """Text the curator has checked against its sources; an unchecked draft says so."""
+    return Trust.SOURCE_REVIEWED if summary.verified else Trust.PENDING_REVIEW
 
 
 def _from_curated(question: str, summary: curated.Summary, extra_sources=()) -> Line:
@@ -78,7 +78,7 @@ def identity_line(sheet: FactSheet) -> Line:
     return Line(
         "What is this protein?",
         f"{name}{gene} from {organism}. It is {length}, and UniProt {sheet.accession} is {reviewed}.",
-        Trust.EXPERT_REVIEWED if info.get("reviewed") else Trust.COMPUTER_INFERRED,
+        Trust.EXPERT_REVIEWED if info.get("reviewed") else Trust.COMPUTATIONAL,
         [{"name": f"UniProt {sheet.accession}",
           "url": f"https://www.uniprot.org/uniprotkb/{sheet.accession}/entry"}],
         identity[0].retrieved if identity else sheet.retrieved_on,
@@ -97,7 +97,7 @@ def organism_line(sheet: FactSheet) -> Line:
                    "url": f"https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id={taxon}"}]
                  if taxon else [])
         return _from_curated(question, summary, extra)
-    hand_checked = [f for f in sheet.by_section("organism") if f.trust == Trust.HAND_CHECKED]
+    hand_checked = [f for f in sheet.by_section("organism") if f.trust == Trust.SOURCE_REVIEWED]
     return _from_facts(question, hand_checked) or _missing(
         question,
         f"No checked plain-language summary of {info.get('organism', 'this organism')} exists yet. "
@@ -155,10 +155,10 @@ def structure_line(sheet: FactSheet) -> Line:
     question = "Do we know its 3D shape?"
     sources, parts, trust = [], [], None
     if pdb_ids:
-        parts.append(f"{len(pdb_ids)} lab-measured structure{'s' if len(pdb_ids) != 1 else ''} "
+        parts.append(f"{len(pdb_ids)} experimentally determined structure{'s' if len(pdb_ids) != 1 else ''} "
                      f"in the PDB (for example {pdb_ids[0]})")
         sources.append({"name": f"PDB {pdb_ids[0]}", "url": f"https://www.rcsb.org/structure/{pdb_ids[0]}"})
-        trust = Trust.LAB_MEASURED
+        trust = Trust.EXPERIMENTAL
     if plddt:
         mean = sum(plddt) / len(plddt)
         parts.append(f"an AlphaFold prediction with an average confidence (pLDDT) of {mean:.0f} out of 100")
@@ -166,7 +166,7 @@ def structure_line(sheet: FactSheet) -> Line:
                         "url": f"https://alphafold.ebi.ac.uk/entry/{sheet.accession}"})
         trust = trust or Trust.AI_PREDICTED
     if not parts:
-        return _missing(question, "No lab-measured structure in the PDB and no AlphaFold model "
+        return _missing(question, "No experimentally determined structure in the PDB and no AlphaFold model "
                                   "were found for this entry.")
     joined = " and ".join(parts)
     return Line(question, f"There {'is' if len(parts) == 1 else 'are'} {joined}.", trust,
@@ -243,9 +243,9 @@ def domain_table(sheet: FactSheet) -> list[dict]:
             "plain_status": status,
             "plain_note": summary.status_note if summary else "",
             # What a reader should make of the row: the match itself is computational.
-            "evidence": ("InterPro match (computer-inferred) · plain wording hand-checked"
+            "evidence": ("InterPro match (computational annotation) · plain wording checked by the curator"
                          if status == curated.VERIFIED else
-                         "InterPro match (computer-inferred) · plain wording is a project draft"
+                         "InterPro match (computational annotation) · plain wording is pending review"
                          if status else
                          "InterPro match (computer-inferred) · InterPro's own wording"),
             "original": originals.get(d["ipr"], ""),

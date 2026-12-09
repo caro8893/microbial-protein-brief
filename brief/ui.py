@@ -24,10 +24,15 @@ NAVY = "#1b3a5c"
 TEAL = "#2f7f7a"
 OFF_WHITE = "#f8f7f3"
 
-TRUST_COLOURS = {  # dark enough for white text (contrast ratio at least 4.5:1)
-    Trust.LAB_MEASURED: "#1b6e3a", Trust.EXPERT_REVIEWED: "#1f4f99", Trust.HAND_CHECKED: "#5b3a9e",
-    Trust.COMPUTER_INFERRED: "#8a5300", Trust.AI_PREDICTED: "#a83226", Trust.TEXT_MINED: "#5a6670",
-    Trust.CURATED_DRAFT: "#6b5330",
+TRUST_COLOURS = {  # a restrained scientific palette; each is dark enough for white text
+    Trust.EXPERIMENTAL: "#1b6e3a",      # forest green
+    Trust.EXPERT_REVIEWED: "#1f4f99",   # navy blue
+    Trust.SOURCE_REVIEWED: "#1f5d59",   # teal
+    Trust.COMPUTATIONAL: "#8a5300",     # muted amber
+    Trust.AI_PREDICTED: "#5f4494",      # muted purple
+    Trust.PENDING_REVIEW: "#5a6670",    # neutral grey
+    Trust.MIXED: "#4a5a6b",             # slate blue-grey
+    Trust.UNSPECIFIED: "#3f4a52",       # darker neutral: no classification is being claimed
 }
 BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13", "very low": "#ff7d45"}
 

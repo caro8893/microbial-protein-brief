@@ -24,14 +24,14 @@ def example_sheet() -> FactSheet:
 def test_every_fact_has_a_retrieval_date_and_hand_checked_keep_their_check_date():
     sheet = example_sheet()
     assert all(f.retrieved for f in sheet.facts)
-    checked = [f for f in sheet.facts if f.trust == Trust.HAND_CHECKED]
+    checked = [f for f in sheet.facts if f.trust == Trust.SOURCE_REVIEWED]
     assert checked and all(f.retrieved == "2026-12-06" for f in checked)
 
 
 def test_markdown_report_shows_sources_labels_dates_and_gaps():
     md = to_markdown(example_sheet())
     assert "# " in md and "Q93IC2" in md
-    assert "Hand-checked source" in md and "retrieved" in md
+    assert "Source-reviewed" in md and "retrieved" in md
     assert "**Gap (STRING):**" in md
     assert "Data sources and licences" in md
     assert "For learning and research, not for treatment decisions." in md
@@ -91,3 +91,23 @@ def test_outages_and_surprises_become_gaps_not_crashes(monkeypatch):
     assert "could not be reached" in reasons["InterPro"]
     assert "does not understand" in reasons["RCSB PDB"]
     assert sheet.by_section("identity"), "UniProt facts still present"
+
+
+def test_every_evidence_label_is_explained_and_legible():
+    """A label a reader cannot look up, or cannot read, is not worth showing."""
+    from brief.education import TRUST_EXPLAINED
+    from brief.facts import Trust
+    from brief.ui import TRUST_COLOURS
+
+    def contrast_with_white(hex_colour: str) -> float:
+        channels = [int(hex_colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        channels = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
+        luminance = 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2]
+        return 1.05 / (luminance + 0.05)
+
+    for trust in Trust:
+        assert trust.name in TRUST_EXPLAINED, f"{trust.name} has no explanation"
+        assert trust in TRUST_COLOURS, f"{trust.name} has no colour"
+        assert contrast_with_white(TRUST_COLOURS[trust]) >= 4.5, \
+            f"white text on {trust.value} is below the accessible contrast ratio"
+    assert len({TRUST_COLOURS[t] for t in Trust}) == len(Trust), "two labels share a colour"

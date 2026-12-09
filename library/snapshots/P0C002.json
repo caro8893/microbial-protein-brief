@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Dihydropteroate synthase type-1 (IPR058150); Dihydropteroate synthase-like (IPR045031).",
    "source_name": "InterPro P0C002",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0C002/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 2 domain(s) in this protein: Dihydropteroate synthase domain (amino acids 2-262); Pterin-binding domain (amino acids 2-258).",
    "source_name": "InterPro P0C002",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0C002/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -93,10 +93,10 @@
   },
   {
    "section": "structure",
-   "text": "PDB 7S2I (2023) is a lab-measured structure by x-ray diffraction at 2.32 Å resolution: \"Crystal structure of sulfonamide resistance enzyme Sul1 in complex with 6-hydroxymethylpterin\".",
+   "text": "PDB 7S2I (2023) is an experimentally determined structure by x-ray diffraction at 2.32 Å resolution: \"Crystal structure of sulfonamide resistance enzyme Sul1 in complex with 6-hydroxymethylpterin\".",
    "source_name": "PDB 7S2I",
    "source_url": "https://www.rcsb.org/structure/7S2I",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -135,8 +135,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

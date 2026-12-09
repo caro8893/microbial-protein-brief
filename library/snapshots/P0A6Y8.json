@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: Chaperone DnaK (IPR012725); Heat shock protein 70 family (IPR013126).",
    "source_name": "InterPro P0A6Y8",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A6Y8/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -63,50 +63,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 13IQ (2026) is a lab-measured structure by x-ray diffraction at 1.87 Å resolution: \"E. coli DnaK bound to Telaprevir\".",
+   "text": "PDB 13IQ (2026) is an experimentally determined structure by x-ray diffraction at 1.87 Å resolution: \"E. coli DnaK bound to Telaprevir\".",
    "source_name": "PDB 13IQ",
    "source_url": "https://www.rcsb.org/structure/13IQ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 13IU (2026) is a lab-measured structure by x-ray diffraction at 1.87 Å resolution: \"E. coli DnaK bound to peptide PA9\".",
+   "text": "PDB 13IU (2026) is an experimentally determined structure by x-ray diffraction at 1.87 Å resolution: \"E. coli DnaK bound to peptide PA9\".",
    "source_name": "PDB 13IU",
    "source_url": "https://www.rcsb.org/structure/13IU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 13IV (2026) is a lab-measured structure by x-ray diffraction at 3.23 Å resolution: \"E. coli DaK bound to peptide PA1, structure A\".",
+   "text": "PDB 13IV (2026) is an experimentally determined structure by x-ray diffraction at 3.23 Å resolution: \"E. coli DaK bound to peptide PA1, structure A\".",
    "source_name": "PDB 13IV",
    "source_url": "https://www.rcsb.org/structure/13IV",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 13JG (2026) is a lab-measured structure by x-ray diffraction at 1.52 Å resolution: \"E. coli DnaK bound to peptide PA1, structure B\".",
+   "text": "PDB 13JG (2026) is an experimentally determined structure by x-ray diffraction at 1.52 Å resolution: \"E. coli DnaK bound to peptide PA1, structure B\".",
    "source_name": "PDB 13JG",
    "source_url": "https://www.rcsb.org/structure/13JG",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 13JK (2026) is a lab-measured structure by x-ray diffraction at 2.62 Å resolution: \"E. coli DnaK bound to peptide PA5\".",
+   "text": "PDB 13JK (2026) is an experimentally determined structure by x-ray diffraction at 2.62 Å resolution: \"E. coli DnaK bound to peptide PA5\".",
    "source_name": "PDB 13JK",
    "source_url": "https://www.rcsb.org/structure/13JK",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "67 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A6Y8/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "STRING reports a functional association with dnaJ (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0014",
    "source_url": "https://string-db.org/network/511145.b0014",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "STRING reports a functional association with htpG (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0014",
    "source_url": "https://string-db.org/network/511145.b0014",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "STRING reports a functional association with clpB (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0014",
    "source_url": "https://string-db.org/network/511145.b0014",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "STRING reports a functional association with grpE (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0014",
    "source_url": "https://string-db.org/network/511145.b0014",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -196,7 +196,7 @@
    "text": "STRING reports a functional association with groS (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0014",
    "source_url": "https://string-db.org/network/511145.b0014",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -205,8 +205,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

@@ -56,7 +56,7 @@
    "text": "A short stretch from amino acid 15 to 37 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P10613",
    "source_url": "https://www.uniprot.org/uniprotkb/P10613/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: Lanosterol 14-alpha demethylase-like (IPR050529); Cytochrome P450, E-class, group IV (IPR002403); Cytochrome P450 (IPR001128).",
    "source_name": "InterPro P10613",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P10613/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,30 +83,30 @@
   },
   {
    "section": "structure",
-   "text": "PDB 5FSA (2017) is a lab-measured structure by x-ray diffraction at 2.86 Å resolution: \"Crystal structure of sterol 14-alpha demethylase (CYP51) from a pathogenic yeast Candida albicans in complex with the antifungal drug posaconazole\". Bound small molecules: HEM, X2N.",
+   "text": "PDB 5FSA (2017) is an experimentally determined structure by x-ray diffraction at 2.86 Å resolution: \"Crystal structure of sterol 14-alpha demethylase (CYP51) from a pathogenic yeast Candida albicans in complex with the antifungal drug posaconazole\". Bound small molecules: HEM, X2N.",
    "source_name": "PDB 5FSA",
    "source_url": "https://www.rcsb.org/structure/5FSA",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5TZ1 (2017) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"Crystal structure of sterol 14-alpha demethylase (CYP51) from Candida albicans in complex with the tetrazole-based antifungal drug candidate VT1161 (VT1)\". Bound small molecules: HEM, VT1.",
+   "text": "PDB 5TZ1 (2017) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"Crystal structure of sterol 14-alpha demethylase (CYP51) from Candida albicans in complex with the tetrazole-based antifungal drug candidate VT1161 (VT1)\". Bound small molecules: HEM, VT1.",
    "source_name": "PDB 5TZ1",
    "source_url": "https://www.rcsb.org/structure/5TZ1",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5V5Z (2017) is a lab-measured structure by x-ray diffraction at 2.90 Å resolution: \"Structure of CYP51 from the pathogen Candida albicans\". Bound small molecules: 1YN, HEM.",
+   "text": "PDB 5V5Z (2017) is an experimentally determined structure by x-ray diffraction at 2.90 Å resolution: \"Structure of CYP51 from the pathogen Candida albicans\". Bound small molecules: 1YN, HEM.",
    "source_name": "PDB 5V5Z",
    "source_url": "https://www.rcsb.org/structure/5V5Z",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "STRING reports a functional association with ERG9 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "STRING reports a functional association with ERG24 (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "STRING reports a functional association with ERG4 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "STRING reports a functional association with ERG6 (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "STRING reports a functional association with ERG7 (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 237561.P10613",
    "source_url": "https://string-db.org/network/237561.P10613",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -185,8 +185,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

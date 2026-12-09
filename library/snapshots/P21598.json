@@ -36,7 +36,7 @@
    "text": "InterPro finds 7 domain(s) in this protein: Translational (tr)-type GTP-binding domain (amino acids 1-242); Small GTP-binding domain (amino acids 1-171); Elongation factor G-like, domain II (amino acids 249-318); Elongation Factor G/4-like, domain III (amino acids 342-414); Translation elongation factor EFG/EF2, domain IV (amino acids 416-532); Elongation factor EFG, domain V-like (amino acids 534-617); Tetracycline resistance protein, C-terminal (amino acids 537-613).",
    "source_name": "InterPro P21598",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P21598/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -113,20 +113,20 @@
   },
   {
    "section": "structure",
-   "text": "PDB 3J9Y (2015) is a lab-measured structure by electron microscopy at 3.90 Å resolution: \"Cryo-EM structure of tetracycline resistance protein TetM bound to a translating E.coli ribosome\".",
+   "text": "PDB 3J9Y (2015) is an experimentally determined structure by electron microscopy at 3.90 Å resolution: \"Cryo-EM structure of tetracycline resistance protein TetM bound to a translating E.coli ribosome\".",
    "source_name": "PDB 3J9Y",
    "source_url": "https://www.rcsb.org/structure/3J9Y",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5KCS (2016) is a lab-measured structure by electron microscopy at 3.90 Å resolution: \"Cryo-EM structure of the Escherichia coli 70S ribosome in complex with antibiotic Evernimycin, mRNA, TetM and P-site tRNA at 3.9A resolution\". Bound small molecules: EVN.",
+   "text": "PDB 5KCS (2016) is an experimentally determined structure by electron microscopy at 3.90 Å resolution: \"Cryo-EM structure of the Escherichia coli 70S ribosome in complex with antibiotic Evernimycin, mRNA, TetM and P-site tRNA at 3.9A resolution\". Bound small molecules: EVN.",
    "source_name": "PDB 5KCS",
    "source_url": "https://www.rcsb.org/structure/5KCS",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -195,8 +195,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Curator-checked notes",
+   "reason": "No curator-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

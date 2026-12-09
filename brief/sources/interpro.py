@@ -6,7 +6,7 @@ called "Penicillin-binding protein 3-like N-terminal" in UniProt). InterPro grou
 those names under ONE stable ID (IPR...), so we always match by that ID, never by name.
 
 Domain matches come from computer scans against expert-built family models, so they are
-labelled COMPUTER_INFERRED.
+labelled COMPUTATIONAL.
 """
 
 import html
@@ -78,7 +78,7 @@ def collect(sheet: FactSheet, accession: str, with_descriptions: bool = True) ->
         sheet.add(Fact("domains",
                        "InterPro places this protein in the family: "
                        + "; ".join(f"{f['name']} ({f['ipr']})" for f in families) + ".",
-                       source, url, Trust.COMPUTER_INFERRED,
+                       source, url, Trust.COMPUTATIONAL,
                        hint="Look for the 'Family' row on the InterPro protein page."))
 
     if not domains:
@@ -97,7 +97,7 @@ def collect(sheet: FactSheet, accession: str, with_descriptions: bool = True) ->
     sheet.add(Fact("domains",
                    f"InterPro finds {len(domains)} domain(s) in this protein: "
                    + "; ".join(f"{d['name']} (amino acids {d['start']}-{d['end']})" for d in domains) + ".",
-                   source, url, Trust.COMPUTER_INFERRED,
+                   source, url, Trust.COMPUTATIONAL,
                    hint="Open the 'Domains' row under the protein bar to see the coloured blocks."))
 
     for d in domains:

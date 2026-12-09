@@ -27,7 +27,7 @@ def test_drafts_are_labelled_as_drafts_not_as_hand_checked():
     summary = curated.organism_summary(1280, "Staphylococcus aureus")
     assert summary is not None
     if not summary.verified:
-        assert overview._curated_trust(summary) is Trust.CURATED_DRAFT
+        assert overview._curated_trust(summary) is Trust.PENDING_REVIEW
         assert "not yet checked" in summary.status_note
 
 
@@ -39,7 +39,7 @@ def test_verified_without_a_date_is_treated_as_a_draft():
 
 def test_checked_summaries_count_as_hand_checked():
     checked = curated.Summary("text", [], curated.VERIFIED, "2026-12-09")
-    assert overview._curated_trust(checked) is Trust.HAND_CHECKED
+    assert overview._curated_trust(checked) is Trust.SOURCE_REVIEWED
 
 
 @pytest.mark.parametrize("accession", ["P07944", "Q9F663", "P22629"])
