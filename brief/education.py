@@ -63,7 +63,7 @@ DATABASES = {
 # One or two sentences at the top of each report section: what it tells you and how to read it.
 SECTION_INTROS = {
     "organism": "Who the microbe is, where it lives and what illness it can cause. These notes are "
-                "checked against public-health sources by this project's curator.",
+                "reviewed against public-health sources such as the CDC and WHO.",
     "society": "Why this matters beyond the lab: who is affected and how public-health agencies rank the threat.",
     "detect": "What a lab test looks for, and why that gene or protein is the target.",
     "identity": "Which exact protein this report is about. Gene names are not unique, so always check "
@@ -88,18 +88,18 @@ TRUST_EXPLAINED = {
     "EXPERT_REVIEWED": "Information from a manually curated scientific database record, such as a "
                        "UniProt Swiss-Prot entry or a curated InterPro description. Expert review does "
                        "not necessarily mean the statement was confirmed experimentally.",
-    "SOURCE_REVIEWED": "An educational explanation that this project's curator has checked against the "
-                       "scientific literature, databases or authoritative reference sources cited beside it.",
+    "SOURCE_REVIEWED": "An educational explanation reviewed against the scientific literature, "
+                       "databases or authoritative reference sources cited beside it.",
     "COMPUTATIONAL": "Information assigned by computational analysis: sequence similarity, annotation "
                      "rules or protein signature matching, without individual curator review.",
     "AI_PREDICTED": "Information produced by an AI prediction method, such as an AlphaFold structure, "
                     "rather than by experimental measurement.",
-    "PENDING_REVIEW": "An educational explanation written for this project that is waiting to be checked "
+    "PENDING_REVIEW": "An educational explanation written for this project that is awaiting review "
                       "against its supporting scientific sources. Read the sources before relying on it.",
     "MIXED": "Information supported by several kinds of evidence together, which may include experiments, "
              "computational analysis, curated databases, co-expression, genomic context or literature "
              "mining. For STRING, a functional association does not necessarily mean the two proteins "
              "physically bind.",
-    "UNSPECIFIED": "The kind of evidence behind this statement could not be determined from what the "
-                   "source gives us, so none is claimed.",
+    "UNSPECIFIED": "The source reports this information but does not provide sufficient detail "
+                   "to classify its supporting evidence.",
 }

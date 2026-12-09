@@ -29,14 +29,14 @@ guesses as facts. This tool sits in between:
    | AlphaFold DB | 3D shape predicted by AI, and how confident it is | CC BY 4.0 |
    | STRING | Partner proteins | CC BY 4.0 |
 
-   Plus **curator-checked big-picture notes** (CDC, WHO, CARD): the organism, why society
+   Plus **reviewed public-health notes** (CDC, WHO, CARD): the organism, why society
    cares, and what labs test for. These exist only where a person has checked them.
 3. **It lays the facts out with fixed templates**, with short teaching notes for each section.
    Each report opens with a **Quick answer**: what the protein is, what organism it comes
    from, what it does, why it matters, where it sits and whether its 3D shape is known. Those
    plain sentences come from the facts above plus short explanations written for this project
    and stored in [`brief/curated/`](brief/curated/) (organisms, proteins and InterPro domains).
-   They cite their sources and show whether the curator has checked them yet
+   They cite their sources and show whether they have been reviewed yet
    ("Source-reviewed") or not ("Pending scientific review"). No AI runs when you use the site.
 4. **You can take it further with your own AI.** Download the report, or open the
    "Explore with AI" tab and pick one of five prompts (explain it to a beginner, its
@@ -50,7 +50,7 @@ guesses as facts. This tool sits in between:
 About 50 curated proteins with ready-made reports that load instantly. The emphasis is on
 antimicrobial resistance, plus foundational microbiology proteins. Selection reasons are
 stated for each one: the WHO Bacterial Priority Pathogens List 2024, the WHO Fungal
-Priority Pathogens List 2022, CARD, or "foundational" (curator choice). It is **not** a
+Priority Pathogens List 2022, CARD, or "foundational" (educational relevance). It is **not** a
 list of the most searched proteins. See [`library/featured.yaml`](library/featured.yaml).
 
 The home page shows counts taken from the data (databases, featured proteins, featured
@@ -65,7 +65,7 @@ the categories, and the full technical category list stays on the Featured libra
 app.py                     the web page: Search, Featured library, Methods & data sources
 brief/facts.py             what a "fact", a "gap" and an "evidence label" are
 brief/sources/             one file per database: uniprot, interpro, pdb, alphafold, string_db
-brief/big_picture/         curator-checked notes about each organism (mecA.yaml)
+brief/big_picture/         reviewed public-health notes about each organism (mecA.yaml)
 brief/curated/             plain-language summaries: organisms, proteins, domains, concepts
 brief/overview.py          builds the Quick answer and the domains table from facts + summaries
 brief/collect.py           runs every database and gathers the facts

@@ -62,7 +62,7 @@ def to_markdown(sheet: FactSheet) -> str:
     lines += [f"- **{Trust[name].value}:** {meaning}" for name, meaning in TRUST_EXPLAINED.items()]
     lines += ["", "## Data sources and licences", ""]
     lines += [f"- **{name}** ({d['url']}): {d['license']}" for name, d in DATABASES.items()]
-    lines += ["- Curator-checked notes cite CDC, WHO and CARD pages directly; follow each link for their terms.", ""]
+    lines += ["- Public-health context notes cite CDC, WHO and CARD pages directly; follow each link for their terms.", ""]
     return "\n".join(lines)
 
 

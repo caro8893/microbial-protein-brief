@@ -1,4 +1,4 @@
-"""Offline scientific-integrity checks for the saved reports and curator-checked notes.
+"""Offline scientific-integrity checks for the saved reports and public-health notes.
 
 Read-only: it never contacts a database and never changes a file. It checks that what
 the app will show matches the project's rules (correct protein, every fact sourced,

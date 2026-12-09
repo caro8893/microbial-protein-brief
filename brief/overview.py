@@ -13,7 +13,7 @@ guessing, so a reader can never mistake a missing answer for a found one.
 
 from dataclasses import dataclass, field
 
-from . import curated
+from . import curated, library
 from .facts import FactSheet, Trust
 
 
@@ -39,7 +39,7 @@ class Line:
 
 
 def _curated_trust(summary: curated.Summary) -> Trust:
-    """Text the curator has checked against its sources; an unchecked draft says so."""
+    """Text reviewed against its sources; text still awaiting that review says so."""
     return Trust.SOURCE_REVIEWED if summary.verified else Trust.PENDING_REVIEW
 
 
@@ -140,6 +140,25 @@ def importance_line(sheet: FactSheet) -> Line:
                   "exists yet, so this is left empty rather than guessed.")
 
 
+def relevance_line(sheet: FactSheet) -> Line | None:
+    """Why this protein is in the featured library: its educational relevance.
+
+    The wording and the selection criteria come from library/featured.yaml. They are
+    written and reviewed by people, so they carry a review status like any other text
+    written for this project, and they link the published lists the criteria rest on.
+    """
+    entry = library.entry_for(sheet.accession)
+    if not entry or not entry.get("why"):
+        return None
+    published = library.selection_sources()
+    sources = [{"name": basis, "url": published[basis]}
+               for basis in entry.get("basis", []) if basis in published]
+    criteria = ", ".join(entry.get("basis", [])) or "educational relevance"
+    return Line("Why is it in the featured library?", entry["why"], Trust.PENDING_REVIEW,
+                sources, library.catalogue_date(), [],
+                f"Selection criteria: {criteria}. Awaiting scientific review.")
+
+
 def location_line(sheet: FactSheet) -> Line:
     question = "Where is it in the cell?"
     places = [f for f in sheet.by_section("location") if "cross the membrane" not in f.text]
@@ -204,6 +223,7 @@ def overview_panel(sheet: FactSheet) -> dict:
     return {"glance": at_a_glance(sheet),
             "organism": organism_line(sheet),
             "importance": importance_line(sheet),
+            "relevance": relevance_line(sheet),
             "concepts": curated.key_concepts(sheet.accession)}
 
 
@@ -243,7 +263,7 @@ def domain_table(sheet: FactSheet) -> list[dict]:
             "plain_status": status,
             "plain_note": summary.status_note if summary else "",
             # What a reader should make of the row: the match itself is computational.
-            "evidence": ("InterPro match (computational annotation) · plain wording checked by the curator"
+            "evidence": ("InterPro match (computational annotation) · plain wording source-reviewed"
                          if status == curated.VERIFIED else
                          "InterPro match (computational annotation) · plain wording is pending review"
                          if status else

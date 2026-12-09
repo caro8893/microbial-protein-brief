@@ -24,6 +24,21 @@ def load_catalogue() -> dict:
     return yaml.safe_load((FOLDER / "featured.yaml").read_text())
 
 
+def catalogue_date() -> str:
+    """The date the entries in featured.yaml were last confirmed against UniProt."""
+    return str(load_catalogue().get("catalogue_updated", ""))
+
+
+def selection_sources() -> dict:
+    """The published lists the selection criteria point at (WHO, CARD)."""
+    return load_catalogue().get("selection_sources", {})
+
+
+def entry_for(accession: str) -> dict | None:
+    """The featured-library entry for one protein, if it is in the library."""
+    return next((e for e in all_entries() if e["accession"] == accession), None)
+
+
 def all_entries() -> list[dict]:
     """Every featured protein, each with its category name added."""
     catalogue = load_catalogue()

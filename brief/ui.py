@@ -32,7 +32,7 @@ TRUST_COLOURS = {  # a restrained scientific palette; each is dark enough for wh
     Trust.AI_PREDICTED: "#5f4494",      # muted purple
     Trust.PENDING_REVIEW: "#5a6670",    # neutral grey
     Trust.MIXED: "#4a5a6b",             # slate blue-grey
-    Trust.UNSPECIFIED: "#3f4a52",       # darker neutral: no classification is being claimed
+    Trust.UNSPECIFIED: "#4f5a63",       # neutral grey: no classification is being claimed
 }
 BAND_COLOURS = {"very high": "#0053d6", "confident": "#65cbf3", "low": "#ffdb13", "very low": "#ff7d45"}
 
@@ -139,6 +139,8 @@ a {{ color: var(--mpb-teal); }}
 .mpb-half h4 {{ margin: 0 0 .3rem; font-size: .95rem; color: var(--mpb-navy); }}
 .mpb-half p {{ margin: 0 0 .3rem; font-size: .95rem; color: #1a2433; }}
 .mpb-half .qa-none {{ color: #5a6670; }}
+.mpb-relevance-head {{ margin: .7rem 0 .15rem !important; font-size: .78rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .04em; color: #5a6670; }}
 .mpb-concepts-head {{ margin: 1rem 0 .4rem; font-size: .95rem; color: var(--mpb-navy); }}
 .mpb-chips {{ display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .6rem; }}
 .mpb-chip {{ background: #e6f0ef; color: #1f5d59; border-radius: 999px; padding: .15rem .7rem;
@@ -399,7 +401,7 @@ def summary_provenance(sheet: FactSheet) -> str:
         rows.append(f'<div class="mpb-fact"><p class="text"><b>Domain explanations</b> '
                     f"{len(drafted)} domain sentence(s) on this page were written for this project "
                     f"from the InterPro entries linked in the Domains tab; {verified} of them have "
-                    f"been checked by the curator.</p></div>")
+                    f"been reviewed against those entries.</p></div>")
     if not rows:
         return '<div class="mpb-gap">This report uses no plain-language summaries: every line comes ' \
                "straight from a database record.</div>"
@@ -498,6 +500,11 @@ def glance_panel(panel: dict) -> str:
     for title, line in [("The organism", organism), ("Why it matters", importance)]:
         inner = (f'<p class="qa-none">{esc(line.text)}</p>' if line.missing
                  else f"<p>{esc(line.text)}</p>{_citation(line)}")
+        if title == "Why it matters" and panel.get("relevance"):
+            # The educational relevance belongs here, not in a banner of its own.
+            relevance = panel["relevance"]
+            inner += (f'<p class="mpb-relevance-head">Educational relevance</p>'
+                      f"<p>{esc(relevance.text)}</p>{_citation(relevance)}")
         cards.append(f'<div class="mpb-half"><h4>{esc(title)}</h4>{inner}</div>')
     concepts = ""
     if panel["concepts"]:
@@ -628,7 +635,7 @@ def domain_summary_row(row: dict) -> str:
         plain = esc(row["plain"])
         tag = ("" if row["plain_status"] == "verified"
                else '<span class="mpb-pill" title="Written for this project, not yet checked '
-                    'by the curator">project draft</span>')
+                    'review">pending scientific review</span>')
     else:
         plain = ("<i>No plain-language summary written yet. InterPro's own description is below.</i>")
         tag = ""
@@ -638,10 +645,6 @@ def domain_summary_row(row: dict) -> str:
             f'<p class="text">{plain} {tag}</p>'
             f'<div class="meta"><a href="{esc(row["url"])}" target="_blank" rel="noopener">'
             f'{esc(row["ipr"])} on InterPro</a></div></div>')
-
-
-def note_box(text: str) -> str:
-    return f'<div class="mpb-note">{esc(text)}</div>'
 
 
 def fact_card(fact: Fact) -> str:

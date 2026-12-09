@@ -95,7 +95,7 @@ def filter_entries(entries: list[dict], text: str) -> list[dict]:
     """Narrow a list of featured proteins by a word the reader typed.
 
     This only filters what is already on the page (label, gene, organism, accession and the
-    curator's note). It never calls a database, so it cannot invent a match.
+    selection note). It never calls a database, so it cannot invent a match.
     """
     needle = text.strip().lower()
     if not needle:

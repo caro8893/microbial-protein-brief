@@ -18,9 +18,10 @@ from enum import Enum
 class Trust(str, Enum):
     """How a fact was produced. Shown to readers so they know how much to rely on it.
 
-    These seven labels are the project's agreed vocabulary, plus one honest escape hatch:
-    where the kind of evidence cannot be worked out from what the source gives us, the fact
-    says so (UNSPECIFIED) instead of being filed under a label it has not earned.
+    Eight labels, agreed for this project. The last one, "Evidence not specified", is not a
+    claim about the evidence: it marks a statement whose source does not say enough for its
+    supporting evidence to be classified. Such a statement still shows its database source,
+    any confidence score or evidence channels it came with, and its retrieval date.
 
     Evidence type (how something was found out) is separate from database curation (who
     checked the record) and from this project's own editorial review. A fact can be, for
@@ -30,12 +31,12 @@ class Trust(str, Enum):
 
     EXPERIMENTAL = "Experimental evidence"       # e.g. a measured structure in the PDB
     EXPERT_REVIEWED = "Expert-reviewed"          # e.g. a reviewed (Swiss-Prot) UniProt entry
-    SOURCE_REVIEWED = "Source-reviewed"          # checked by the curator against its sources
+    SOURCE_REVIEWED = "Source-reviewed"          # project text reviewed against its sources
     COMPUTATIONAL = "Computational annotation"   # annotation rules, signature matches
     AI_PREDICTED = "AI-predicted"                # e.g. an AlphaFold structure
-    PENDING_REVIEW = "Pending scientific review"  # project text awaiting the curator's check
+    PENDING_REVIEW = "Pending scientific review"  # project text awaiting that review
     MIXED = "Mixed evidence"                     # several kinds of evidence together
-    UNSPECIFIED = "Evidence type unspecified"    # not a classification: we could not tell
+    UNSPECIFIED = "Evidence not specified"       # the source does not say what supports it
 
 
 # Labels used by snapshots saved before the vocabulary was agreed, so old files still load.

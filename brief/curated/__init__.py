@@ -32,8 +32,8 @@ VERIFIED = "verified"
 
 # Shown next to a summary so readers know how much checking it has had.
 STATUS_WORDS = {
-    VERIFIED: "Checked by this project's curator against the sources listed.",
-    DRAFT: "Written for this project from the sources listed, not yet checked by the curator.",
+    VERIFIED: "Reviewed against the sources listed.",
+    DRAFT: "Written for this project from the sources listed, awaiting scientific review.",
 }
 
 

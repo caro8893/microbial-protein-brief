@@ -23,12 +23,12 @@ def test_every_summary_file_loads_and_carries_sources():
             assert source["url"].startswith("https://"), entry["name"]
 
 
-def test_drafts_are_labelled_as_drafts_not_as_hand_checked():
+def test_drafts_are_labelled_as_pending_not_as_reviewed():
     summary = curated.organism_summary(1280, "Staphylococcus aureus")
     assert summary is not None
     if not summary.verified:
         assert overview._curated_trust(summary) is Trust.PENDING_REVIEW
-        assert "not yet checked" in summary.status_note
+        assert "awaiting scientific review" in summary.status_note
 
 
 def test_verified_without_a_date_is_treated_as_a_draft():
@@ -127,3 +127,42 @@ def test_review_sheet_covers_what_the_app_shows():
     for row in overview.domain_table(library.load_snapshot("P07944")):
         assert row["plain"][:50] in sheet
     assert "Points to check" in sheet
+
+
+def test_the_selection_note_is_shown_as_educational_relevance_not_a_banner():
+    """The library's "why" line belongs inside Why it matters, with its criteria and sources."""
+    from brief import library
+
+    sheet = library.load_snapshot("Q9F663")
+    line = overview.relevance_line(sheet)
+    assert line is not None
+    assert line.text == library.entry_for("Q9F663")["why"]
+    assert line.trust is Trust.PENDING_REVIEW          # nothing is promoted without a review
+    assert line.retrieved == library.catalogue_date()
+    assert all(s["url"].startswith("https://") for s in line.sources)
+    assert "Selection criteria:" in line.note
+    assert overview.overview_panel(sheet)["relevance"] == line      # the Overview shows it
+
+
+def test_a_protein_outside_the_library_simply_has_no_relevance_line():
+    sheet = library.load_snapshot("Q9F663")
+    sheet.accession = "P00000"                         # not in the featured library
+    assert overview.relevance_line(sheet) is None
+
+
+def test_no_reader_facing_text_calls_it_a_curator_note():
+    """The site reads as a scientific resource, not as one person's project."""
+    import pathlib
+
+    banned = ["curator note", "curator choice", "our first worked example",
+              "hand-checked", "awaiting the curator"]
+    root = pathlib.Path(__file__).resolve().parent.parent
+    for path in [root / "app.py", root / "brief", root / "library" / "featured.yaml",
+                 root / "library" / "snapshots"]:
+        files = sorted(path.rglob("*")) if path.is_dir() else [path]
+        for file in files:
+            if file.suffix not in {".py", ".yaml", ".json"} or not file.is_file():
+                continue
+            text = file.read_text().lower()
+            for phrase in banned:
+                assert phrase not in text, f"{file.name} still says {phrase!r}"

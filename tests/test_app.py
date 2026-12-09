@@ -208,7 +208,10 @@ def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):
     at.sidebar.radio[0].set_value("Featured library").run()
     at.button(key="open_Q9F663").click().run()
     assert not at.exception, at.exception
-    assert "Why featured" in page_text(at)
+    text = page_text(at)
+    # The selection note now lives inside "Why it matters", not in a banner of its own.
+    assert "Educational relevance" in text and "Why featured" not in text
+    assert "Breaks down carbapenems" in text
     assert not any("limit" in w.value for w in at.warning)
 
 

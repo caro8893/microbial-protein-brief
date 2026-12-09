@@ -18,7 +18,7 @@ python -m pytest -q
 
 Record the pass/fail count. A failing test blocks release.
 
-## 2. Snapshot and curator-checked note integrity (offline)
+## 2. Snapshot and public-health note integrity (offline)
 
 ```bash
 python .claude/skills/validate-brief/scripts/check_snapshots.py
@@ -35,7 +35,7 @@ This read-only script checks every file in `library/snapshots/` and `brief/big_p
 - **No promotion of evidence:** an unreviewed (TrEMBL) UniProt entry is never labelled
   Expert-reviewed.
 - **Gaps** always have a reason.
-- **Curator-checked notes** list accessions, a `checked_on` date, and a source link for every line.
+- **Public-health context notes** list accessions, a `checked_on` date, and a source link for every line.
 
 Errors block release. Warnings need a one-line explanation in the report.
 

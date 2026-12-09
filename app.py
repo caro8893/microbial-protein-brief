@@ -200,9 +200,9 @@ def go_to(page: str, **state) -> None:
     st.session_state.update(state)
 
 
-def open_report(accession: str, came_from: str, note: str = "") -> None:
+def open_report(accession: str, came_from: str) -> None:
     """Show a report on its own, instead of the page the reader was browsing."""
-    st.session_state["open_report"] = {"accession": accession, "from": came_from, "note": note}
+    st.session_state["open_report"] = {"accession": accession, "from": came_from}
 
 
 def close_report() -> None:
@@ -245,7 +245,7 @@ def show_overview_tab(sheet: FactSheet) -> None:
     panel = overview.overview_panel(sheet)
     ui.html(ui.glance_panel(panel))
     st.caption('Summaries marked "Pending scientific review" were written for this site from the sources '
-               "linked beside them and are waiting for the curator's check.")
+               "linked beside them and are awaiting scientific review.")
     if panel["concepts"]:
         with st.expander("What these key concepts mean"):
             ui.html(ui.concept_list(panel["concepts"]))
@@ -337,14 +337,12 @@ def show_sources_tab(sheet: FactSheet) -> None:
                           for name, d in DATABASES.items()))
 
 
-def show_report(sheet: FactSheet, note: str = "", back_label: str = "") -> None:
+def show_report(sheet: FactSheet, back_label: str = "") -> None:
     if back_label:
         st.button(f"← Back to {back_label}", key="back", on_click=close_report)
     info = sheet.extras.get("uniprot", {})
     ui.html(ui.report_header(title_of(sheet), info, sheet.accession, sheet.retrieved_on))
     ui.html(ui.summary_cards(sheet))
-    if note:
-        ui.html(ui.note_box(note))
 
     st.download_button("Download report (.md)", to_markdown(sheet),
                        file_name=f"{sheet.accession}_brief.md", mime="text/markdown",
@@ -376,7 +374,7 @@ def show_open_report() -> bool:
     if not sheet:
         st.button("← Back", key="back_failed", on_click=close_report)
         return True
-    show_report(sheet, note=state.get("note", ""), back_label=state.get("from", "the list"))
+    show_report(sheet, back_label=state.get("from", "the list"))
     return True
 
 
@@ -489,7 +487,7 @@ def page_library() -> None:
         "Curated for learning, with an emphasis on antimicrobial resistance plus foundational microbiology. "
         "Not a list of the most searched proteins. Selection basis: "
         f"[WHO-BPPL-2024]({sources['WHO-BPPL-2024']}) · [WHO-FPPL-2022]({sources['WHO-FPPL-2022']}) · "
-        f"[CARD]({sources['CARD']}) · Foundational (curator choice)."
+        f"[CARD]({sources['CARD']}) · Foundational (educational relevance)."
     )
     entries = library.all_entries()
     theme_names = [t["name"] for t in library.themes()]
@@ -539,9 +537,7 @@ def page_library() -> None:
         with cols[0]:
             ui.html(ui.library_row(e, ready=library.load_snapshot(e["accession"]) is not None))
         cols[1].button("View report", key=f"open_{e['accession']}", width="stretch", type="primary",
-                       on_click=open_report,
-                       args=(e["accession"], "the library",
-                             f"Why featured (curator note): {e['why']}"))
+                       on_click=open_report, args=(e["accession"], "the library"))
 
 
 def page_methods() -> None:
@@ -557,7 +553,7 @@ the databases, the WHO, the CDC or CARD.
    all matches, optionally filtered by organism.
 2. **Collect records** from UniProt, InterPro, RCSB PDB, AlphaFold DB and STRING. Each fact keeps its
    source link, an evidence label and its retrieval date.
-3. **Add curator-checked context** (organism, public-health importance, lab testing) only where a person
+3. **Add public-health context** (organism, public-health importance, lab testing) only where a person
    has checked it against sources such as the CDC, WHO or CARD.
 4. **Lay out the report with fixed templates.** No AI writes the text. The report only repeats what the
    databases say, so it is as reliable as those records; errors in a database will appear here too.
@@ -567,7 +563,7 @@ the databases, the WHO, the CDC or CARD.
 sentences. They are assembled by fixed rules from the facts above plus short explanations written for
 this project and stored in its code ({counts['organisms']} organisms, {counts['proteins']} proteins,
 {counts['domains']} InterPro domains and a {counts['concepts']}-term glossary). Those explanations were drafted from the sources listed beside
-each one, are reviewed by this project's curator, and show their review status: "Source-reviewed"
+each one, are reviewed against those sources, and show their review status: "Source-reviewed"
 once checked, "Pending scientific review" until then. No AI runs when you use this site, and nothing is generated
 on the fly. Where no summary exists, the database's own wording is shown and labelled as such.
 
@@ -597,7 +593,7 @@ assistant then writes is outside this tool's checks.
   in MRSA, are missing).
 - **Automatically assigned and AI-predicted facts can be wrong.** They are labelled so you can weigh them.
 - **Plain-language summaries exist only for part of the library.** Elsewhere the database wording is
-  shown instead, and summaries still waiting for the curator's check are labelled "Pending scientific review".
+  shown instead, and summaries still awaiting that review are labelled "Pending scientific review".
 - **Not for clinical use.** For learning and research, not for treatment decisions.
 
 #### Fair use and limits
