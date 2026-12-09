@@ -45,7 +45,7 @@ categories:
   - name: "Beta-lactam resistance: altered drug targets"
     proteins:
       - {accession: P07944, label: "PBP2a (mecA), reviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
-         why: "The protein that makes MRSA resistant. Its report also carries public-health context notes."}
+         why: "The low-affinity penicillin-binding protein that makes MRSA resistant to methicillin and other beta-lactams."}
       - {accession: Q93IC2, label: "PBP2a (mecA), unreviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
          why: "The same protein in an unreviewed entry: compare it with P07944 to see how expert review changes an entry."}
       - {accession: P08149, label: "PenA (PBP2)", organism: "Neisseria gonorrhoeae", basis: [WHO-BPPL-2024],

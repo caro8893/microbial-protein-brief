@@ -136,12 +136,22 @@ def test_the_selection_note_is_shown_as_educational_relevance_not_a_banner():
     sheet = library.load_snapshot("Q9F663")
     line = overview.relevance_line(sheet)
     assert line is not None
-    assert line.text == library.entry_for("Q9F663")["why"]
     assert line.trust is Trust.PENDING_REVIEW          # nothing is promoted without a review
     assert line.retrieved == library.catalogue_date()
     assert all(s["url"].startswith("https://") for s in line.sources)
     assert "Selection criteria:" in line.note
     assert overview.overview_panel(sheet)["relevance"] == line      # the Overview shows it
+
+
+def test_the_selection_note_does_not_repeat_why_it_matters():
+    """Where the note would only say again what the reader just read, only criteria are added."""
+    from brief import library
+
+    sheet = library.load_snapshot("Q9F663")          # KPC-2: both say carbapenems, WHO critical
+    line = overview.relevance_line(sheet)
+    assert line.text.startswith("Selected for the featured library under:")
+    assert "WHO-BPPL-2024" in line.text              # the criteria are kept, the prose is not
+    assert overview.relevance_line(library.load_snapshot("P19821")).text.startswith("The heat-stable")
 
 
 def test_a_protein_outside_the_library_simply_has_no_relevance_line():

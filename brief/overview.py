@@ -140,6 +140,22 @@ def importance_line(sheet: FactSheet) -> Line:
                   "exists yet, so this is left empty rather than guessed.")
 
 
+_SMALL_WORDS = {"the", "a", "an", "of", "and", "or", "in", "on", "to", "for", "as", "is", "are",
+                "it", "its", "this", "that", "with", "by", "from", "which", "also", "them",
+                "they", "their", "has", "have", "was", "were", "be", "been", "but", "not"}
+
+
+def _says_the_same(note: str, already_shown: str) -> bool:
+    """True when the selection note would only repeat what Why it matters already says."""
+    def words(text: str) -> set:
+        return {w.strip(".,;:()\"'").lower() for w in text.split()} - _SMALL_WORDS - {""}
+
+    note_words = words(note)
+    if not note_words:
+        return True
+    return len(note_words & words(already_shown)) / len(note_words) >= 0.6
+
+
 def relevance_line(sheet: FactSheet) -> Line | None:
     """Why this protein is in the featured library: its educational relevance.
 
@@ -154,7 +170,11 @@ def relevance_line(sheet: FactSheet) -> Line | None:
     sources = [{"name": basis, "url": published[basis]}
                for basis in entry.get("basis", []) if basis in published]
     criteria = ", ".join(entry.get("basis", [])) or "educational relevance"
-    return Line("Why is it in the featured library?", entry["why"], Trust.PENDING_REVIEW,
+    text = entry["why"]
+    if _says_the_same(text, importance_line(sheet).text):
+        # Why it matters already says this, so only the selection criteria are added.
+        text = f"Selected for the featured library under: {criteria}."
+    return Line("Why is it in the featured library?", text, Trust.PENDING_REVIEW,
                 sources, library.catalogue_date(), [],
                 f"Selection criteria: {criteria}. Awaiting scientific review.")
 

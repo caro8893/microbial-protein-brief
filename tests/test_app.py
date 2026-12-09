@@ -211,7 +211,7 @@ def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):
     text = page_text(at)
     # The selection note now lives inside "Why it matters", not in a banner of its own.
     assert "Educational relevance" in text and "Why featured" not in text
-    assert "Breaks down carbapenems" in text
+    assert "WHO-BPPL-2024" in text          # the selection criteria are still shown
     assert not any("limit" in w.value for w in at.warning)
 
 
