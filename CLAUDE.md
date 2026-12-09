@@ -9,6 +9,8 @@ from public databases. There is no AI in the app path. See README.md for the ful
 pip install -r requirements.txt
 python -m pytest -q                                          # offline tests, must pass
 python .claude/skills/validate-brief/scripts/check_snapshots.py  # offline integrity check
+python scripts/render_check.py                               # draws all 49 reports, every tab
+python scripts/review_sheet.py review_sheet.md               # review sheet of curated summaries
 streamlit run app.py
 ```
 
@@ -25,21 +27,53 @@ Before merging or deploying, use the `validate-brief` skill (`/validate-brief`).
   name alone (for example, *mecA* names unrelated proteins).
 - Never fabricate data, sources, or test results, and never say something was validated
   unless the check was actually run. When a check is skipped, say so.
-- Hand-checked notes (`brief/big_picture/*.yaml`) are written and checked by Caro.
+- Public-health context notes (`brief/big_picture/*.yaml`) are written and reviewed by Caro.
   Claude may draft them, but they need Caro's review and a `checked_on` date before merging.
+- Curated plain-language summaries (`brief/curated/*.yaml`: organisms by taxon ID, proteins by
+  accession, domains by InterPro ID, concepts by term) are drafted during development, never generated at run
+  time. Each one lists its sources and only restates them. They stay `status: draft` and are
+  labelled `Pending scientific review` in the app until Caro checks them and sets `status: verified` with a
+  `checked_on` date; "verified" without a date still counts as a draft. Where no summary exists,
+  show the database's own wording, labelled as such, and never invent one.
 
-## Evidence labels (current mapping; change only on purpose, and update tests)
+## Evidence labels (the agreed vocabulary; change only on purpose, and update tests)
+
+Seven classifications, plus one honest escape hatch. Evidence type (how something was found
+out) is separate from database curation (who checked the record) and from this project's own
+editorial review; they may coexist, and the label names what can honestly be said.
+
+| Label (`Trust` member) | Shown as | Means |
+|---|---|---|
+| `EXPERIMENTAL` | Experimental evidence | documented laboratory experiments or measurements, including experimentally determined structures |
+| `EXPERT_REVIEWED` | Expert-reviewed | a manually curated database record; not necessarily experimentally confirmed |
+| `SOURCE_REVIEWED` | Source-reviewed | project text reviewed against its cited sources |
+| `COMPUTATIONAL` | Computational annotation | annotation rules, sequence similarity, signature matching |
+| `AI_PREDICTED` | AI-predicted | an AI prediction method, such as AlphaFold |
+| `PENDING_REVIEW` | Pending scientific review | project text awaiting that review |
+| `MIXED` | Mixed evidence | several kinds of evidence together (never a single kind) |
+| `UNSPECIFIED` | Evidence not specified | the source does not give enough detail to classify the evidence |
 
 | Source | Label |
 |---|---|
 | UniProt reviewed (Swiss-Prot) | `EXPERT_REVIEWED` |
-| UniProt unreviewed (TrEMBL), UniProt topology | `COMPUTER_INFERRED` |
-| InterPro family/domain matches | `COMPUTER_INFERRED` |
+| UniProt unreviewed (TrEMBL), UniProt topology | `COMPUTATIONAL` |
+| InterPro family/domain matches | `COMPUTATIONAL` |
 | InterPro entry descriptions | `EXPERT_REVIEWED` |
-| RCSB PDB structures | `LAB_MEASURED` |
+| RCSB PDB structures | `EXPERIMENTAL` |
 | AlphaFold DB | `AI_PREDICTED` |
-| STRING, experimental score >= 0.7 | `LAB_MEASURED`, otherwise `TEXT_MINED` |
-| CDC/WHO/CARD notes in `big_picture/` | `HAND_CHECKED` |
+| STRING, experimental channel >= 0.7 | `EXPERIMENTAL` |
+| STRING, more than one channel >= 0.3 | `MIXED` |
+| STRING, exactly one channel >= 0.3 | that channel's own label (text mining alone: `UNSPECIFIED`) |
+| STRING, no channel >= 0.3 | `UNSPECIFIED` |
+| CDC/WHO/CARD notes in `big_picture/`, reviewed by Caro | `SOURCE_REVIEWED` |
+| Curated summaries in `curated/`, checked by Caro | `SOURCE_REVIEWED` |
+| Curated summaries in `curated/`, not yet checked | `PENDING_REVIEW` |
+
+Never label something experimental because its source is an expert-reviewed database or its
+score is high. Never use `MIXED` when only one kind of evidence is present. Where the source does not give enough
+detail, say so with `UNSPECIFIED` rather than guessing, and still show its source, any
+confidence score or evidence channels, and the retrieval date.
+Nothing new is marked `SOURCE_REVIEWED` without Caro's approval.
 
 An unreviewed entry is never promoted to expert-reviewed.
 

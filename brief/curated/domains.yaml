@@ -1,0 +1,183 @@
+# Plain-language domain explanations, indexed by InterPro entry ID (IPR...).
+#
+# Drafted by Claude during development from each InterPro entry's own description. No AI
+# runs inside the app: these are stored text. The report always shows InterPro's original
+# description too, in an expandable section, and labels it as the source.
+#
+# Each entry stays "draft" until Caro has checked it against the InterPro page and set
+# status: verified with a checked_on date. Domains with no entry here fall back to
+# InterPro's own wording, clearly labelled as the database's text.
+#
+# plain: one short sentence answering "what does this part of the protein do?"
+
+status: draft
+drafted_on: 2026-12-08
+checked_on:
+
+domains:
+  IPR000489:
+    plain: "Binds pterin, the ring-shaped molecule this enzyme works on, inside a barrel-shaped pocket."
+  IPR000640:
+    plain: "The fifth part of elongation-factor-G-like proteins, which helps the whole protein work on the ribosome."
+  IPR000795:
+    plain: "Binds and breaks down GTP, which powers steps of protein synthesis on the ribosome."
+  IPR000868:
+    plain: "The water-splitting (hydrolase) part of isochorismatase-family enzymes, which includes nicotinamidases."
+  IPR000917:
+    plain: "A sulfatase-like part found in enzymes that transfer chemical groups onto membrane molecules; the grouping is by shape, so it does not pin down this protein's reaction."
+  IPR001029:
+    plain: "The front end of flagellin, which packs into the core of the flagellum filament."
+  IPR001098:
+    plain: "The palm of the DNA-copying hand: the part that holds the growing DNA strand and adds the next building block."
+  IPR001279:
+    plain: "The metal-containing active site that cuts the beta-lactam ring of antibiotics."
+  IPR001460:
+    plain: "The transpeptidase part that cross-links the cell wall, and the part beta-lactam antibiotics attack."
+  IPR001466:
+    plain: "The serine beta-lactamase-like core, shared by enzymes that cut beta-lactam rings and related cell-wall enzymes."
+  IPR001986:
+    plain: "Transfers an enolpyruvyl group onto a sugar, the first step in building cell-wall material."
+  IPR002016:
+    plain: "A haem-containing peroxidase core, which breaks down peroxides using an iron-holding haem group."
+  IPR002205:
+    plain: "The DNA-cutting and resealing part of type IIA topoisomerases such as gyrase."
+  IPR002288:
+    plain: "The tail end of gyrase subunit B, which differs from the equivalent human topoisomerase."
+  IPR002421:
+    plain: "Trims DNA from the 5' end, which lets the polymerase remove flaps and repair breaks."
+  IPR003008:
+    plain: "Binds and breaks down GTP, which drives FtsZ (and tubulin) to form polymers."
+  IPR003132:
+    plain: "The antibody-binding part of staphylococcal protein A, repeated five times in the protein."
+  IPR003583:
+    plain: "A small helix-hairpin-helix motif that grips DNA without reading its sequence."
+  IPR003593:
+    plain: "An AAA+ ATPase module: it uses ATP to drive movement or changes in shape."
+  IPR003594:
+    plain: "An ATP-binding module shared with histidine kinases and the HSP90 chaperone."
+  IPR003615:
+    plain: "An HNH nuclease: one of the two cutting parts that Cas9 and similar enzymes use on DNA."
+  IPR004160:
+    plain: "The third and last part of EF-Tu, which helps hold the transfer RNA it delivers."
+  IPR004161:
+    plain: "The second, barrel-shaped part of EF-Tu, which grips the end of the transfer RNA."
+  IPR004199:
+    plain: "The small fifth part of beta-galactosidase, which reaches towards the active site."
+  IPR005225:
+    plain: "A small GTP-binding module, the switch that many proteins use to turn activity on and off."
+  IPR005311:
+    plain: "The front part of class B penicillin-binding proteins. InterPro notes that its exact function is not settled, though it is strongly implicated in these proteins pairing up."
+  IPR005543:
+    plain: "A PASTA module sticking out of the cell, found in penicillin-binding proteins and related kinases."
+  IPR005877:
+    plain: "A signal tag at the start of the protein that sends it out through the membrane in Gram-positive bacteria."
+  IPR006102:
+    plain: "An antibody-like sandwich of protein sheets that gives beta-galactosidase part of its shape."
+  IPR006103:
+    plain: "The catalytic part of family 2 glycoside hydrolases, which splits sugars apart."
+  IPR006104:
+    plain: "The sugar-binding part of family 2 glycoside hydrolases, which holds the sugar in place."
+  IPR006171:
+    plain: "A TOPRIM module, used by topoisomerases and primases to cut and rejoin DNA."
+  IPR006390:
+    plain: "The working part of dihydropteroate synthase, the enzyme in folate production that sulfonamides block."
+  IPR007120:
+    plain: "Holds the DNA-RNA hybrid inside RNA polymerase while the new RNA is being built."
+  IPR007197:
+    plain: "A radical SAM core, which creates a highly reactive radical to modify its target."
+  IPR007641:
+    plain: "Part seven of the RNA polymerase beta subunit, one of the pieces that complete its shape."
+  IPR007642:
+    plain: "Part two of the RNA polymerase beta subunit, forming one lobe of the enzyme."
+  IPR007644:
+    plain: "The protrusion of the RNA polymerase beta subunit, one of the enzyme's two large lobes."
+  IPR007645:
+    plain: "The fork part of the RNA polymerase beta subunit, next to the active site."
+  IPR007680:
+    plain: "The middle part of the enzyme that links arabinose sugars into the mycobacterial cell wall."
+  IPR007887:
+    plain: "The front part of penicillin-binding proteins, including PBP2a. InterPro describes a possible role in late cell-wall steps rather than an established one."
+  IPR011095:
+    plain: "The catalytic end of the ligase that joins the two D-alanines (or D-alanine and D-lactate) in cell-wall blocks."
+  IPR011127:
+    plain: "The front part of the D-Ala-D-Ala ligase, thought to hold the building blocks it joins."
+  IPR011761:
+    plain: "An ATP-grasp fold, which uses ATP to join two molecules together."
+  IPR012549:
+    plain: "The front part of bacterial phosphoethanolamine transferases, enzymes that modify membrane molecules."
+  IPR013506:
+    plain: "The second part of topoisomerase subunit B, which helps grip and move DNA."
+  IPR014981:
+    plain: "An outer part of flagellin with no specific function assigned; removing it makes the filament less stable."
+  IPR015361:
+    plain: "The region that gives Taq polymerase its 5'-3' exonuclease activity, so it can trim DNA as well as copy it."
+  IPR018316:
+    plain: "A two-layer sandwich part shared by FtsZ and tubulin, needed to form polymers."
+  IPR018392:
+    plain: "A LysM module, which binds peptidoglycan in bacteria (and chitin in other organisms)."
+  IPR019462:
+    plain: "An external part of the RNA polymerase beta subunit, on the outside of the enzyme."
+  IPR020045:
+    plain: "A helix-turn-helix part of the DNA polymerase exonuclease region that holds DNA."
+  IPR020046:
+    plain: "The arch at the start of the exonuclease region, which DNA threads through as it is trimmed."
+  IPR020587:
+    plain: "The surface where one RecA molecule joins the next, so RecA can coat DNA as a filament."
+  IPR020588:
+    plain: "The ATP-binding part of RecA, which powers the search for a matching DNA sequence."
+  IPR020598:
+    plain: "The front part of rRNA adenine methyltransferases such as Erm, which add methyl groups to ribosomal RNA."
+  IPR020846:
+    plain: "Twelve membrane-crossing helices that form the channel of a major facilitator superfamily transporter."
+  IPR024757:
+    plain: "The tail end of FtsZ, needed to constrict the cell and split it into two daughter cells."
+  IPR032237:
+    plain: "The part of Cas9 that recognises the short PAM sequence next to its target DNA."
+  IPR032239:
+    plain: "The bridge helix of Cas9, which lies in the groove that holds the guide RNA."
+  IPR032240:
+    plain: "The recognition (REC) lobe of Cas9, which holds the guide RNA and checks the target DNA."
+  IPR032312:
+    plain: "The fourth part of beta-galactosidase, a barrel that supports the enzyme's shape."
+  IPR032731:
+    plain: "The tail end of the arabinosyltransferase that builds the mycobacterial cell wall; a target of ethambutol."
+  IPR033114:
+    plain: "The HNH cutting part of Cas9, which cuts one of the two DNA strands."
+  IPR033720:
+    plain: "The second part of EF-Tu, which works with its GTP-binding part during protein synthesis."
+  IPR033900:
+    plain: "A barrel of protein strands that forms a water-filled pore through the outer membrane."
+  IPR034160:
+    plain: "The TOPRIM part of gyrase subunit B, used to cut and rejoin both DNA strands."
+  IPR035650:
+    plain: "The tail of ribosome protection proteins such as Tet(M), which releases tetracycline from the ribosome."
+  IPR040920:
+    plain: "A sugar-binding-type part at the front of the mycobacterial arabinosyltransferase."
+  IPR041095:
+    plain: "The third part of elongation factor G and related proteins, between the two ends of the protein."
+  IPR041423:
+    plain: "An insert in gyrase subunit B that shapes the DNA-binding site and passes signals between parts."
+  IPR041709:
+    plain: "The GTP-binding part of EF-Tu, which breaks down GTP to release the delivered transfer RNA."
+  IPR045155:
+    plain: "The catalytic core of class A beta-lactamases, where the beta-lactam ring of the antibiotic is cut."
+  IPR046358:
+    plain: "The tail end of flagellin, which packs into the core of the flagellum filament."
+  IPR049261:
+    plain: "A small part at the end of RecA that binds double-stranded DNA."
+  IPR049353:
+    plain: "The hook region of gyrase subunit B, between its TOPRIM and insert parts."
+  IPR049365:
+    plain: "A barrel-shaped outer part of enterobacterial flagellin."
+  IPR049428:
+    plain: "The front region of RecA, the DNA repair and recombination protein."
+  IPR049721:
+    plain: "The metal-containing core of VIM-type metallo-beta-lactamases, where carbapenems are cut."
+  IPR053905:
+    plain: "The second, barrel-shaped part of bacterial elongation factor G, which moves the ribosome along."
+  IPR055228:
+    plain: "The RuvC cutting part of Cas9, which cuts the second DNA strand."
+  IPR058130:
+    plain: "The tail end of phosphoethanolamine transferases, the enzymes that modify lipid A in the outer membrane."
+  IPR005517:
+    plain: "The fourth part of elongation factor G and EF2, which drives the ribosome one codon forward."

@@ -1,4 +1,4 @@
-"""Offline scientific-integrity checks for the saved reports and hand-checked notes.
+"""Offline scientific-integrity checks for the saved reports and public-health notes.
 
 Read-only: it never contacts a database and never changes a file. It checks that what
 the app will show matches the project's rules (correct protein, every fact sourced,
@@ -22,8 +22,8 @@ SNAPSHOTS = ROOT / "library" / "snapshots"
 FEATURED = ROOT / "library" / "featured.yaml"
 BIG_PICTURE = ROOT / "brief" / "big_picture"
 
-TRUST_NAMES = {"LAB_MEASURED", "EXPERT_REVIEWED", "HAND_CHECKED",
-               "COMPUTER_INFERRED", "AI_PREDICTED", "TEXT_MINED"}
+TRUST_NAMES = {"EXPERIMENTAL", "EXPERT_REVIEWED", "SOURCE_REVIEWED", "COMPUTATIONAL",
+               "AI_PREDICTED", "PENDING_REVIEW", "MIXED", "UNSPECIFIED"}
 TODAY = datetime.date.today()
 
 errors: list[str] = []

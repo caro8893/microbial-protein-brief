@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry C7C422 is reviewed by an expert curator.",
+   "text": "The UniProt entry C7C422 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt C7C422",
    "source_url": "https://www.uniprot.org/uniprotkb/C7C422/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Metallo-beta-lactamase type 2/VIM/IMP-1 (IPR058199); Metallo-beta-lactamase type 2-like (IPR050855).",
    "source_name": "InterPro C7C422",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/C7C422/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Metallo-beta-lactamase (amino acids 72-250).",
    "source_name": "InterPro C7C422",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/C7C422/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 3PG4 (2011) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"The crystal structure of New Delhi Metallo-beta lactamase (NDM-1)\".",
+   "text": "PDB 3PG4 (2011) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"The crystal structure of New Delhi Metallo-beta lactamase (NDM-1)\".",
    "source_name": "PDB 3PG4",
    "source_url": "https://www.rcsb.org/structure/3PG4",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3RKJ (2011) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"Crystal Structure of New Delhi Metallo-Beta-Lactamase-1 from Klebsiella pnueumoniae\".",
+   "text": "PDB 3RKJ (2011) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"Crystal Structure of New Delhi Metallo-Beta-Lactamase-1 from Klebsiella pnueumoniae\".",
    "source_name": "PDB 3RKJ",
    "source_url": "https://www.rcsb.org/structure/3RKJ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3RKK (2011) is a lab-measured structure by x-ray diffraction at 2.35 Å resolution: \"Crystal Structure of New Delhi Metallo-Beta-Lactamase-1 from Klebsiella pneumoniae\".",
+   "text": "PDB 3RKK (2011) is an experimentally determined structure by x-ray diffraction at 2.35 Å resolution: \"Crystal Structure of New Delhi Metallo-Beta-Lactamase-1 from Klebsiella pneumoniae\".",
    "source_name": "PDB 3RKK",
    "source_url": "https://www.rcsb.org/structure/3RKK",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3SBL (2011) is a lab-measured structure by x-ray diffraction at 2.31 Å resolution: \"Crystal Structure of New Delhi Metal-beta-lactamase-1 from Klebsiella pneumoniae\".",
+   "text": "PDB 3SBL (2011) is an experimentally determined structure by x-ray diffraction at 2.31 Å resolution: \"Crystal Structure of New Delhi Metal-beta-lactamase-1 from Klebsiella pneumoniae\".",
    "source_name": "PDB 3SBL",
    "source_url": "https://www.rcsb.org/structure/3SBL",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3SFP (2011) is a lab-measured structure by x-ray diffraction at 2.27 Å resolution: \"Crystal Structure of the Mono-Zinc-boundform of New Delhi Metallo-beta-Lactamase-1 from Klebsiella pneumoniae\".",
+   "text": "PDB 3SFP (2011) is an experimentally determined structure by x-ray diffraction at 2.27 Å resolution: \"Crystal Structure of the Mono-Zinc-boundform of New Delhi Metallo-beta-Lactamase-1 from Klebsiella pneumoniae\".",
    "source_name": "PDB 3SFP",
    "source_url": "https://www.rcsb.org/structure/3SFP",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "115 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/C7C422/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-33 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-33 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB C7C422",
    "source_url": "https://alphafold.ebi.ac.uk/entry/C7C422",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB C7C422",
    "source_url": "https://alphafold.ebi.ac.uk/entry/C7C422",
    "trust": "AI_PREDICTED",
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

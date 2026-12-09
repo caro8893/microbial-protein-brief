@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P9WGR1 is reviewed by an expert curator.",
+   "text": "The UniProt entry P9WGR1 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P9WGR1",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WGR1/entry",
    "trust": "EXPERT_REVIEWED",
@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: Enoyl-[acyl-carrier-protein] reductase (NADH) (IPR014358); Mycobacterial enoyl-ACP reductase (IPR053410); Short-chain dehydrogenase/reductase SDR (IPR002347).",
    "source_name": "InterPro P9WGR1",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P9WGR1/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1BVR (1999) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"M.TB. ENOYL-ACP REDUCTASE (INHA) IN COMPLEX WITH NAD+ AND C16-FATTY-ACYL-SUBSTRATE\".",
+   "text": "PDB 1BVR (1999) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"M.TB. ENOYL-ACP REDUCTASE (INHA) IN COMPLEX WITH NAD+ AND C16-FATTY-ACYL-SUBSTRATE\".",
    "source_name": "PDB 1BVR",
    "source_url": "https://www.rcsb.org/structure/1BVR",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ENY (1996) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"CRYSTAL STRUCTURE AND FUNCTION OF THE ISONIAZID TARGET OF MYCOBACTERIUM TUBERCULOSIS\".",
+   "text": "PDB 1ENY (1996) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"CRYSTAL STRUCTURE AND FUNCTION OF THE ISONIAZID TARGET OF MYCOBACTERIUM TUBERCULOSIS\".",
    "source_name": "PDB 1ENY",
    "source_url": "https://www.rcsb.org/structure/1ENY",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ENZ (1996) is a lab-measured structure by x-ray diffraction at 2.70 Å resolution: \"CRYSTAL STRUCTURE AND FUNCTION OF THE ISONIAZID TARGET OF MYCOBACTERIUM TUBERCULOSIS\".",
+   "text": "PDB 1ENZ (1996) is an experimentally determined structure by x-ray diffraction at 2.70 Å resolution: \"CRYSTAL STRUCTURE AND FUNCTION OF THE ISONIAZID TARGET OF MYCOBACTERIUM TUBERCULOSIS\".",
    "source_name": "PDB 1ENZ",
    "source_url": "https://www.rcsb.org/structure/1ENZ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1P44 (2003) is a lab-measured structure by x-ray diffraction at 2.70 Å resolution: \"Targeting tuberculosis and malaria through inhibition of enoyl reductase: compound activity and structural data\".",
+   "text": "PDB 1P44 (2003) is an experimentally determined structure by x-ray diffraction at 2.70 Å resolution: \"Targeting tuberculosis and malaria through inhibition of enoyl reductase: compound activity and structural data\".",
    "source_name": "PDB 1P44",
    "source_url": "https://www.rcsb.org/structure/1P44",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1P45 (2003) is a lab-measured structure by x-ray diffraction at 2.60 Å resolution: \"Targeting tuberculosis and malaria through inhibition of enoyl reductase: compound activity and structural data\".",
+   "text": "PDB 1P45 (2003) is an experimentally determined structure by x-ray diffraction at 2.60 Å resolution: \"Targeting tuberculosis and malaria through inhibition of enoyl reductase: compound activity and structural data\".",
    "source_name": "PDB 1P45",
    "source_url": "https://www.rcsb.org/structure/1P45",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "126 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WGR1/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 204-210 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 204-210 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P9WGR1",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P9WGR1",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WGR1",
    "trust": "AI_PREDICTED",
@@ -173,50 +173,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to kasA with a combined score of 1.00 (0-1), based mainly on curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with kasA (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to fabG1 with a combined score of 1.00 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with fabG1 (combined score 1.00 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to kasB with a combined score of 1.00 (0-1), based mainly on curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with kasB (combined score 1.00 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to fas with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with fas (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to hadB with a combined score of 0.99 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with hadB (combined score 0.99 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1484",
    "source_url": "https://string-db.org/network/83332.Rv1484",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F22",
    "retrieved": "2026-12-07"
@@ -225,8 +225,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

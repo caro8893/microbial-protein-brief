@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P06179 is reviewed by an expert curator.",
+   "text": "The UniProt entry P06179 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P06179",
    "source_url": "https://www.uniprot.org/uniprotkb/P06179/entry",
    "trust": "EXPERT_REVIEWED",
@@ -66,7 +66,7 @@
    "text": "InterPro places this protein in the family: Flagellin (IPR001492).",
    "source_name": "InterPro P06179",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P06179/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "InterPro finds 4 domain(s) in this protein: Flagellin, N-terminal domain (amino acids 5-143); Flagellin D3 (amino acids 193-281); Flagellin, barrel domain (amino acids 347-390); Flagellin, C-terminal domain (amino acids 409-494).",
    "source_name": "InterPro P06179",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P06179/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -123,50 +123,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1IO1 (2001) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"CRYSTAL STRUCTURE OF F41 FRAGMENT OF FLAGELLIN\".",
+   "text": "PDB 1IO1 (2001) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"CRYSTAL STRUCTURE OF F41 FRAGMENT OF FLAGELLIN\".",
    "source_name": "PDB 1IO1",
    "source_url": "https://www.rcsb.org/structure/1IO1",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1UCU (2003) is a lab-measured structure by electron microscopy at 4.00 Å resolution: \"R-type straight flagellar filament made of full-length flagellin\".",
+   "text": "PDB 1UCU (2003) is an experimentally determined structure by electron microscopy at 4.00 Å resolution: \"R-type straight flagellar filament made of full-length flagellin\".",
    "source_name": "PDB 1UCU",
    "source_url": "https://www.rcsb.org/structure/1UCU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3A5X (2010) is a lab-measured structure by electron microscopy at 4.00 Å resolution: \"L-type straight flagellar filament made of full-length flagellin\".",
+   "text": "PDB 3A5X (2010) is an experimentally determined structure by electron microscopy at 4.00 Å resolution: \"L-type straight flagellar filament made of full-length flagellin\".",
    "source_name": "PDB 3A5X",
    "source_url": "https://www.rcsb.org/structure/3A5X",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5YUD (2018) is a lab-measured structure by electron microscopy at 4.28 Å resolution: \"Flagellin derivative in complex with the NLR protein NAIP5\".",
+   "text": "PDB 5YUD (2018) is an experimentally determined structure by electron microscopy at 4.28 Å resolution: \"Flagellin derivative in complex with the NLR protein NAIP5\".",
    "source_name": "PDB 5YUD",
    "source_url": "https://www.rcsb.org/structure/5YUD",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 6CH3 (2018) is a lab-measured structure by x-ray diffraction at 2.68 Å resolution: \"Crystal structure of the cytoplasmic domain of FlhA and FliS-FliC complex\".",
+   "text": "PDB 6CH3 (2018) is an experimentally determined structure by x-ray diffraction at 2.68 Å resolution: \"Crystal structure of the cytoplasmic domain of FlhA and FliS-FliC complex\".",
    "source_name": "PDB 6CH3",
    "source_url": "https://www.rcsb.org/structure/6CH3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "12 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P06179/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-6 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-6 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 489-495 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 489-495 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P06179",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P06179",
    "trust": "AI_PREDICTED",
@@ -223,50 +223,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgE with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgE (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgK with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgK (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to flgL with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with flgL (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to fliD with a combined score of 1.00 (0-1), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with fliD (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to fliS with a combined score of 1.00 (0-1), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with fliS (combined score 1.00 on a 0-1 scale), based mainly on experiments, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 99287.STM1959",
    "source_url": "https://string-db.org/network/99287.STM1959",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -275,8 +275,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

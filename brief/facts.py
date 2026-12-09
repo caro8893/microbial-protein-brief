@@ -7,7 +7,7 @@ Every piece of information the brief uses is stored as a Fact. A Fact always car
     filled in by a computer rule, or predicted by AI)
 
 The report shows every Fact with its source, label and date, and nothing else.
-That is the core idea of the whole project: nothing is invented.
+The tool adds no claims of its own; how far to trust each one is shown by its label.
 """
 
 import datetime
@@ -16,14 +16,42 @@ from enum import Enum
 
 
 class Trust(str, Enum):
-    """How a fact was produced. Shown to readers so they know how much to rely on it."""
+    """How a fact was produced. Shown to readers so they know how much to rely on it.
 
-    LAB_MEASURED = "Lab-measured"            # e.g. an X-ray structure in the PDB
-    EXPERT_REVIEWED = "Expert-reviewed"      # e.g. a reviewed (Swiss-Prot) UniProt entry
-    HAND_CHECKED = "Hand-checked source"     # e.g. CDC / WHO facts we verified ourselves
-    COMPUTER_INFERRED = "Computer-inferred"  # e.g. an unreviewed UniProt entry, domain scans
-    AI_PREDICTED = "AI-predicted"            # e.g. an AlphaFold structure
-    TEXT_MINED = "Text-mined / mixed"        # e.g. STRING links partly from reading papers
+    Eight labels, agreed for this project. The last one, "Evidence not specified", is not a
+    claim about the evidence: it marks a statement whose source does not say enough for its
+    supporting evidence to be classified. Such a statement still shows its database source,
+    any confidence score or evidence channels it came with, and its retrieval date.
+
+    Evidence type (how something was found out) is separate from database curation (who
+    checked the record) and from this project's own editorial review. A fact can be, for
+    example, computational in origin and still sit in an expert-reviewed database; the
+    label names the strongest thing that can honestly be said about this statement.
+    """
+
+    EXPERIMENTAL = "Experimental evidence"       # e.g. a measured structure in the PDB
+    EXPERT_REVIEWED = "Expert-reviewed"          # e.g. a reviewed (Swiss-Prot) UniProt entry
+    SOURCE_REVIEWED = "Source-reviewed"          # project text reviewed against its sources
+    COMPUTATIONAL = "Computational annotation"   # annotation rules, signature matches
+    AI_PREDICTED = "AI-predicted"                # e.g. an AlphaFold structure
+    PENDING_REVIEW = "Pending scientific review"  # project text awaiting that review
+    MIXED = "Mixed evidence"                     # several kinds of evidence together
+    UNSPECIFIED = "Evidence not specified"       # the source does not say what supports it
+
+
+# Labels used by snapshots saved before the vocabulary was agreed, so old files still load.
+LEGACY_TRUST_NAMES = {
+    "LAB_MEASURED": Trust.EXPERIMENTAL,
+    "HAND_CHECKED": Trust.SOURCE_REVIEWED,
+    "COMPUTER_INFERRED": Trust.COMPUTATIONAL,
+    "CURATED_DRAFT": Trust.PENDING_REVIEW,
+    "TEXT_MINED": Trust.MIXED,
+}
+
+
+def read_trust(name: str) -> Trust:
+    """The Trust a saved file names, old spellings included."""
+    return LEGACY_TRUST_NAMES.get(name) or Trust[name]
 
 
 @dataclass
@@ -37,7 +65,7 @@ class Fact:
     trust: Trust       # how it was produced
     hint: str = ""     # optional "where to look" tip for readers who click the link
     id: str = ""       # filled in later (F1, F2, ...) so a reader can point to it
-    retrieved: str = ""  # the date we fetched it (or hand-checked it), e.g. "2026-12-07"
+    retrieved: str = ""  # the date we fetched it (or checked it by hand), e.g. "2026-12-07"
 
 
 @dataclass
@@ -81,14 +109,14 @@ class FactSheet:
     @classmethod
     def from_dict(cls, data: dict) -> "FactSheet":
         sheet = cls(data["accession"], extras=data.get("extras", {}))
-        sheet.facts = [Fact(**{**f, "trust": Trust[f["trust"]]}) for f in data["facts"]]
+        sheet.facts = [Fact(**{**f, "trust": read_trust(f["trust"])}) for f in data["facts"]]
         sheet.gaps = [Gap(**g) for g in data["gaps"]]
         return sheet
 
     @property
     def retrieved_on(self) -> str:
         """The date the database facts were fetched (the newest date on any fact)."""
-        dates = [f.retrieved for f in self.facts if f.trust != Trust.HAND_CHECKED]
+        dates = [f.retrieved for f in self.facts if f.trust != Trust.SOURCE_REVIEWED]
         return max(dates) if dates else today()
 
 

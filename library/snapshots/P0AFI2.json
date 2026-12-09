@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0AFI2 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0AFI2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0AFI2",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AFI2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: DNA topoisomerase IV, subunit A, Gram-negative (IPR005742); Type II DNA Topoisomerases (IPR050220).",
    "source_name": "InterPro P0AFI2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AFI2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -56,7 +56,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: DNA topoisomerase, type IIA, domain A (amino acids 8-494).",
    "source_name": "InterPro P0AFI2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AFI2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -73,30 +73,30 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1ZVT (2005) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"Structure of the E. coli ParC C-terminal domain\".",
+   "text": "PDB 1ZVT (2005) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"Structure of the E. coli ParC C-terminal domain\".",
    "source_name": "PDB 1ZVT",
    "source_url": "https://www.rcsb.org/structure/1ZVT",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ZVU (2005) is a lab-measured structure by x-ray diffraction at 3.00 Å resolution: \"Structure of the full-length E. coli ParC subunit\".",
+   "text": "PDB 1ZVU (2005) is an experimentally determined structure by x-ray diffraction at 3.00 Å resolution: \"Structure of the full-length E. coli ParC subunit\".",
    "source_name": "PDB 1ZVU",
    "source_url": "https://www.rcsb.org/structure/1ZVU",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4MN4 (2013) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"Structural Basis for the MukB-topoisomerase IV Interaction\".",
+   "text": "PDB 4MN4 (2013) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"Structural Basis for the MukB-topoisomerase IV Interaction\".",
    "source_name": "PDB 4MN4",
    "source_url": "https://www.rcsb.org/structure/4MN4",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 491-496 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 491-496 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -123,7 +123,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 743-752 are predicted with low confidence, at the end of the protein.",
+   "text": "Amino acids 743-752 have low prediction confidence (pLDDT below 70), at the end of the protein.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -133,7 +133,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0AFI2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AFI2",
    "trust": "AI_PREDICTED",
@@ -143,50 +143,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to mukB with a combined score of 1.00 (0-1), based mainly on experiments, text mining.",
+   "text": "STRING reports a functional association with mukB (combined score 1.00 on a 0-1 scale), based mainly on experiments, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to parE with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with parE (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrB with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with gyrB (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene fusion, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to tufA with a combined score of 0.98 (0-1), based mainly on co-expression.",
+   "text": "STRING reports a functional association with tufA (combined score 0.98 on a 0-1 scale), based mainly on co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
-   "trust": "TEXT_MINED",
+   "trust": "COMPUTATIONAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to tufB with a combined score of 0.98 (0-1), based mainly on co-expression.",
+   "text": "STRING reports a functional association with tufB (combined score 0.98 on a 0-1 scale), based mainly on co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3019",
    "source_url": "https://string-db.org/network/511145.b3019",
-   "trust": "TEXT_MINED",
+   "trust": "COMPUTATIONAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -195,8 +195,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

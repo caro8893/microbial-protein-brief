@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P20173 is reviewed by an expert curator.",
+   "text": "The UniProt entry P20173 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P20173",
    "source_url": "https://www.uniprot.org/uniprotkb/P20173/entry",
    "trust": "EXPERT_REVIEWED",
@@ -36,7 +36,7 @@
    "text": "InterPro places this protein in the family: Ribosomal RNA adenine methyltransferase KsgA/Erm (IPR001737).",
    "source_name": "InterPro P20173",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P20173/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -46,7 +46,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Ribosomal RNA adenine methylase transferase, N-terminal (amino acids 17-179).",
    "source_name": "InterPro P20173",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P20173/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -73,7 +73,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-8 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-8 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P20173",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P20173",
    "trust": "AI_PREDICTED",
@@ -83,7 +83,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P20173",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P20173",
    "trust": "AI_PREDICTED",
@@ -95,13 +95,13 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "structure",
    "source_name": "PDB",
-   "reason": "No lab-measured 3D structure is linked to this UniProt entry."
+   "reason": "No experimentally determined 3D structure is linked to this UniProt entry."
   },
   {
    "section": "partners",

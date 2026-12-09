@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry I6XD65 is reviewed by an expert curator.",
+   "text": "The UniProt entry I6XD65 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt I6XD65",
    "source_url": "https://www.uniprot.org/uniprotkb/I6XD65/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Isochorismatase Family Nicotinamidases (IPR052347).",
    "source_name": "InterPro I6XD65",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/I6XD65/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Isochorismatase-like domain (amino acids 3-183).",
    "source_name": "InterPro I6XD65",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/I6XD65/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,10 +83,10 @@
   },
   {
    "section": "structure",
-   "text": "PDB 3PL1 (2011) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"Determination of the crystal structure of the pyrazinamidase from M.tuberculosis : a structure-function analysis for prediction resistance to pyrazinamide.\". Bound small molecules: FE2.",
+   "text": "PDB 3PL1 (2011) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"Determination of the crystal structure of the pyrazinamidase from M.tuberculosis : a structure-function analysis for prediction resistance to pyrazinamide.\". Bound small molecules: FE2.",
    "source_name": "PDB 3PL1",
    "source_url": "https://www.rcsb.org/structure/3PL1",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -103,7 +103,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB I6XD65",
    "source_url": "https://alphafold.ebi.ac.uk/entry/I6XD65",
    "trust": "AI_PREDICTED",
@@ -113,50 +113,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to pncB1 with a combined score of 0.99 (0-1), based mainly on curated databases, gene fusion, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with pncB1 (combined score 0.99 on a 0-1 scale), based mainly on curated databases, gene fusion, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv2043c",
    "source_url": "https://string-db.org/network/83332.Rv2043c",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to pncB2 with a combined score of 0.99 (0-1), based mainly on curated databases, gene fusion, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with pncB2 (combined score 0.99 on a 0-1 scale), based mainly on curated databases, gene fusion, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv2043c",
    "source_url": "https://string-db.org/network/83332.Rv2043c",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpsL with a combined score of 0.97 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with rpsL (combined score 0.97 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv2043c",
    "source_url": "https://string-db.org/network/83332.Rv2043c",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to inhA with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with inhA (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv2043c",
    "source_url": "https://string-db.org/network/83332.Rv2043c",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrA with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with gyrA (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv2043c",
    "source_url": "https://string-db.org/network/83332.Rv2043c",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -165,8 +165,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

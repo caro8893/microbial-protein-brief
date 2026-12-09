@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P62593 is reviewed by an expert curator.",
+   "text": "The UniProt entry P62593 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P62593",
    "source_url": "https://www.uniprot.org/uniprotkb/P62593/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Beta-lactamase TEM-12-like (IPR058200); Beta-lactamase, class-A (IPR000871).",
    "source_name": "InterPro P62593",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P62593/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Beta-lactamase class A, catalytic domain (amino acids 33-286).",
    "source_name": "InterPro P62593",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P62593/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1AXB (1998) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"TEM-1 BETA-LACTAMASE FROM ESCHERICHIA COLI INHIBITED WITH AN ACYLATION TRANSITION STATE ANALOG\". Bound small molecules: FOS.",
+   "text": "PDB 1AXB (1998) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"TEM-1 BETA-LACTAMASE FROM ESCHERICHIA COLI INHIBITED WITH AN ACYLATION TRANSITION STATE ANALOG\". Bound small molecules: FOS.",
    "source_name": "PDB 1AXB",
    "source_url": "https://www.rcsb.org/structure/1AXB",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1BT5 (1999) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"CRYSTAL STRUCTURE OF THE IMIPENEM INHIBITED TEM-1 BETA-LACTAMASE FROM ESCHERICHIA COLI\". Bound small molecules: IM2.",
+   "text": "PDB 1BT5 (1999) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"CRYSTAL STRUCTURE OF THE IMIPENEM INHIBITED TEM-1 BETA-LACTAMASE FROM ESCHERICHIA COLI\". Bound small molecules: IM2.",
    "source_name": "PDB 1BT5",
    "source_url": "https://www.rcsb.org/structure/1BT5",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1BTL (1995) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"CRYSTAL STRUCTURE OF ESCHERICHIA COLI TEM1 BETA-LACTAMASE AT 1.8 ANGSTROMS RESOLUTION\".",
+   "text": "PDB 1BTL (1995) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"CRYSTAL STRUCTURE OF ESCHERICHIA COLI TEM1 BETA-LACTAMASE AT 1.8 ANGSTROMS RESOLUTION\".",
    "source_name": "PDB 1BTL",
    "source_url": "https://www.rcsb.org/structure/1BTL",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1CK3 (1999) is a lab-measured structure by x-ray diffraction at 2.28 Å resolution: \"N276D MUTANT OF ESCHERICHIA COLI TEM-1 BETA-LACTAMASE\".",
+   "text": "PDB 1CK3 (1999) is an experimentally determined structure by x-ray diffraction at 2.28 Å resolution: \"N276D MUTANT OF ESCHERICHIA COLI TEM-1 BETA-LACTAMASE\".",
    "source_name": "PDB 1CK3",
    "source_url": "https://www.rcsb.org/structure/1CK3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1ERM (2000) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"X-RAY CRYSTAL STRUCTURE OF TEM-1 BETA LACTAMASE IN COMPLEX WITH A DESIGNED BORONIC ACID INHIBITOR (1R)-1-ACETAMIDO-2-(3-CARBOXYPHENYL)ETHANE BORONIC ACID\". Bound small molecules: BJI.",
+   "text": "PDB 1ERM (2000) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"X-RAY CRYSTAL STRUCTURE OF TEM-1 BETA LACTAMASE IN COMPLEX WITH A DESIGNED BORONIC ACID INHIBITOR (1R)-1-ACETAMIDO-2-(3-CARBOXYPHENYL)ETHANE BORONIC ACID\". Bound small molecules: BJI.",
    "source_name": "PDB 1ERM",
    "source_url": "https://www.rcsb.org/structure/1ERM",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "78 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P62593/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-24 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-24 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P62593",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P62593",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P62593",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P62593",
    "trust": "AI_PREDICTED",
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

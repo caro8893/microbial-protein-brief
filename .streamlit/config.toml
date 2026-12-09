@@ -1,2 +1,9 @@
+# The app's colours and fonts (Streamlit reads this file automatically).
+# Navy for actions and headings, muted teal for accents, off-white background.
 [theme]
-primaryColor = "#1f5fbf"
+base = "light"
+primaryColor = "#1b3a5c"
+backgroundColor = "#f8f7f3"
+secondaryBackgroundColor = "#e9efee"
+textColor = "#1a2433"
+font = "sans serif"

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0AD64 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0AD64 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0AD64",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AD64/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Beta-lactamase, class-A (IPR000871).",
    "source_name": "InterPro P0AD64",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AD64/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Beta-lactamase class A, catalytic domain (amino acids 32-284).",
    "source_name": "InterPro P0AD64",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0AD64/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1ONG (2003) is a lab-measured structure by x-ray diffraction at 1.10 Å resolution: \"SHV-1 beta-lactamase with a penem inhibitor\". Bound small molecules: WY4.",
+   "text": "PDB 1ONG (2003) is an experimentally determined structure by x-ray diffraction at 1.10 Å resolution: \"SHV-1 beta-lactamase with a penem inhibitor\". Bound small molecules: WY4.",
    "source_name": "PDB 1ONG",
    "source_url": "https://www.rcsb.org/structure/1ONG",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1Q2P (2004) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"SHV-1 class A beta-lactamase complexed with penem WAY185229\". Bound small molecules: WY2.",
+   "text": "PDB 1Q2P (2004) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"SHV-1 class A beta-lactamase complexed with penem WAY185229\". Bound small molecules: WY2.",
    "source_name": "PDB 1Q2P",
    "source_url": "https://www.rcsb.org/structure/1Q2P",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1RCJ (2004) is a lab-measured structure by x-ray diffraction at 1.63 Å resolution: \"Crystal structure of E166A mutant of SHV-1 beta-lactamase with the trans-enamine intermediate of tazobactam\". Bound small molecules: TBI.",
+   "text": "PDB 1RCJ (2004) is an experimentally determined structure by x-ray diffraction at 1.63 Å resolution: \"Crystal structure of E166A mutant of SHV-1 beta-lactamase with the trans-enamine intermediate of tazobactam\". Bound small molecules: TBI.",
    "source_name": "PDB 1RCJ",
    "source_url": "https://www.rcsb.org/structure/1RCJ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1SHV (1999) is a lab-measured structure by x-ray diffraction at 1.98 Å resolution: \"STRUCTURE OF SHV-1 BETA-LACTAMASE\".",
+   "text": "PDB 1SHV (1999) is an experimentally determined structure by x-ray diffraction at 1.98 Å resolution: \"STRUCTURE OF SHV-1 BETA-LACTAMASE\".",
    "source_name": "PDB 1SHV",
    "source_url": "https://www.rcsb.org/structure/1SHV",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1TDG (2004) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"Complex of S130G SHV-1 beta-lactamase with tazobactam\". Bound small molecules: MDD, TBE.",
+   "text": "PDB 1TDG (2004) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"Complex of S130G SHV-1 beta-lactamase with tazobactam\". Bound small molecules: MDD, TBE.",
    "source_name": "PDB 1TDG",
    "source_url": "https://www.rcsb.org/structure/1TDG",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "44 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0AD64/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-20 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-20 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P0AD64",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AD64",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0AD64",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0AD64",
    "trust": "AI_PREDICTED",
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

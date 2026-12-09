@@ -54,7 +54,7 @@ def test_accession_pattern():
 def test_uniprot_collect_labels_trust_and_reports_missing_function():
     sheet = FactSheet("Q93IC2")
     uniprot.collect(sheet, UNREVIEWED_ENTRY)
-    assert all(f.trust == Trust.COMPUTER_INFERRED for f in sheet.facts)
+    assert all(f.trust == Trust.COMPUTATIONAL for f in sheet.facts)
     assert any("668 amino acids" in f.text for f in sheet.facts)
     assert any(g.section == "function" for g in sheet.gaps)
     assert sheet.extras["uniprot"]["pdb_ids"] == ["1MWT", "1VQQ"]
@@ -116,7 +116,7 @@ def test_big_picture_for_meca_is_hand_checked_and_sourced():
     sheet = FactSheet("Q93IC2")
     assert big_picture.collect(sheet, "Q93IC2", "mecA")
     assert {f.section for f in sheet.facts} == {"organism", "society", "detect"}
-    assert all(f.trust == Trust.HAND_CHECKED and f.source_url.startswith("https://") for f in sheet.facts)
+    assert all(f.trust == Trust.SOURCE_REVIEWED and f.source_url.startswith("https://") for f in sheet.facts)
 
 
 def test_interpro_uses_family_when_no_domains(monkeypatch):
@@ -140,3 +140,36 @@ def test_location_sentence_is_tidy_and_never_repeats():
     assert uniprot.location_sentence(["Secreted"]) == "It is secreted: made inside the cell and sent outside it."
     assert uniprot.location_sentence(["Cytoplasm", "Cell inner membrane", "Cytoplasm"]) == \
         "It is found in the cytoplasm and the cell inner membrane."
+
+
+def test_organism_filter_narrows_the_uniprot_query():
+    assert uniprot.build_query("mecA", "Staphylococcus aureus") == '(mecA) AND (organism_name:"Staphylococcus aureus")'
+    assert uniprot.build_query("mecA", "") == "mecA"
+
+
+def test_string_links_are_labelled_by_their_evidence_not_their_score():
+    """Mixed evidence means several kinds of evidence, never a single channel or a score."""
+    from brief.facts import Trust
+    from brief.sources.string_db import link_trust
+
+    assert link_trust({"escore": 0.8, "score": 0.99}) == Trust.EXPERIMENTAL
+    assert link_trust({"escore": 0.4, "tscore": 0.9}) == Trust.MIXED
+    assert link_trust({"ascore": 0.6}) == Trust.COMPUTATIONAL
+    assert link_trust({"dscore": 0.6}) == Trust.EXPERT_REVIEWED
+    # Text mining alone, or a high combined score with no strong channel, states nothing.
+    assert link_trust({"tscore": 0.95}) == Trust.UNSPECIFIED
+    assert link_trust({"score": 0.95, "escore": 0.1, "tscore": 0.2}) == Trust.UNSPECIFIED
+
+
+def test_saved_reports_use_the_agreed_vocabulary():
+    """No saved fact may carry a label from before the vocabulary was agreed."""
+    import json
+    from pathlib import Path
+
+    from brief.facts import LEGACY_TRUST_NAMES, Trust
+
+    names = {t.name for t in Trust}
+    for path in (Path(__file__).resolve().parent.parent / "library" / "snapshots").glob("*.json"):
+        for fact in json.loads(path.read_text())["facts"]:
+            assert fact["trust"] in names, f"{path.name} still uses {fact['trust']}"
+            assert fact["trust"] not in LEGACY_TRUST_NAMES

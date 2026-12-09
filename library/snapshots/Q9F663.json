@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q9F663 is reviewed by an expert curator.",
+   "text": "The UniProt entry Q9F663 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt Q9F663",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9F663/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Beta-lactamase, class-A (IPR000871); Carbapenem-hydrolyzing beta-lactamase KPC-2/ Beta-lactamase SME-1-like (IPR058220).",
    "source_name": "InterPro Q9F663",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q9F663/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Beta-lactamase class A, catalytic domain (amino acids 33-286).",
    "source_name": "InterPro Q9F663",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q9F663/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 2OV5 (2007) is a lab-measured structure by x-ray diffraction at 1.85 Å resolution: \"Crystal structure of the KPC-2 carbapenemase\".",
+   "text": "PDB 2OV5 (2007) is an experimentally determined structure by x-ray diffraction at 1.85 Å resolution: \"Crystal structure of the KPC-2 carbapenemase\".",
    "source_name": "PDB 2OV5",
    "source_url": "https://www.rcsb.org/structure/2OV5",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3E2K (2009) is a lab-measured structure by x-ray diffraction at 2.10 Å resolution: \"Crystal Structure of the KPC-2 Beta-lactamase/Beta-lactamase inhibitor protein (BLIP)\".",
+   "text": "PDB 3E2K (2009) is an experimentally determined structure by x-ray diffraction at 2.10 Å resolution: \"Crystal Structure of the KPC-2 Beta-lactamase/Beta-lactamase inhibitor protein (BLIP)\".",
    "source_name": "PDB 3E2K",
    "source_url": "https://www.rcsb.org/structure/3E2K",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3E2L (2009) is a lab-measured structure by x-ray diffraction at 1.87 Å resolution: \"Crystal Structure of the KPC-2 Beta-lactamase/Beta-lactamase inhibitor protein (BLIP)\".",
+   "text": "PDB 3E2L (2009) is an experimentally determined structure by x-ray diffraction at 1.87 Å resolution: \"Crystal Structure of the KPC-2 Beta-lactamase/Beta-lactamase inhibitor protein (BLIP)\".",
    "source_name": "PDB 3E2L",
    "source_url": "https://www.rcsb.org/structure/3E2L",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3RXW (2012) is a lab-measured structure by x-ray diffraction at 1.26 Å resolution: \"KPC-2 carbapenemase in complex with PSR3-226\". Bound small molecules: SR3.",
+   "text": "PDB 3RXW (2012) is an experimentally determined structure by x-ray diffraction at 1.26 Å resolution: \"KPC-2 carbapenemase in complex with PSR3-226\". Bound small molecules: SR3.",
    "source_name": "PDB 3RXW",
    "source_url": "https://www.rcsb.org/structure/3RXW",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3RXX (2012) is a lab-measured structure by x-ray diffraction at 1.62 Å resolution: \"KPC-2 carbapenemase in complex with 3-NPBA\". Bound small molecules: NPB.",
+   "text": "PDB 3RXX (2012) is an experimentally determined structure by x-ray diffraction at 1.62 Å resolution: \"KPC-2 carbapenemase in complex with 3-NPBA\". Bound small molecules: NPB.",
    "source_name": "PDB 3RXX",
    "source_url": "https://www.rcsb.org/structure/3RXX",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "86 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9F663/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-22 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-22 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB Q9F663",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q9F663",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q9F663",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q9F663",
    "trust": "AI_PREDICTED",
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

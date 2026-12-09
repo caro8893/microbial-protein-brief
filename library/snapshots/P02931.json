@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P02931 is reviewed by an expert curator.",
+   "text": "The UniProt entry P02931 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
    "trust": "EXPERT_REVIEWED",
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 23 to 28 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 30 to 45 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "A short stretch from amino acid 61 to 73 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "A short stretch from amino acid 76 to 88 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "A short stretch from amino acid 105 to 113 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "A short stretch from amino acid 116 to 122 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "A short stretch from amino acid 157 to 163 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "A short stretch from amino acid 172 to 181 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "A short stretch from amino acid 194 to 204 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "A short stretch from amino acid 206 to 217 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "A short stretch from amino acid 233 to 244 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -196,7 +196,7 @@
    "text": "A short stretch from amino acid 246 to 257 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -206,7 +206,7 @@
    "text": "A short stretch from amino acid 275 to 287 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F21",
    "retrieved": "2026-12-07"
@@ -216,7 +216,7 @@
    "text": "A short stretch from amino acid 290 to 303 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F22",
    "retrieved": "2026-12-07"
@@ -226,7 +226,7 @@
    "text": "A short stretch from amino acid 314 to 325 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F23",
    "retrieved": "2026-12-07"
@@ -236,7 +236,7 @@
    "text": "A short stretch from amino acid 328 to 337 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -246,7 +246,7 @@
    "text": "A short stretch from amino acid 353 to 362 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P02931",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F25",
    "retrieved": "2026-12-07"
@@ -256,7 +256,7 @@
    "text": "InterPro places this protein in the family: Gram-negative bacterial outer membrane porin (IPR050298); Porin, gammaproteobacterial (IPR001897); Porin, Gram-negative type (IPR001702).",
    "source_name": "InterPro P02931",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P02931/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -266,7 +266,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Porin domain, Gram-negative type (amino acids 31-362).",
    "source_name": "InterPro P02931",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P02931/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -283,50 +283,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1BT9 (1999) is a lab-measured structure by x-ray diffraction at 3.00 Å resolution: \"OMPF PORIN MUTANT D74A\".",
+   "text": "PDB 1BT9 (1999) is an experimentally determined structure by x-ray diffraction at 3.00 Å resolution: \"OMPF PORIN MUTANT D74A\".",
    "source_name": "PDB 1BT9",
    "source_url": "https://www.rcsb.org/structure/1BT9",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F29",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1GFM (1996) is a lab-measured structure by x-ray diffraction at 3.50 Å resolution: \"OMPF PORIN (MUTANT D113G)\".",
+   "text": "PDB 1GFM (1996) is an experimentally determined structure by x-ray diffraction at 3.50 Å resolution: \"OMPF PORIN (MUTANT D113G)\".",
    "source_name": "PDB 1GFM",
    "source_url": "https://www.rcsb.org/structure/1GFM",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F30",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1GFN (1996) is a lab-measured structure by x-ray diffraction at 3.10 Å resolution: \"OMPF PORIN DELETION (MUTANT DELTA 109-114)\".",
+   "text": "PDB 1GFN (1996) is an experimentally determined structure by x-ray diffraction at 3.10 Å resolution: \"OMPF PORIN DELETION (MUTANT DELTA 109-114)\".",
    "source_name": "PDB 1GFN",
    "source_url": "https://www.rcsb.org/structure/1GFN",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F31",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1GFO (1996) is a lab-measured structure by x-ray diffraction at 3.30 Å resolution: \"OMPF PORIN (MUTANT R132P)\".",
+   "text": "PDB 1GFO (1996) is an experimentally determined structure by x-ray diffraction at 3.30 Å resolution: \"OMPF PORIN (MUTANT R132P)\".",
    "source_name": "PDB 1GFO",
    "source_url": "https://www.rcsb.org/structure/1GFO",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F32",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1GFP (1996) is a lab-measured structure by x-ray diffraction at 2.70 Å resolution: \"OMPF PORIN (MUTANT R42C)\".",
+   "text": "PDB 1GFP (1996) is an experimentally determined structure by x-ray diffraction at 2.70 Å resolution: \"OMPF PORIN (MUTANT R42C)\".",
    "source_name": "PDB 1GFP",
    "source_url": "https://www.rcsb.org/structure/1GFP",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F33",
    "retrieved": "2026-12-07"
@@ -336,7 +336,7 @@
    "text": "47 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P02931/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F34",
    "retrieved": "2026-12-07"
@@ -353,7 +353,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-22 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-22 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P02931",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02931",
    "trust": "AI_PREDICTED",
@@ -363,7 +363,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P02931",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P02931",
    "trust": "AI_PREDICTED",
@@ -373,50 +373,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to ompC with a combined score of 1.00 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with ompC (combined score 1.00 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0929",
    "source_url": "https://string-db.org/network/511145.b0929",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F38",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to btuB with a combined score of 0.99 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with btuB (combined score 0.99 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0929",
    "source_url": "https://string-db.org/network/511145.b0929",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F39",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to tsx with a combined score of 0.99 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with tsx (combined score 0.99 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0929",
    "source_url": "https://string-db.org/network/511145.b0929",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F40",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to ompR with a combined score of 0.98 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with ompR (combined score 0.98 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0929",
    "source_url": "https://string-db.org/network/511145.b0929",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F41",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to phoE with a combined score of 0.98 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with phoE (combined score 0.98 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0929",
    "source_url": "https://string-db.org/network/511145.b0929",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F42",
    "retrieved": "2026-12-07"
@@ -425,8 +425,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

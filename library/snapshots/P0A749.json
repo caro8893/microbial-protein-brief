@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0A749 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0A749 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0A749",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A749/entry",
    "trust": "EXPERT_REVIEWED",
@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: UDP-N-acetylglucosamine 1-carboxyvinyltransferase (IPR005750).",
    "source_name": "InterPro P0A749",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A749/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -56,7 +56,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Enolpyruvate transferase domain (amino acids 6-406).",
    "source_name": "InterPro P0A749",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A749/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -73,50 +73,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1A2N (1998) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"STRUCTURE OF THE C115A MUTANT OF MURA COMPLEXED WITH THE FLUORINATED ANALOG OF THE REACTION TETRAHEDRAL INTERMEDIATE\".",
+   "text": "PDB 1A2N (1998) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"STRUCTURE OF THE C115A MUTANT OF MURA COMPLEXED WITH THE FLUORINATED ANALOG OF THE REACTION TETRAHEDRAL INTERMEDIATE\".",
    "source_name": "PDB 1A2N",
    "source_url": "https://www.rcsb.org/structure/1A2N",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1UAE (1997) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"STRUCTURE OF UDP-N-ACETYLGLUCOSAMINE ENOLPYRUVYL TRANSFERASE\".",
+   "text": "PDB 1UAE (1997) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"STRUCTURE OF UDP-N-ACETYLGLUCOSAMINE ENOLPYRUVYL TRANSFERASE\".",
    "source_name": "PDB 1UAE",
    "source_url": "https://www.rcsb.org/structure/1UAE",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2Z2C (2008) is a lab-measured structure by x-ray diffraction at 2.05 Å resolution: \"MURA inhibited by unag-cnicin adduct\". Bound small molecules: UDC, UDP.",
+   "text": "PDB 2Z2C (2008) is an experimentally determined structure by x-ray diffraction at 2.05 Å resolution: \"MURA inhibited by unag-cnicin adduct\". Bound small molecules: UDC, UDP.",
    "source_name": "PDB 2Z2C",
    "source_url": "https://www.rcsb.org/structure/2Z2C",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3ISS (2009) is a lab-measured structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of enolpyruvyl-UDP-GlcNAc synthase (MurA):UDP-N-acetylmuramic acid:phosphite from Escherichia coli\".",
+   "text": "PDB 3ISS (2009) is an experimentally determined structure by x-ray diffraction at 2.50 Å resolution: \"Crystal structure of enolpyruvyl-UDP-GlcNAc synthase (MurA):UDP-N-acetylmuramic acid:phosphite from Escherichia coli\".",
    "source_name": "PDB 3ISS",
    "source_url": "https://www.rcsb.org/structure/3ISS",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3KQJ (2010) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"MurA binary complex with UDP-N-acetylglucosamine\".",
+   "text": "PDB 3KQJ (2010) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"MurA binary complex with UDP-N-acetylglucosamine\".",
    "source_name": "PDB 3KQJ",
    "source_url": "https://www.rcsb.org/structure/3KQJ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "8 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A749/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -143,7 +143,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0A749",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A749",
    "trust": "AI_PREDICTED",
@@ -153,50 +153,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to murB with a combined score of 1.00 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with murB (combined score 1.00 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3189",
    "source_url": "https://string-db.org/network/511145.b3189",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to glmU with a combined score of 0.99 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with glmU (combined score 0.99 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3189",
    "source_url": "https://string-db.org/network/511145.b3189",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to murE with a combined score of 0.99 (0-1), based mainly on co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with murE (combined score 0.99 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3189",
    "source_url": "https://string-db.org/network/511145.b3189",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to murF with a combined score of 0.99 (0-1), based mainly on co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with murF (combined score 0.99 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3189",
    "source_url": "https://string-db.org/network/511145.b3189",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to murC with a combined score of 0.99 (0-1), based mainly on co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with murC (combined score 0.99 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3189",
    "source_url": "https://string-db.org/network/511145.b3189",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -205,8 +205,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

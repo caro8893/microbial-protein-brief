@@ -66,18 +66,63 @@ print("4. Web page: search and build the report through the app")
 from streamlit.testing.v1 import AppTest  # noqa: E402
 
 at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+home = " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
+                + [h.proto.body for h in at.get("html")])
+check("Discover the proteins behind microbial life" in home
+      and "featured organisms" in home, "the home page shows the hero and the live counts")
+check(all(n in home for n in ("Cellular Machinery", "Protein Structure")),
+      "the home page offers the topic entry points")
 at.text_input[0].input("Q93IC2")
 submit = [b for b in at.button if b.label in ("Search",)]
 (submit[0].click() if submit else at).run()
-build = [b for b in at.button if b.label.startswith(("Build report", "Make the report"))]
-check(bool(build), "the protein picker offered Q93IC2")
-if build:
-    build[0].click().run()
+open_buttons = [b for b in at.button if b.label == "View report"]
+check(bool(open_buttons), "the search results offered a View report button for Q93IC2")
+if open_buttons:
+    open_buttons[0].click().run()
 check(not at.exception, f"page ran without errors {at.exception or ''}")
-text = " ".join([m.value for m in at.markdown] + [h.proto.body for h in at.get("html")])
+text = " ".join([m.value for m in at.markdown] + [c.value for c in at.caption]
+                + [h.proto.body for h in at.get("html")])
 check("Q93IC2" in text and "PDB" in text, "report shown with PDB facts")
+check("At a glance" in text and "The organism" in text and "Key concepts" in text,
+      "the plain-language overview is shown on the report")
+check("Explore with AI" in text, "the Explore with AI tab is offered")
+check(any(b.label.startswith("\u2190 Back") for b in at.button), "the open report offers a way back")
+check(not any(b.label == "View report" for b in at.button),
+      "the result list is replaced by the report")
 if at.tabs:
     print("     tabs:", [t.label for t in at.tabs])
+
+try:
+    from brief import library, search as search_rules
+except ImportError:
+    search_rules = None
+if search_rules:
+    print("5. Proteins that share a name: mecA, PBP2a, Q93IC2, P37958")
+
+    def matches(query, organism=""):
+        if uniprot.ACCESSION_PATTERN.match(query.upper()):
+            return [{**c, "origin": "uniprot"} for c in uniprot.find_candidates(query)]
+        feat = search_rules.featured_matches(query, organism, library.all_entries(), library.snapshot_summary)
+        return search_rules.combine(query, organism, feat, uniprot.find_candidates(query, organism=organism))
+
+    for query, organism in [("mecA", ""), ("mecA", "Staphylococcus aureus"), ("PBP2a", ""), ("Q93IC2", ""), ("P37958", "")]:
+        found = matches(query, organism)
+        print(f"   '{query}'" + (f" + organism '{organism}'" if organism else "") + f": {len(found)} results")
+        for c in found[:5]:
+            print(f"     {c['origin']:8} {c['accession']} | {c['name']} | {c['gene']} | {c['organism']} | {c['length']} aa")
+        tops = [c["accession"] for c in found]
+        if query == "mecA":
+            check(tops[:2] == ["Q93IC2", "P07944"] and all(c["origin"] == "featured" for c in found[:2]),
+                  f"mecA{' (S. aureus)' if organism else ''}: PBP2a entries first, labelled featured")
+            check(any(c["origin"] == "uniprot" and "Adapter" in (c["name"] or "") for c in found),
+                  "the adapter MecA proteins are still listed")
+        if query == "PBP2a":
+            check(set(tops[:2]) == {"Q93IC2", "P07944"}, "PBP2a: both PBP2a entries first")
+        if query == "Q93IC2":
+            check(tops == ["Q93IC2"], "Q93IC2: exactly that entry")
+        if query == "P37958":
+            check(tops == ["P37958"] and "Adapter" in found[0]["name"] and "subtilis" in found[0]["organism"],
+                  "P37958: exactly the B. subtilis adapter MecA, not PBP2a")
 
 print("\nRESULT:", "all checks passed" if not problems else f"{len(problems)} problem(s): {problems}")
 sys.exit(1 if problems else 0)

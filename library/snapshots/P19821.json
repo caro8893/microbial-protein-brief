@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P19821 is reviewed by an expert curator.",
+   "text": "The UniProt entry P19821 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P19821",
    "source_url": "https://www.uniprot.org/uniprotkb/P19821/entry",
    "trust": "EXPERT_REVIEWED",
@@ -36,7 +36,7 @@
    "text": "InterPro places this protein in the family: DNA polymerase A (IPR002298); DNA polymerase 1 (IPR018320).",
    "source_name": "InterPro P19821",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P19821/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -46,7 +46,7 @@
    "text": "InterPro finds 6 domain(s) in this protein: 5'-3' exonuclease (amino acids 12-264); 5'-3' exonuclease, alpha-helical arch, N-terminal (amino acids 14-173); DNA polymerase I-like, H3TH domain (amino acids 175-260); Helix-hairpin-helix DNA-binding motif, class 1 (amino acids 191-235); Taq polymerase, thermostable, exonuclease region (amino acids 295-420); DNA-directed DNA polymerase, family A, palm domain (amino acids 454-828).",
    "source_name": "InterPro P19821",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P19821/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -113,50 +113,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1BGX (1998) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"TAQ POLYMERASE IN COMPLEX WITH TP7, AN INHIBITORY FAB\".",
+   "text": "PDB 1BGX (1998) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"TAQ POLYMERASE IN COMPLEX WITH TP7, AN INHIBITORY FAB\".",
    "source_name": "PDB 1BGX",
    "source_url": "https://www.rcsb.org/structure/1BGX",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1JXE (1997) is a lab-measured structure by x-ray diffraction at 2.85 Å resolution: \"STOFFEL FRAGMENT OF TAQ DNA POLYMERASE I\".",
+   "text": "PDB 1JXE (1997) is an experimentally determined structure by x-ray diffraction at 2.85 Å resolution: \"STOFFEL FRAGMENT OF TAQ DNA POLYMERASE I\".",
    "source_name": "PDB 1JXE",
    "source_url": "https://www.rcsb.org/structure/1JXE",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1KTQ (1996) is a lab-measured structure by x-ray diffraction at 2.50 Å resolution: \"DNA POLYMERASE\".",
+   "text": "PDB 1KTQ (1996) is an experimentally determined structure by x-ray diffraction at 2.50 Å resolution: \"DNA POLYMERASE\".",
    "source_name": "PDB 1KTQ",
    "source_url": "https://www.rcsb.org/structure/1KTQ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1QSS (1999) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"DDGTP-TRAPPED CLOSED TERNARY COMPLEX OF THE LARGE FRAGMENT OF DNA POLYMERASE I FROM THERMUS AQUATICUS\". Bound small molecules: DG3.",
+   "text": "PDB 1QSS (1999) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"DDGTP-TRAPPED CLOSED TERNARY COMPLEX OF THE LARGE FRAGMENT OF DNA POLYMERASE I FROM THERMUS AQUATICUS\". Bound small molecules: DG3.",
    "source_name": "PDB 1QSS",
    "source_url": "https://www.rcsb.org/structure/1QSS",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1QSY (1999) is a lab-measured structure by x-ray diffraction at 2.30 Å resolution: \"DDATP-Trapped closed ternary complex of the large fragment of DNA Polymerase I from thermus aquaticus\". Bound small molecules: DDS.",
+   "text": "PDB 1QSY (1999) is an experimentally determined structure by x-ray diffraction at 2.30 Å resolution: \"DDATP-Trapped closed ternary complex of the large fragment of DNA Polymerase I from thermus aquaticus\". Bound small molecules: DDS.",
    "source_name": "PDB 1QSY",
    "source_url": "https://www.rcsb.org/structure/1QSY",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "78 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P19821/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-10 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-10 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 288-292 are predicted with low confidence, between the Helix-hairpin-helix DNA-binding motif, class 1 and Taq polymerase, thermostable, exonuclease region domains, likely a flexible linker.",
+   "text": "Amino acids 288-292 have low prediction confidence (pLDDT below 70), between the Helix-hairpin-helix DNA-binding motif, class 1 and Taq polymerase, thermostable, exonuclease region domains, likely a flexible linker.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P19821",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P19821",
    "trust": "AI_PREDICTED",
@@ -215,8 +215,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

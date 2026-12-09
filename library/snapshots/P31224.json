@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P31224 is reviewed by an expert curator.",
+   "text": "The UniProt entry P31224 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
    "trust": "EXPERT_REVIEWED",
@@ -76,7 +76,7 @@
    "text": "A short stretch from amino acid 10 to 28 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 337 to 356 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 366 to 385 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "A short stretch from amino acid 392 to 413 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "A short stretch from amino acid 439 to 457 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "A short stretch from amino acid 466 to 490 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "A short stretch from amino acid 539 to 555 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "A short stretch from amino acid 872 to 888 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "A short stretch from amino acid 899 to 918 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "A short stretch from amino acid 925 to 943 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "A short stretch from amino acid 973 to 992 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "A short stretch from amino acid 999 to 1018 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P31224",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -196,7 +196,7 @@
    "text": "InterPro places this protein in the family: Multidrug resistance protein MdtF-like (IPR004764); Acriflavin resistance protein (IPR001036).",
    "source_name": "InterPro P31224",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P31224/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -213,50 +213,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1IWG (2002) is a lab-measured structure by x-ray diffraction at 3.50 Å resolution: \"Crystal structure of Bacterial Multidrug Efflux transporter AcrB\".",
+   "text": "PDB 1IWG (2002) is an experimentally determined structure by x-ray diffraction at 3.50 Å resolution: \"Crystal structure of Bacterial Multidrug Efflux transporter AcrB\".",
    "source_name": "PDB 1IWG",
    "source_url": "https://www.rcsb.org/structure/1IWG",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1OY6 (2003) is a lab-measured structure by x-ray diffraction at 3.68 Å resolution: \"Structural Basis of the Multiple Binding Capacity of the AcrB Multidrug Efflux Pump\".",
+   "text": "PDB 1OY6 (2003) is an experimentally determined structure by x-ray diffraction at 3.68 Å resolution: \"Structural Basis of the Multiple Binding Capacity of the AcrB Multidrug Efflux Pump\".",
    "source_name": "PDB 1OY6",
    "source_url": "https://www.rcsb.org/structure/1OY6",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1OY8 (2003) is a lab-measured structure by x-ray diffraction at 3.63 Å resolution: \"Structural Basis of Multiple Drug Binding Capacity of the AcrB Multidrug Efflux Pump\".",
+   "text": "PDB 1OY8 (2003) is an experimentally determined structure by x-ray diffraction at 3.63 Å resolution: \"Structural Basis of Multiple Drug Binding Capacity of the AcrB Multidrug Efflux Pump\".",
    "source_name": "PDB 1OY8",
    "source_url": "https://www.rcsb.org/structure/1OY8",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1OY9 (2003) is a lab-measured structure by x-ray diffraction at 3.80 Å resolution: \"Structural Basis of Multiple Drug Binding Capacity of the AcrB Multidrug Efflux Pump\".",
+   "text": "PDB 1OY9 (2003) is an experimentally determined structure by x-ray diffraction at 3.80 Å resolution: \"Structural Basis of Multiple Drug Binding Capacity of the AcrB Multidrug Efflux Pump\".",
    "source_name": "PDB 1OY9",
    "source_url": "https://www.rcsb.org/structure/1OY9",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1OYD (2003) is a lab-measured structure by x-ray diffraction at 3.80 Å resolution: \"Structural Basis of Multiple Binding Capacity of the AcrB multidrug Efflux Pump\".",
+   "text": "PDB 1OYD (2003) is an experimentally determined structure by x-ray diffraction at 3.80 Å resolution: \"Structural Basis of Multiple Binding Capacity of the AcrB multidrug Efflux Pump\".",
    "source_name": "PDB 1OYD",
    "source_url": "https://www.rcsb.org/structure/1OYD",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -266,7 +266,7 @@
    "text": "122 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P31224/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -283,7 +283,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 501-510 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 501-510 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -293,7 +293,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1034-1049 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1034-1049 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -303,7 +303,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P31224",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P31224",
    "trust": "AI_PREDICTED",
@@ -313,50 +313,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to acrA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with acrA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F32",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to tolC with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with tolC (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F33",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to mdtA with a combined score of 0.99 (0-1), based mainly on curated databases, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with mdtA (combined score 0.99 on a 0-1 scale), based mainly on curated databases, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F34",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to acrE with a combined score of 0.98 (0-1), based mainly on curated databases, co-occurrence across species.",
+   "text": "STRING reports a functional association with acrE (combined score 0.98 on a 0-1 scale), based mainly on curated databases, co-occurrence across species. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F35",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to cusC with a combined score of 0.98 (0-1), based mainly on gene fusion, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with cusC (combined score 0.98 on a 0-1 scale), based mainly on gene fusion, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0462",
    "source_url": "https://string-db.org/network/511145.b0462",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F36",
    "retrieved": "2026-12-07"
@@ -365,8 +365,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

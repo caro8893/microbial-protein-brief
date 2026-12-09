@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P0A8V2 is reviewed by an expert curator.",
+   "text": "The UniProt entry P0A8V2 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P0A8V2",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A8V2/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: DNA-directed RNA polymerase beta subunit, bacterial-type (IPR010243); DNA-directed RNA polymerase, subunit 2 (IPR015712).",
    "source_name": "InterPro P0A8V2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A8V2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 6 domain(s) in this protein: RNA polymerase, beta subunit, protrusion (amino acids 27-499); RNA polymerase Rpb2, domain 2 (amino acids 151-454); RNA polymerase Rpb2, domain 3 (amino acids 513-580); DNA-directed RNA polymerase, beta subunit, external 1 domain (amino acids 591-656); DNA-directed RNA polymerase, subunit 2, hybrid-binding domain (amino acids 717-1235); RNA polymerase Rpb2, domain 7 (amino acids 1266-1341).",
    "source_name": "InterPro P0A8V2",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P0A8V2/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -133,50 +133,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 10MA (2026) is a lab-measured structure by electron microscopy at 2.90 Å resolution: \"Closed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a closed active site (closed TL, SI3 and RH-FL)\".",
+   "text": "PDB 10MA (2026) is an experimentally determined structure by electron microscopy at 2.90 Å resolution: \"Closed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a closed active site (closed TL, SI3 and RH-FL)\".",
    "source_name": "PDB 10MA",
    "source_url": "https://www.rcsb.org/structure/10MA",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 10MB (2026) is a lab-measured structure by electron microscopy at 2.90 Å resolution: \"Open1 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
+   "text": "PDB 10MB (2026) is an experimentally determined structure by electron microscopy at 2.90 Å resolution: \"Open1 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
    "source_name": "PDB 10MB",
    "source_url": "https://www.rcsb.org/structure/10MB",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 10MC (2026) is a lab-measured structure by electron microscopy at 2.80 Å resolution: \"Open2 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
+   "text": "PDB 10MC (2026) is an experimentally determined structure by electron microscopy at 2.80 Å resolution: \"Open2 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
    "source_name": "PDB 10MC",
    "source_url": "https://www.rcsb.org/structure/10MC",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 10MD (2026) is a lab-measured structure by electron microscopy at 2.80 Å resolution: \"Open3 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
+   "text": "PDB 10MD (2026) is an experimentally determined structure by electron microscopy at 2.80 Å resolution: \"Open3 Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with an open active site (open TL, SI3 and RH-FL)\".",
    "source_name": "PDB 10MD",
    "source_url": "https://www.rcsb.org/structure/10MD",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 10ME (2026) is a lab-measured structure by electron microscopy at 4.00 Å resolution: \"SemiClosed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a semi-closed active site (closed TL and SI3, open RH-FL)\".",
+   "text": "PDB 10ME (2026) is an experimentally determined structure by electron microscopy at 4.00 Å resolution: \"SemiClosed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a semi-closed active site (closed TL and SI3, open RH-FL)\".",
    "source_name": "PDB 10ME",
    "source_url": "https://www.rcsb.org/structure/10ME",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "386 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P0A8V2/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 906-911 are predicted with low confidence, inside the DNA-directed RNA polymerase, subunit 2, hybrid-binding domain.",
+   "text": "Amino acids 906-911 have low prediction confidence (pLDDT below 70), inside the DNA-directed RNA polymerase, subunit 2, hybrid-binding domain.",
    "source_name": "AlphaFold DB P0A8V2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A8V2",
    "trust": "AI_PREDICTED",
@@ -213,7 +213,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P0A8V2",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P0A8V2",
    "trust": "AI_PREDICTED",
@@ -223,50 +223,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoS with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, text mining.",
+   "text": "STRING reports a functional association with rpoS (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoD with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpoD (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to nusA with a combined score of 1.00 (0-1), based mainly on experiments, co-occurrence across species, co-expression.",
+   "text": "STRING reports a functional association with nusA (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-occurrence across species, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpoA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, co-occurrence across species, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpsD with a combined score of 1.00 (0-1), based mainly on experiments, co-expression, text mining.",
+   "text": "STRING reports a functional association with rpsD (combined score 1.00 on a 0-1 scale), based mainly on experiments, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b3987",
    "source_url": "https://string-db.org/network/511145.b3987",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F27",
    "retrieved": "2026-12-07"
@@ -275,8 +275,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

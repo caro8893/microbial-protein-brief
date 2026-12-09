@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry A0A0R6L508 is reviewed by an expert curator.",
+   "text": "The UniProt entry A0A0R6L508 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "A short stretch from amino acid 15 to 35 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "A short stretch from amino acid 48 to 68 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "A short stretch from amino acid 74 to 94 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 123 to 143 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 158 to 178 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt A0A0R6L508",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "InterPro places this protein in the family: Phosphatidylethanolamine transferase Mcr-1 (IPR058128); Phosphoethanolamine transferase (IPR040423).",
    "source_name": "InterPro A0A0R6L508",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A0A0R6L508/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "InterPro finds 3 domain(s) in this protein: Phosphoethanolamine transferase, N-terminal (amino acids 61-207); Phosphoethanolamine transferase, C-terminal domain (amino acids 236-529); Sulfatase domain (amino acids 239-528).",
    "source_name": "InterPro A0A0R6L508",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/A0A0R6L508/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -153,50 +153,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 5GOV (2016) is a lab-measured structure by x-ray diffraction at 2.33 Å resolution: \"Crystal Structure of MCR-1, a phosphoethanolamine transferase, extracellular domain\".",
+   "text": "PDB 5GOV (2016) is an experimentally determined structure by x-ray diffraction at 2.33 Å resolution: \"Crystal Structure of MCR-1, a phosphoethanolamine transferase, extracellular domain\".",
    "source_name": "PDB 5GOV",
    "source_url": "https://www.rcsb.org/structure/5GOV",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5GRR (2017) is a lab-measured structure by x-ray diffraction at 1.45 Å resolution: \"Crystal structure of MCR-1\".",
+   "text": "PDB 5GRR (2017) is an experimentally determined structure by x-ray diffraction at 1.45 Å resolution: \"Crystal structure of MCR-1\".",
    "source_name": "PDB 5GRR",
    "source_url": "https://www.rcsb.org/structure/5GRR",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5K4P (2016) is a lab-measured structure by x-ray diffraction at 1.32 Å resolution: \"Catalytic Domain of MCR-1 phosphoethanolamine transferase\".",
+   "text": "PDB 5K4P (2016) is an experimentally determined structure by x-ray diffraction at 1.32 Å resolution: \"Catalytic Domain of MCR-1 phosphoethanolamine transferase\".",
    "source_name": "PDB 5K4P",
    "source_url": "https://www.rcsb.org/structure/5K4P",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F18",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5LRM (2016) is a lab-measured structure by x-ray diffraction at 1.75 Å resolution: \"Structure of di-zinc MCR-1 in P41212 space group\".",
+   "text": "PDB 5LRM (2016) is an experimentally determined structure by x-ray diffraction at 1.75 Å resolution: \"Structure of di-zinc MCR-1 in P41212 space group\".",
    "source_name": "PDB 5LRM",
    "source_url": "https://www.rcsb.org/structure/5LRM",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F19",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 5LRN (2016) is a lab-measured structure by x-ray diffraction at 1.55 Å resolution: \"Structure of mono-zinc MCR-1 in P21 space group\".",
+   "text": "PDB 5LRN (2016) is an experimentally determined structure by x-ray diffraction at 1.55 Å resolution: \"Structure of mono-zinc MCR-1 in P21 space group\".",
    "source_name": "PDB 5LRN",
    "source_url": "https://www.rcsb.org/structure/5LRN",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F20",
    "retrieved": "2026-12-07"
@@ -206,7 +206,7 @@
    "text": "19 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/A0A0R6L508/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F21",
    "retrieved": "2026-12-07"
@@ -223,7 +223,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-11 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-11 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB A0A0R6L508",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A0A0R6L508",
    "trust": "AI_PREDICTED",
@@ -233,7 +233,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB A0A0R6L508",
    "source_url": "https://alphafold.ebi.ac.uk/entry/A0A0R6L508",
    "trust": "AI_PREDICTED",
@@ -245,8 +245,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

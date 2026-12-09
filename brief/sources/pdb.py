@@ -1,7 +1,7 @@
 """PDB: "Has anyone measured this protein's real 3D shape?"
 
 The Protein Data Bank stores shapes measured in a lab (X-ray crystallography, cryo-EM,
-NMR). These are measurements, so they get the LAB_MEASURED label. We take the list of
+NMR). These are measurements, so they get the EXPERIMENTAL label. We take the list of
 PDB IDs from the UniProt entry, then ask the RCSB PDB for details about each one.
 """
 
@@ -35,7 +35,7 @@ def parse_entry(pdb_id: str, data: dict) -> dict:
 
 def collect(sheet: FactSheet, pdb_ids: list[str]) -> None:
     if not pdb_ids:
-        sheet.add_gap("structure", "PDB", "No lab-measured 3D structure is linked to this UniProt entry.")
+        sheet.add_gap("structure", "PDB", "No experimentally determined 3D structure is linked to this UniProt entry.")
         return
 
     structures = []
@@ -48,11 +48,11 @@ def collect(sheet: FactSheet, pdb_ids: list[str]) -> None:
         resolution = f" at {s['resolution']:.2f} Å resolution" if s["resolution"] else ""
         bound = (f" Bound small molecules: {', '.join(s['ligands'])}." if s["ligands"] else "")
         sheet.add(Fact("structure",
-                       f"PDB {pdb_id} ({s['year']}) is a lab-measured structure by {s['method'].lower()}{resolution}: \"{s['title']}\".{bound}",
-                       f"PDB {pdb_id}", entry_page(pdb_id), Trust.LAB_MEASURED,
+                       f"PDB {pdb_id} ({s['year']}) is an experimentally determined structure by {s['method'].lower()}{resolution}: \"{s['title']}\".{bound}",
+                       f"PDB {pdb_id}", entry_page(pdb_id), Trust.EXPERIMENTAL,
                        hint="Title, method and resolution are at the top; ligands are under 'Small Molecules'."))
 
     if len(pdb_ids) > MAX_STRUCTURES:
         sheet.add(Fact("structure", f"{len(pdb_ids)} structures are linked in total; the first {MAX_STRUCTURES} are summarised here.",
-                       "UniProt", f"https://www.uniprot.org/uniprotkb/{sheet.accession}/entry#structure", Trust.LAB_MEASURED))
+                       "UniProt", f"https://www.uniprot.org/uniprotkb/{sheet.accession}/entry#structure", Trust.EXPERIMENTAL))
     sheet.extras["structures"] = structures

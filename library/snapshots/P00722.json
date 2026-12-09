@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P00722 is reviewed by an expert curator.",
+   "text": "The UniProt entry P00722 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P00722",
    "source_url": "https://www.uniprot.org/uniprotkb/P00722/entry",
    "trust": "EXPERT_REVIEWED",
@@ -36,7 +36,7 @@
    "text": "InterPro places this protein in the family: Beta-galactosidase, bacterial-type (IPR050347); Glycoside hydrolase, family 2, beta-galactosidase (IPR023933); Glycoside hydrolase, family 2 (IPR006101).",
    "source_name": "InterPro P00722",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00722/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -46,7 +46,7 @@
    "text": "InterPro finds 5 domain(s) in this protein: Glycosyl hydrolases family 2, sugar binding domain (amino acids 52-219); Glycoside hydrolase family 2, immunoglobulin-like beta-sandwich (amino acids 221-334); Glycoside hydrolase family 2, catalytic domain (amino acids 336-630); Beta-galactosidase, domain 4 (amino acids 637-723); Beta galactosidase small chain/ domain 5 (amino acids 749-1022).",
    "source_name": "InterPro P00722",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P00722/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -103,50 +103,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1DP0 (2001) is a lab-measured structure by x-ray diffraction at 1.70 Å resolution: \"E. COLI BETA-GALACTOSIDASE AT 1.7 ANGSTROM\".",
+   "text": "PDB 1DP0 (2001) is an experimentally determined structure by x-ray diffraction at 1.70 Å resolution: \"E. COLI BETA-GALACTOSIDASE AT 1.7 ANGSTROM\".",
    "source_name": "PDB 1DP0",
    "source_url": "https://www.rcsb.org/structure/1DP0",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1F4A (2001) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"E. COLI (LACZ) BETA-GALACTOSIDASE (NCS CONSTRAINED MONOMER-ORTHORHOMBIC)\".",
+   "text": "PDB 1F4A (2001) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"E. COLI (LACZ) BETA-GALACTOSIDASE (NCS CONSTRAINED MONOMER-ORTHORHOMBIC)\".",
    "source_name": "PDB 1F4A",
    "source_url": "https://www.rcsb.org/structure/1F4A",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1F4H (2001) is a lab-measured structure by x-ray diffraction at 2.80 Å resolution: \"E. COLI (LACZ) BETA-GALACTOSIDASE (ORTHORHOMBIC)\".",
+   "text": "PDB 1F4H (2001) is an experimentally determined structure by x-ray diffraction at 2.80 Å resolution: \"E. COLI (LACZ) BETA-GALACTOSIDASE (ORTHORHOMBIC)\".",
    "source_name": "PDB 1F4H",
    "source_url": "https://www.rcsb.org/structure/1F4H",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1HN1 (2001) is a lab-measured structure by x-ray diffraction at 3.00 Å resolution: \"E. COLI (LAC Z) BETA-GALACTOSIDASE (ORTHORHOMBIC)\".",
+   "text": "PDB 1HN1 (2001) is an experimentally determined structure by x-ray diffraction at 3.00 Å resolution: \"E. COLI (LAC Z) BETA-GALACTOSIDASE (ORTHORHOMBIC)\".",
    "source_name": "PDB 1HN1",
    "source_url": "https://www.rcsb.org/structure/1HN1",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1JYN (2001) is a lab-measured structure by x-ray diffraction at 1.80 Å resolution: \"E. COLI (lacZ) BETA-GALACTOSIDASE (E537Q) IN COMPLEX WITH LACTOSE\".",
+   "text": "PDB 1JYN (2001) is an experimentally determined structure by x-ray diffraction at 1.80 Å resolution: \"E. COLI (lacZ) BETA-GALACTOSIDASE (E537Q) IN COMPLEX WITH LACTOSE\".",
    "source_name": "PDB 1JYN",
    "source_url": "https://www.rcsb.org/structure/1JYN",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "83 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P00722/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -173,7 +173,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-5 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-5 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P00722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
@@ -183,7 +183,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P00722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P00722",
    "trust": "AI_PREDICTED",
@@ -193,50 +193,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacY with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with lacY (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F20",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacA with a combined score of 0.99 (0-1), based mainly on gene neighbourhood, co-expression, text mining.",
+   "text": "STRING reports a functional association with lacA (combined score 0.99 on a 0-1 scale), based mainly on gene neighbourhood, co-expression, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F21",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to galM with a combined score of 0.96 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with galM (combined score 0.96 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to galK with a combined score of 0.96 (0-1), based mainly on co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with galK (combined score 0.96 on a 0-1 scale), based mainly on co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to lacI with a combined score of 0.95 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with lacI (combined score 0.95 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 511145.b0344",
    "source_url": "https://string-db.org/network/511145.b0344",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
@@ -250,8 +250,8 @@
   },
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P9WNL7 is reviewed by an expert curator.",
+   "text": "The UniProt entry P9WNL7 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
    "trust": "EXPERT_REVIEWED",
@@ -66,7 +66,7 @@
    "text": "A short stretch from amino acid 28 to 50 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -76,7 +76,7 @@
    "text": "A short stretch from amino acid 217 to 239 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F8",
    "retrieved": "2026-12-07"
@@ -86,7 +86,7 @@
    "text": "A short stretch from amino acid 271 to 293 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -96,7 +96,7 @@
    "text": "A short stretch from amino acid 402 to 419 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "A short stretch from amino acid 434 to 456 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -116,7 +116,7 @@
    "text": "A short stretch from amino acid 472 to 494 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F12",
    "retrieved": "2026-12-07"
@@ -126,7 +126,7 @@
    "text": "A short stretch from amino acid 541 to 558 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "A short stretch from amino acid 570 to 587 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -146,7 +146,7 @@
    "text": "A short stretch from amino acid 597 to 619 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F15",
    "retrieved": "2026-12-07"
@@ -156,7 +156,7 @@
    "text": "A short stretch from amino acid 626 to 648 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F16",
    "retrieved": "2026-12-07"
@@ -166,7 +166,7 @@
    "text": "A short stretch from amino acid 663 to 685 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "A short stretch from amino acid 698 to 720 is predicted to cross the membrane, anchoring the protein.",
    "source_name": "UniProt P9WNL7",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WNL7/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Topology' under Subcellular location.",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -186,7 +186,7 @@
    "text": "InterPro finds 3 domain(s) in this protein: Arabinosyltransferas, concanavalin like domain (amino acids 51-209); Arabinofuranosyltransferase, central domain (amino acids 214-688); Arabinosyltransferase, C-terminal (amino acids 719-1095).",
    "source_name": "InterPro P9WNL7",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P9WNL7/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F19",
    "retrieved": "2026-12-07"
@@ -223,10 +223,10 @@
   },
   {
    "section": "structure",
-   "text": "PDB 7BVF (2020) is a lab-measured structure by electron microscopy at 2.97 Å resolution: \"Cryo-EM structure of Mycobacterium tuberculosis arabinosyltransferase EmbA-EmbB-AcpM2 in complex with ethambutol\".",
+   "text": "PDB 7BVF (2020) is an experimentally determined structure by electron microscopy at 2.97 Å resolution: \"Cryo-EM structure of Mycobacterium tuberculosis arabinosyltransferase EmbA-EmbB-AcpM2 in complex with ethambutol\".",
    "source_name": "PDB 7BVF",
    "source_url": "https://www.rcsb.org/structure/7BVF",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F23",
    "retrieved": "2026-12-07"
@@ -243,7 +243,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-22 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-22 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P9WNL7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WNL7",
    "trust": "AI_PREDICTED",
@@ -253,7 +253,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 244-270 are predicted with low confidence, inside the Arabinofuranosyltransferase, central domain.",
+   "text": "Amino acids 244-270 have low prediction confidence (pLDDT below 70), inside the Arabinofuranosyltransferase, central domain.",
    "source_name": "AlphaFold DB P9WNL7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WNL7",
    "trust": "AI_PREDICTED",
@@ -263,7 +263,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P9WNL7",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WNL7",
    "trust": "AI_PREDICTED",
@@ -273,50 +273,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to embA with a combined score of 1.00 (0-1), based mainly on experiments, curated databases, gene neighbourhood, co-expression.",
+   "text": "STRING reports a functional association with embA (combined score 1.00 on a 0-1 scale), based mainly on experiments, curated databases, gene neighbourhood, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv3795",
    "source_url": "https://string-db.org/network/83332.Rv3795",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F28",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to aftA with a combined score of 0.99 (0-1), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with aftA (combined score 0.99 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv3795",
    "source_url": "https://string-db.org/network/83332.Rv3795",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F29",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to rpoB with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with rpoB (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv3795",
    "source_url": "https://string-db.org/network/83332.Rv3795",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F30",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to inhA with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with inhA (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv3795",
    "source_url": "https://string-db.org/network/83332.Rv3795",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F31",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to gyrB with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with gyrB (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv3795",
    "source_url": "https://string-db.org/network/83332.Rv3795",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F32",
    "retrieved": "2026-12-07"
@@ -325,8 +325,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

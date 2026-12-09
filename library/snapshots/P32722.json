@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P32722 is reviewed by an expert curator.",
+   "text": "The UniProt entry P32722 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P32722",
    "source_url": "https://www.uniprot.org/uniprotkb/P32722/entry",
    "trust": "EXPERT_REVIEWED",
@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: Outer membrane porin, bacterial (IPR005318).",
    "source_name": "InterPro P32722",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P32722/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -63,30 +63,30 @@
   },
   {
    "section": "structure",
-   "text": "PDB 2ODJ (2007) is a lab-measured structure by x-ray diffraction at 2.90 Å resolution: \"Crystal structure of the outer membrane protein OprD from Pseudomonas aeruginosa\".",
+   "text": "PDB 2ODJ (2007) is an experimentally determined structure by x-ray diffraction at 2.90 Å resolution: \"Crystal structure of the outer membrane protein OprD from Pseudomonas aeruginosa\".",
    "source_name": "PDB 2ODJ",
    "source_url": "https://www.rcsb.org/structure/2ODJ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F7",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 3SY7 (2012) is a lab-measured structure by x-ray diffraction at 2.15 Å resolution: \"Improved crystal structure of Pseudomonas aeruginosa OprD\".",
+   "text": "PDB 3SY7 (2012) is an experimentally determined structure by x-ray diffraction at 2.15 Å resolution: \"Improved crystal structure of Pseudomonas aeruginosa OprD\".",
    "source_name": "PDB 3SY7",
    "source_url": "https://www.rcsb.org/structure/3SY7",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F8",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4FOZ (2013) is a lab-measured structure by x-ray diffraction at 2.40 Å resolution: \"Crystal Structure of OccD1 (OprD) Y282R/D307H\".",
+   "text": "PDB 4FOZ (2013) is an experimentally determined structure by x-ray diffraction at 2.40 Å resolution: \"Crystal Structure of OccD1 (OprD) Y282R/D307H\".",
    "source_name": "PDB 4FOZ",
    "source_url": "https://www.rcsb.org/structure/4FOZ",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
@@ -103,7 +103,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-24 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-24 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P32722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P32722",
    "trust": "AI_PREDICTED",
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P32722",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P32722",
    "trust": "AI_PREDICTED",
@@ -123,50 +123,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to oprF with a combined score of 0.95 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with oprF (combined score 0.95 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0958",
    "source_url": "https://string-db.org/network/208964.PA0958",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to oprB with a combined score of 0.91 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with oprB (combined score 0.91 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0958",
    "source_url": "https://string-db.org/network/208964.PA0958",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to mexB with a combined score of 0.90 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with mexB (combined score 0.90 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0958",
    "source_url": "https://string-db.org/network/208964.PA0958",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to mexR with a combined score of 0.90 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with mexR (combined score 0.90 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0958",
    "source_url": "https://string-db.org/network/208964.PA0958",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to mexA with a combined score of 0.90 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with mexA (combined score 0.90 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 208964.PA0958",
    "source_url": "https://string-db.org/network/208964.PA0958",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "domains",

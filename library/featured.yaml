@@ -5,10 +5,13 @@
 #   - WHO-BPPL-2024: the organism/resistance appears on the WHO Bacterial Priority Pathogens List 2024
 #   - WHO-FPPL-2022: the organism appears on the WHO Fungal Priority Pathogens List 2022
 #   - CARD: the protein or gene family is catalogued in CARD as an antibiotic-resistance determinant
-#   - Foundational: a protein every microbiology / biotech learner meets (curator choice)
+#   - Foundational: a protein every microbiology / biotech learner meets (educational relevance)
 #
 # Every accession below was confirmed against UniProt on 2026-12-07 (name, gene, organism).
-# The "why" lines are curator notes (written by people, checked by Caro), not database facts.
+# The "why" lines say why each protein was selected. They are written and reviewed by people,
+# not database facts, and they appear in a report under "Why it matters" as educational relevance.
+
+catalogue_updated: 2026-12-07      # the date every accession below was last confirmed
 
 selection_sources:
   WHO-BPPL-2024: https://www.who.int/News/Item/17-05-2024-Who-Updates-List-of-Drug-Resistant-Bacteria-Most-Threatening-to-Human-Health
@@ -42,7 +45,7 @@ categories:
   - name: "Beta-lactam resistance: altered drug targets"
     proteins:
       - {accession: P07944, label: "PBP2a (mecA), reviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
-         why: "The protein that makes MRSA resistant. Our first worked example, with hand-checked big-picture notes."}
+         why: "The low-affinity penicillin-binding protein that makes MRSA resistant to methicillin and other beta-lactams."}
       - {accession: Q93IC2, label: "PBP2a (mecA), unreviewed entry", organism: "Staphylococcus aureus", basis: [WHO-BPPL-2024, CARD],
          why: "The same protein in an unreviewed entry: compare it with P07944 to see how expert review changes an entry."}
       - {accession: P08149, label: "PenA (PBP2)", organism: "Neisseria gonorrhoeae", basis: [WHO-BPPL-2024],
@@ -134,3 +137,35 @@ categories:
          why: "Binds antibodies; used in labs to purify them."}
       - {accession: P22629, label: "Streptavidin", organism: "Streptomyces avidinii", basis: [Foundational],
          why: "Binds biotin extremely tightly; a workhorse tool in molecular biology."}
+
+# Beginner entry points shown on the home page. These are navigation only: every theme
+# points at proteins that are already in the categories above, and nothing is removed
+# from the categories. "categories" takes whole categories; "accessions" adds single
+# proteins. A protein may appear under more than one theme.
+themes:
+  - name: Antibiotics & Resistance
+    icon: shield
+    blurb: Explore the science of antimicrobial resistance.
+    "note": "Every protein from the resistance categories of the library, including the fungal drug target."
+    categories:
+      - "Beta-lactam resistance: carbapenemases and beta-lactamases"
+      - "Beta-lactam resistance: altered drug targets"
+      - "Glycopeptide, polymyxin and other resistance genes"
+      - "Efflux pumps, porins and fluoroquinolone targets"
+      - "Tuberculosis drug targets"
+      - "Fungal drug target"
+  - name: Cellular Machinery
+    icon: gear
+    blurb: Discover how microbial cells function.
+    note: "Proteins that run the everyday jobs of a bacterial cell: dividing, copying DNA, building the wall, making proteins, moving and feeding."
+    accessions: [P0A9A6, P0A7G6, P0A8V2, P0CE47, P0A6Y8, P0A749, P02931, P06179, P00722]
+  - name: Protein Structure
+    icon: structure
+    blurb: Understand how molecular shape relates to biological function.
+    "note": "Proteins whose three-dimensional shape is the clearest way to see what they do, from membrane channels and pumps to binding proteins."
+    accessions: [P02945, P22629, P02976, P31224, P32722, P07944, P0AES4]
+  - name: Biotechnology & Discovery
+    icon: flask
+    blurb: Explore proteins that have shaped modern biotechnology.
+    "note": "Microbial proteins that became laboratory tools, from PCR and CRISPR to antibody purification."
+    accessions: [Q99ZW2, P19821, P22629, P02976, P00722, P02945, P00459]

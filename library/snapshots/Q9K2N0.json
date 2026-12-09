@@ -6,17 +6,17 @@
    "text": "beta-lactamase is a protein from Pseudomonas aeruginosa, 266 amino acids long, made by the blaVIM-2 gene.",
    "source_name": "UniProt Q9K2N0",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9K2N0/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "The name, gene and organism are at the top of the page.",
    "id": "F1",
    "retrieved": "2026-12-07"
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q9K2N0 is unreviewed (filled in automatically).",
+   "text": "The UniProt entry Q9K2N0 is unreviewed (TrEMBL): it was annotated automatically and has not been manually reviewed.",
    "source_name": "UniProt Q9K2N0",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9K2N0/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "A gold star next to the title means 'reviewed'.",
    "id": "F2",
    "retrieved": "2026-12-07"
@@ -26,7 +26,7 @@
    "text": "Class B beta-lactamase which confers resistance to the beta-lactam antibiotics, including penicillins, cephalosporins and carbapenems. Acts via hydrolysis of the beta-lactam ring. Has penicillin-, cephalosporin- and carbapenem-hydrolyzing activities",
    "source_name": "UniProt Q9K2N0",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9K2N0/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See the 'Function' section.",
    "id": "F3",
    "retrieved": "2026-12-07"
@@ -36,7 +36,7 @@
    "text": "It is found in the periplasm.",
    "source_name": "UniProt Q9K2N0",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9K2N0/entry",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "See 'Subcellular location'.",
    "id": "F4",
    "retrieved": "2026-12-07"
@@ -46,7 +46,7 @@
    "text": "InterPro places this protein in the family: Metallo-beta-lactamase VIM-1/2/7 (IPR058044); Metallo-beta-lactamase type 2/VIM/IMP-1 (IPR058199); Metallo-beta-lactamase type 2-like (IPR050855).",
    "source_name": "InterPro Q9K2N0",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q9K2N0/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F5",
    "retrieved": "2026-12-07"
@@ -56,7 +56,7 @@
    "text": "InterPro finds 2 domain(s) in this protein: Metallo-beta-lactamase VIM-1/2, metallo-hydrolase domain (amino acids 42-259); Metallo-beta-lactamase (amino acids 67-240).",
    "source_name": "InterPro Q9K2N0",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q9K2N0/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -83,50 +83,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1KO2 (2003) is a lab-measured structure by x-ray diffraction at 2.20 Å resolution: \"VIM-2, a Zn-beta-lactamase from Pseudomonas aeruginosa with an oxidized Cys (cysteinesulfonic)\".",
+   "text": "PDB 1KO2 (2003) is an experimentally determined structure by x-ray diffraction at 2.20 Å resolution: \"VIM-2, a Zn-beta-lactamase from Pseudomonas aeruginosa with an oxidized Cys (cysteinesulfonic)\".",
    "source_name": "PDB 1KO2",
    "source_url": "https://www.rcsb.org/structure/1KO2",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F9",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 1KO3 (2003) is a lab-measured structure by x-ray diffraction at 1.91 Å resolution: \"VIM-2, a Zn-beta-lactamase from Pseudomonas aeruginosa with Cys221 reduced\". Bound small molecules: OH.",
+   "text": "PDB 1KO3 (2003) is an experimentally determined structure by x-ray diffraction at 1.91 Å resolution: \"VIM-2, a Zn-beta-lactamase from Pseudomonas aeruginosa with Cys221 reduced\". Bound small molecules: OH.",
    "source_name": "PDB 1KO3",
    "source_url": "https://www.rcsb.org/structure/1KO3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F10",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4BZ3 (2014) is a lab-measured structure by x-ray diffraction at 1.29 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2\". Bound small molecules: FMT.",
+   "text": "PDB 4BZ3 (2014) is an experimentally determined structure by x-ray diffraction at 1.29 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2\". Bound small molecules: FMT.",
    "source_name": "PDB 4BZ3",
    "source_url": "https://www.rcsb.org/structure/4BZ3",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F11",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4C1D (2014) is a lab-measured structure by x-ray diffraction at 1.20 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2 with L-captopril\". Bound small molecules: FMT, X8Z.",
+   "text": "PDB 4C1D (2014) is an experimentally determined structure by x-ray diffraction at 1.20 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2 with L-captopril\". Bound small molecules: FMT, X8Z.",
    "source_name": "PDB 4C1D",
    "source_url": "https://www.rcsb.org/structure/4C1D",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F12",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4C1E (2014) is a lab-measured structure by x-ray diffraction at 1.40 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2 with D-captopril\". Bound small molecules: FMT, MCO.",
+   "text": "PDB 4C1E (2014) is an experimentally determined structure by x-ray diffraction at 1.40 Å resolution: \"Crystal structure of the metallo-beta-lactamase VIM-2 with D-captopril\". Bound small molecules: FMT, MCO.",
    "source_name": "PDB 4C1E",
    "source_url": "https://www.rcsb.org/structure/4C1E",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
@@ -136,7 +136,7 @@
    "text": "85 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/Q9K2N0/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F14",
    "retrieved": "2026-12-07"
@@ -153,7 +153,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-31 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-31 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB Q9K2N0",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q9K2N0",
    "trust": "AI_PREDICTED",
@@ -163,7 +163,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q9K2N0",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q9K2N0",
    "trust": "AI_PREDICTED",
@@ -175,8 +175,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "partners",

@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry P9WIE5 is reviewed by an expert curator.",
+   "text": "The UniProt entry P9WIE5 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt P9WIE5",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WIE5/entry",
    "trust": "EXPERT_REVIEWED",
@@ -96,7 +96,7 @@
    "text": "InterPro places this protein in the family: Catalase-peroxidase haem (IPR000763).",
    "source_name": "InterPro P9WIE5",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P9WIE5/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F10",
    "retrieved": "2026-12-07"
@@ -106,7 +106,7 @@
    "text": "InterPro finds 1 domain(s) in this protein: Haem peroxidase (amino acids 93-714).",
    "source_name": "InterPro P9WIE5",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/P9WIE5/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F11",
    "retrieved": "2026-12-07"
@@ -123,50 +123,50 @@
   },
   {
    "section": "structure",
-   "text": "PDB 1SJ2 (2004) is a lab-measured structure by x-ray diffraction at 2.41 Å resolution: \"Crystal structure of Mycobacterium tuberculosis catalase-peroxidase\". Bound small molecules: HEM.",
+   "text": "PDB 1SJ2 (2004) is an experimentally determined structure by x-ray diffraction at 2.41 Å resolution: \"Crystal structure of Mycobacterium tuberculosis catalase-peroxidase\". Bound small molecules: HEM.",
    "source_name": "PDB 1SJ2",
    "source_url": "https://www.rcsb.org/structure/1SJ2",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2CCA (2006) is a lab-measured structure by x-ray diffraction at 2.00 Å resolution: \"Crystal structure of the catalase-peroxidase (KatG) and S315T mutant from Mycobacterium tuberculosis\". Bound small molecules: HEM.",
+   "text": "PDB 2CCA (2006) is an experimentally determined structure by x-ray diffraction at 2.00 Å resolution: \"Crystal structure of the catalase-peroxidase (KatG) and S315T mutant from Mycobacterium tuberculosis\". Bound small molecules: HEM.",
    "source_name": "PDB 2CCA",
    "source_url": "https://www.rcsb.org/structure/2CCA",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 2CCD (2006) is a lab-measured structure by x-ray diffraction at 2.10 Å resolution: \"Crystal structure of the catalase-peroxidase (KatG) and S315T mutant from Mycobacterium tuberculosis\". Bound small molecules: HEM.",
+   "text": "PDB 2CCD (2006) is an experimentally determined structure by x-ray diffraction at 2.10 Å resolution: \"Crystal structure of the catalase-peroxidase (KatG) and S315T mutant from Mycobacterium tuberculosis\". Bound small molecules: HEM.",
    "source_name": "PDB 2CCD",
    "source_url": "https://www.rcsb.org/structure/2CCD",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4C50 (2013) is a lab-measured structure by x-ray diffraction at 2.50 Å resolution: \"Crystal Structure of the Catalase-Peroxidase (KatG) D137S mutant from Mycobacterium Tuberculosis\". Bound small molecules: HEM.",
+   "text": "PDB 4C50 (2013) is an experimentally determined structure by x-ray diffraction at 2.50 Å resolution: \"Crystal Structure of the Catalase-Peroxidase (KatG) D137S mutant from Mycobacterium Tuberculosis\". Bound small molecules: HEM.",
    "source_name": "PDB 4C50",
    "source_url": "https://www.rcsb.org/structure/4C50",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "structure",
-   "text": "PDB 4C51 (2013) is a lab-measured structure by x-ray diffraction at 3.10 Å resolution: \"Crystal Structure of the Catalase-Peroxidase (KatG) R418L mutant from Mycobacterium Tuberculosis\". Bound small molecules: HEM.",
+   "text": "PDB 4C51 (2013) is an experimentally determined structure by x-ray diffraction at 3.10 Å resolution: \"Crystal Structure of the Catalase-Peroxidase (KatG) R418L mutant from Mycobacterium Tuberculosis\". Bound small molecules: HEM.",
    "source_name": "PDB 4C51",
    "source_url": "https://www.rcsb.org/structure/4C51",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "Title, method and resolution are at the top; ligands are under 'Small Molecules'.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -176,7 +176,7 @@
    "text": "27 structures are linked in total; the first 5 are summarised here.",
    "source_name": "UniProt",
    "source_url": "https://www.uniprot.org/uniprotkb/P9WIE5/entry#structure",
-   "trust": "LAB_MEASURED",
+   "trust": "EXPERIMENTAL",
    "hint": "",
    "id": "F18",
    "retrieved": "2026-12-07"
@@ -193,7 +193,7 @@
   },
   {
    "section": "prediction",
-   "text": "Amino acids 1-23 are predicted with low confidence, at the very start of the protein.",
+   "text": "Amino acids 1-23 have low prediction confidence (pLDDT below 70), at the very start of the protein.",
    "source_name": "AlphaFold DB P9WIE5",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WIE5",
    "trust": "AI_PREDICTED",
@@ -203,7 +203,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB P9WIE5",
    "source_url": "https://alphafold.ebi.ac.uk/entry/P9WIE5",
    "trust": "AI_PREDICTED",
@@ -213,50 +213,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to furA with a combined score of 0.98 (0-1), based mainly on gene neighbourhood, text mining.",
+   "text": "STRING reports a functional association with furA (combined score 0.98 on a 0-1 scale), based mainly on gene neighbourhood, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F22",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to ahpC with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with ahpC (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F23",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to sodA with a combined score of 0.96 (0-1), based mainly on curated databases, text mining.",
+   "text": "STRING reports a functional association with sodA (combined score 0.96 on a 0-1 scale), based mainly on curated databases, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F24",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to pncA with a combined score of 0.96 (0-1), based mainly on text mining.",
+   "text": "STRING reports a functional association with pncA (combined score 0.96 on a 0-1 scale), based mainly on text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
-   "trust": "TEXT_MINED",
+   "trust": "UNSPECIFIED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F25",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to Rv1907c with a combined score of 0.96 (0-1), based mainly on gene neighbourhood, co-expression.",
+   "text": "STRING reports a functional association with Rv1907c (combined score 0.96 on a 0-1 scale), based mainly on gene neighbourhood, co-expression. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 83332.Rv1908c",
    "source_url": "https://string-db.org/network/83332.Rv1908c",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F26",
    "retrieved": "2026-12-07"
@@ -265,8 +265,8 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   }
  ],
  "extras": {

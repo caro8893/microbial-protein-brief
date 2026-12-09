@@ -13,7 +13,7 @@
   },
   {
    "section": "identity",
-   "text": "The UniProt entry Q06893 is reviewed by an expert curator.",
+   "text": "The UniProt entry Q06893 is reviewed (Swiss-Prot): it has been manually annotated by UniProt curators.",
    "source_name": "UniProt Q06893",
    "source_url": "https://www.uniprot.org/uniprotkb/Q06893/entry",
    "trust": "EXPERT_REVIEWED",
@@ -56,7 +56,7 @@
    "text": "InterPro places this protein in the family: Vancomycin/teicoplanin A-type resistance protein VanA-like (IPR058165); D-alanine--D-alanine ligase (IPR005905).",
    "source_name": "InterPro Q06893",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q06893/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Look for the 'Family' row on the InterPro protein page.",
    "id": "F6",
    "retrieved": "2026-12-07"
@@ -66,7 +66,7 @@
    "text": "InterPro finds 3 domain(s) in this protein: D-alanine--D-alanine ligase, N-terminal domain (amino acids 5-121); ATP-grasp fold (amino acids 136-337); D-alanine--D-alanine ligase, C-terminal (amino acids 138-337).",
    "source_name": "InterPro Q06893",
    "source_url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q06893/",
-   "trust": "COMPUTER_INFERRED",
+   "trust": "COMPUTATIONAL",
    "hint": "Open the 'Domains' row under the protein bar to see the coloured blocks.",
    "id": "F7",
    "retrieved": "2026-12-07"
@@ -113,7 +113,7 @@
   },
   {
    "section": "prediction",
-   "text": "This is an AI prediction, not a lab measurement.",
+   "text": "This is an AI prediction, not a lab measurement. pLDDT scores how confident the model is about the local shape around each amino acid; it does not tell you how reliably separate domains are placed relative to each other.",
    "source_name": "AlphaFold DB Q06893",
    "source_url": "https://alphafold.ebi.ac.uk/entry/Q06893",
    "trust": "AI_PREDICTED",
@@ -123,50 +123,50 @@
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanX with a combined score of 0.99 (0-1), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanX (combined score 0.99 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F13",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanHB with a combined score of 0.98 (0-1), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanHB (combined score 0.98 on a 0-1 scale), based mainly on curated databases, gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F14",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanW with a combined score of 0.97 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanW (combined score 0.97 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F15",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanYB with a combined score of 0.97 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanYB (combined score 0.97 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F16",
    "retrieved": "2026-12-07"
   },
   {
    "section": "partners",
-   "text": "STRING links it to vanSB with a combined score of 0.93 (0-1), based mainly on gene neighbourhood, co-occurrence across species, text mining.",
+   "text": "STRING reports a functional association with vanSB (combined score 0.93 on a 0-1 scale), based mainly on gene neighbourhood, co-occurrence across species, text mining. A functional association means the proteins likely contribute to a shared function; it does not necessarily mean they physically bind.",
    "source_name": "STRING 226185.EF_2294",
    "source_url": "https://string-db.org/network/226185.EF_2294",
-   "trust": "TEXT_MINED",
+   "trust": "MIXED",
    "hint": "Line colours show the evidence type; the legend is below the network.",
    "id": "F17",
    "retrieved": "2026-12-07"
@@ -175,13 +175,13 @@
  "gaps": [
   {
    "section": "organism",
-   "source_name": "Hand-checked notes",
-   "reason": "No hand-checked notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
+   "source_name": "Public-health context notes",
+   "reason": "No reviewed public-health notes about this organism exist yet. We only show organism, public-health and lab-testing context after a person has checked it against sources like the CDC or WHO, so this part is left empty rather than guessed."
   },
   {
    "section": "structure",
    "source_name": "PDB",
-   "reason": "No lab-measured 3D structure is linked to this UniProt entry."
+   "reason": "No experimentally determined 3D structure is linked to this UniProt entry."
   }
  ],
  "extras": {
