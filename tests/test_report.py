@@ -2,7 +2,6 @@
 
 import re
 
-import yaml
 
 from brief import big_picture, library
 from brief.facts import FactSheet, Trust

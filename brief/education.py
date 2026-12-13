@@ -94,8 +94,9 @@ TRUST_EXPLAINED = {
                      "rules or protein signature matching, without individual curator review.",
     "AI_PREDICTED": "Information produced by an AI prediction method, such as an AlphaFold structure, "
                     "rather than by experimental measurement.",
-    "PENDING_REVIEW": "An educational explanation written for this project that is awaiting review "
-                      "against its supporting scientific sources. Read the sources before relying on it.",
+    "PENDING_REVIEW": "An educational explanation drafted for this project with the help of an AI "
+                      "assistant during development, stored as fixed text, and awaiting review against "
+                      "its supporting scientific sources. Read the sources before relying on it.",
     "MIXED": "Information supported by several kinds of evidence together, which may include experiments, "
              "computational analysis, curated databases, co-expression, genomic context or literature "
              "mining. For STRING, a functional association does not necessarily mean the two proteins "

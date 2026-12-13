@@ -130,13 +130,25 @@ def featured_summaries() -> dict:
     return {e["accession"]: library.snapshot_summary(e["accession"]) for e in library.all_entries()}
 
 
-def find_matches(query: str, organism: str) -> list[dict]:
-    """Exact accession first; otherwise labelled featured matches, then all UniProt matches."""
-    if uniprot.ACCESSION_PATTERN.match(query.strip().upper()):
-        return [{**c, "origin": search_rules.UNIPROT} for c in search(query, "")]
+def find_matches(query: str, organism: str) -> tuple[list[dict], str]:
+    """Exact accession first; otherwise labelled featured matches, then all UniProt matches.
+
+    Returns (matches, problem). If UniProt cannot be reached, the featured library matches
+    (read from saved files) are still returned, with the reason in `problem`, so a reader
+    is not left with nothing. With no featured match either, the SourceError is raised.
+    """
+    is_accession = bool(uniprot.ACCESSION_PATTERN.match(query.strip().upper()))
     summaries = featured_summaries()
-    featured = search_rules.featured_matches(query, organism, library.all_entries(), summaries.get)
-    return search_rules.combine(query, organism, featured, search(query, organism))
+    featured = search_rules.featured_matches(query, "" if is_accession else organism,
+                                             library.all_entries(), summaries.get)
+    try:
+        if is_accession:
+            return [{**c, "origin": search_rules.UNIPROT} for c in search(query, "")], ""
+        return search_rules.combine(query, organism, featured, search(query, organism)), ""
+    except SourceError as error:
+        if featured:
+            return featured, str(error)
+        raise
 
 
 @st.cache_data(ttl=CACHE_HOURS * 3600, max_entries=CACHE_MAX_REPORTS, show_spinner=False)
@@ -451,11 +463,14 @@ def run_search(query: str, organism: str) -> None:
         st.warning("You've reached this visit's search limit. Please come back later.")
         return
     try:
-        candidates = find_matches(query, organism)
+        candidates, problem = find_matches(query, organism)
         bump("searches")
     except SourceError as error:
         st.error(f"UniProt could not be reached right now ({error}). Please try again in a few minutes.")
         return
+    if problem:
+        st.warning(f"UniProt could not be reached right now ({problem}), so only matches from this "
+                   "site's featured library are shown. Try again in a few minutes for the full list.")
     if not candidates:
         st.warning("No matches. Check the spelling, remove the organism filter, "
                    "or paste an accession like P07944.")
@@ -562,10 +577,12 @@ the databases, the WHO, the CDC or CARD.
 **The "Quick answer" and the plain-language summaries.** Every report opens with a few plain
 sentences. They are assembled by fixed rules from the facts above plus short explanations written for
 this project and stored in its code ({counts['organisms']} organisms, {counts['proteins']} proteins,
-{counts['domains']} InterPro domains and a {counts['concepts']}-term glossary). Those explanations were drafted from the sources listed beside
-each one, are reviewed against those sources, and show their review status: "Source-reviewed"
-once checked, "Pending scientific review" until then. No AI runs when you use this site, and nothing is generated
-on the fly. Where no summary exists, the database's own wording is shown and labelled as such.
+{counts['domains']} InterPro domains and a {counts['concepts']}-term glossary). Those explanations were drafted
+during development with the help of an AI assistant (Claude), using only the sources listed beside each
+one, and are stored as fixed text. Each shows its review status: "Source-reviewed" once the project's
+author has checked it against those sources, "Pending scientific review" until then. No AI runs when you
+use this site, and nothing is generated on the fly. Where no summary exists, the database's own wording
+is shown and labelled as such.
 
 **Featured library.** Curated proteins are fetched ahead of time and saved with their retrieval dates,
 so they load instantly. Saved reports can become out of date; check the date on each fact.
