@@ -202,6 +202,33 @@ def test_library_topic_keeps_every_category_available(monkeypatch):
     assert "P10613" in page_text(at)
 
 
+def test_search_still_shows_featured_matches_when_uniprot_is_down(monkeypatch):
+    at, _ = setup(monkeypatch, use_snapshots=True)
+    from brief.http import SourceError
+
+    def down(q, limit=10, organism=""):
+        raise SourceError("the website did not answer in time")
+    monkeypatch.setattr(uniprot, "find_candidates", down)
+    at.text_input[0].input("KPC-2")
+    at.button[0].click().run()
+    assert not at.exception, at.exception
+    assert any("only matches from this site's featured library" in w.value for w in at.warning)
+    assert any(b.label == "View report" for b in at.button)   # KPC-2 is in the library
+
+
+def test_search_reports_uniprot_outage_when_nothing_featured_matches(monkeypatch):
+    at, _ = setup(monkeypatch)
+    from brief.http import SourceError
+
+    def down(q, limit=10, organism=""):
+        raise SourceError("the website did not answer in time")
+    monkeypatch.setattr(uniprot, "find_candidates", down)
+    at.text_input[0].input("zzqx")
+    at.button[0].click().run()
+    assert not at.exception, at.exception
+    assert any("could not be reached" in e.value for e in at.error)
+
+
 def test_saved_library_report_needs_no_lookup_and_ignores_limits(monkeypatch):
     at, _ = setup(monkeypatch, use_snapshots=True)
     at.session_state["lookups"] = 999
